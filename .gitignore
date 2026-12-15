@@ -4,3 +4,66 @@
 # GPT-generated artifacts and temporary render files
 /output/
 /tmp/
+
+# Presentation builds and generated exports
+/.codex_fyp_presentation_build/
+/presentation_output/
+
+# Temporary document previews and report drafts
+/_docx_render_*/
+/_codex_review_render/
+/_render_integrated/
+/_unit2_slide39_checklist.png
+/Fake_News_Detection_Assignment1_Introduction_*.docx
+
+# Local junction to external coursework
+/HW0288/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# JavaScript dependencies and build output
+node_modules/
+/dist/
+/build/
+.next/
+/coverage/
+
+# Downloaded datasets, checkpoints, and experiment output
+/data/raw/
+/data/processed/
+/checkpoints/
+/runs/
+/mlruns/
+
+# Generated model/vectoriser files; keep artifact manifests and metadata trackable
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+/artifacts/**/*.bin
+/artifacts/**/*.h5
+/artifacts/**/*.hdf5
+/artifacts/**/*.npz
+/artifacts/**/*.npy
+
+# Local logs and OS files
+*.log
+.DS_Store
+Thumbs.db
