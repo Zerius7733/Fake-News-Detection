@@ -1,0 +1,20 @@
+{
+  "run_id": "isot-tfidf-lr-sigmoid-v1",
+  "dataset_version": "isot-article-v1",
+  "processed_directory": "data/processed/isot-article-v1",
+  "dataset_metadata": "artifacts/datasets/isot-article-v1/metadata.json",
+  "source_manifest": "artifacts/models/isot-tfidf-lr-v1/manifest.json",
+  "source_model": "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib",
+  "artifact_directory": "artifacts/models/isot-tfidf-lr-sigmoid-v1",
+  "report_directory": "reports/metrics/isot-calibration-v1",
+  "method": "sigmoid",
+  "folds": 5,
+  "seed": 42,
+  "required_input_sha256": {
+    "artifacts/datasets/isot-article-v1/metadata.json": "41e3ab76104511a9fd292f52c1b84e09124e4b657e1250a8dd296e50290d981c",
+    "artifacts/models/isot-tfidf-lr-v1/manifest.json": "3a7d5b200f2ca356e8dd69a644e912450156fb8dd6f8fee44f45258d8ef5ff0d",
+    "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib": "7174529d6c88f0af75298cd1f52ff12c2820110cf716c11487e8e5450f7c24ba",
+    "data/processed/isot-article-v1/calibration.jsonl": "c99129421d652b6f345c67ea7468fd3c68cedb80371a1c11bd4a3c48c6cd60ee"
+  },
+  "assessment_protocol": "Prespecified grouped five-fold cross-fitting within calibration only. Each OOF probability comes from a sigmoid fitted without that article or its duplicate group. Final sigmoid fits all calibration articles; its same-split results are in-sample diagnostics, not independent performance. No method/threshold search or model refit."
+}

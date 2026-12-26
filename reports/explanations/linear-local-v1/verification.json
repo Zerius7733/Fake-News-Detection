@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "production_artifact_synthetic_examples": 6,
+  "checks": [
+    {
+      "input_sha256": "c7ab670a8d010838a3be06459acfa3954affd8177d0d3f7758b0a3381574dfca",
+      "input_type": "article",
+      "prediction_parity": true,
+      "local_value_and_full_score_reconstruction": true,
+      "offset_mapping": "verified",
+      "explanation_status": "available",
+      "reconstruction_absolute_error": 2.220446049250313e-16
+    },
+    {
+      "input_sha256": "375279c50058ba9ec76f494d6456fb70e694c8967876e56b94478b5b643439d5",
+      "input_type": "article",
+      "prediction_parity": true,
+      "local_value_and_full_score_reconstruction": true,
+      "offset_mapping": "verified",
+      "explanation_status": "available",
+      "reconstruction_absolute_error": 0.0
+    },
+    {
+      "input_sha256": "634b421f36f0e61b937c09b74e7d41040a960be38a3af96f65252bc4852f3f8f",
+      "input_type": "article",
+      "prediction_parity": true,
+      "local_value_and_full_score_reconstruction": true,
+      "offset_mapping": "verified",
+      "explanation_status": "available",
+      "reconstruction_absolute_error": 0.0
+    },
+    {
+      "input_sha256": "0dc16d6962a0a543a229e93dd852b65581607054ea15fdf9a1199d1b76387d00",
+      "input_type": "article",
+      "prediction_parity": true,
+      "local_value_and_full_score_reconstruction": true,
+      "offset_mapping": "unavailable: Unicode preprocessing changes original token alignment",
+      "explanation_status": "available",
+      "reconstruction_absolute_error": 0.0
+    },
+    {
+      "input_sha256": "634aebb6314e1fc496e9b5bac321b0eb5204c5930e84c75ba35b41bec1f9e2bb",
+      "input_type": "article",
+      "prediction_parity": true,
+      "local_value_and_full_score_reconstruction": true,
+      "offset_mapping": "verified",
+      "explanation_status": "no_matching_features",
+      "reconstruction_absolute_error": 0.0
+    },
+    {
+      "input_sha256": "16f933d0fe0d682d732bc8d96a3cf8694f3a564e1cce5e465ee47f01d36623c3",
+      "input_type": "claim",
+      "prediction_parity": true,
+      "local_value_and_full_score_reconstruction": true,
+      "offset_mapping": "verified",
+      "explanation_status": "available",
+      "reconstruction_absolute_error": 0.0
+    }
+  ],
+  "all_frozen_model_and_provenance_checksums_unchanged": true,
+  "dataset_files_opened": [],
+  "model_fitting_performed": false,
+  "threshold_or_model_tuning_performed": false,
+  "runtime_fitting_methods_blocked_during_examples": true,
+  "script_sha256": "592db3432f58d6f10713c1a4acbd24bc29b09c93b671dee49b899b55e2ec79d5",
+  "verification_script_sha256": "326f1496cac76db6caa56e4adc017a28a993c5c539c43ac8eaacdf65b40d46f0",
+  "config_sha256": "e996119e46d7d64afe76c04ea7d912391cb0cf88429196eba0feb02c87ae8684",
+  "examples_sha256": "4f2f7a386ce0031a571aa466c2db0698fcb845327027a8a1b72d9a481de1a099"
+}

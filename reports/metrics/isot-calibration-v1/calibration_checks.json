@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "records_checked": 3828,
+  "groups_checked": 3793,
+  "fold_group_overlap": 0,
+  "metrics_independently_recomputed": [
+    "Brier score",
+    "log loss",
+    "fake-class ECE",
+    "predicted-class confidence ECE",
+    "mean confidence",
+    "errors",
+    "high-confidence errors"
+  ],
+  "source_model_and_metadata_checksums_unchanged": true,
+  "calibration_file_checksum_unchanged": true,
+  "frozen_base_learned_state_unchanged": true,
+  "saved_model_prediction_parity": true,
+  "dataset_files_opened_by_calibration": [
+    "calibration"
+  ],
+  "test_evaluated": false,
+  "unit_tests_passed": 20
+}

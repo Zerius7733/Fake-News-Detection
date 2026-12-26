@@ -1,0 +1,26 @@
+{
+  "run_id": "isot-test-v1",
+  "protocol": "frozen_test_no_tuning_v1",
+  "dataset_version": "isot-article-v1",
+  "processed_directory": "data/processed/isot-article-v1",
+  "dataset_metadata": "artifacts/datasets/isot-article-v1/metadata.json",
+  "split_verification": "artifacts/datasets/isot-article-v1/verification.json",
+  "expected_test_sha256": "f00c47fa34f47e48121d146ff655fd3d7dbc80d505ae4fd4d6ccf33b0fe45a2a",
+  "models": {
+    "majority": "artifacts/models/isot-tfidf-lr-v1/majority.joblib",
+    "uncalibrated": "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib",
+    "calibrated": "artifacts/models/isot-tfidf-lr-sigmoid-v1/calibrated_model.joblib"
+  },
+  "report_directory": "reports/metrics/isot-test-v1",
+  "evaluation_directory": "artifacts/evaluations/isot-test-v1",
+  "required_input_sha256": {
+    "artifacts/datasets/isot-article-v1/metadata.json": "41e3ab76104511a9fd292f52c1b84e09124e4b657e1250a8dd296e50290d981c",
+    "artifacts/datasets/isot-article-v1/verification.json": "97d362270b31f7065f9652658848a13784b8b498f7db8b30ffad7db3f0e3b4b0",
+    "artifacts/models/isot-tfidf-lr-v1/manifest.json": "3a7d5b200f2ca356e8dd69a644e912450156fb8dd6f8fee44f45258d8ef5ff0d",
+    "artifacts/models/isot-tfidf-lr-v1/majority.joblib": "f61ba66601503aee644dd2d88021e0fd2022eef4f433841b165f286440c17931",
+    "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib": "7174529d6c88f0af75298cd1f52ff12c2820110cf716c11487e8e5450f7c24ba",
+    "artifacts/models/isot-tfidf-lr-sigmoid-v1/manifest.json": "f2a54306305d06e30b1d5cb62730be5d087823b47ae34462b10f248f28579ba4",
+    "artifacts/models/isot-tfidf-lr-sigmoid-v1/calibrated_model.joblib": "26b3bd3cf910f0fe3d5423ec61f70e88deeb6f743c1a0023902a718cb0134631"
+  },
+  "frozen_protocol": "Evaluate all three exact artifacts on the same test articles with existing predict rules and prespecified classification/Brier/log-loss/10-bin ECE diagnostics. No fitting, method search, threshold tuning or configuration selection from test results. Prior manifests remain immutable historical records; this evaluation manifest records completed test assessment."
+}

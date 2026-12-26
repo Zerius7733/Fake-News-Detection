@@ -1,0 +1,68 @@
+{
+  "script_sha256": "40e8122cb1d1f719fc3b5b19bd96bdb39d2024376e8ede896459195735e2ce4d",
+  "input_files": {
+    "Fake.csv": {
+      "bytes": 62789876,
+      "sha256": "bebf8bcfe95678bf2c732bf413a2ce5f621af0102c82bf08083b2e5d3c693d0c"
+    },
+    "True.csv": {
+      "bytes": 53582940,
+      "sha256": "ba0844414a65dc6ae7402b8eee5306da24b6b56488d6767135af466c7dcb2775"
+    }
+  },
+  "short_bodies": {
+    "records_by_class": {
+      "fake": 500
+    },
+    "unique_bodies": 359,
+    "records_by_descriptive_category": {
+      "url_only": 84,
+      "commentary_or_incomplete_fragment": 281,
+      "media_or_external_content_teaser": 96,
+      "source_or_read_more_only": 17,
+      "claim_like_or_headline_fragment": 21,
+      "embedded_script": 1
+    },
+    "unique_bodies_by_category": {
+      "url_only": 53,
+      "commentary_or_incomplete_fragment": 208,
+      "media_or_external_content_teaser": 71,
+      "source_or_read_more_only": 11,
+      "claim_like_or_headline_fragment": 15,
+      "embedded_script": 1
+    },
+    "category_method": "Deterministic descriptive heuristics with explicit row-ID overrides for reviewed claim-like fragments; categories are not truth labels. Recommend quarantine of this audited ID set for the complete-article baseline, not a product-wide minimum length."
+  },
+  "near_duplicate_method": {
+    "normalisation": "NFKC + casefold; Unicode word tokens, punctuation ignored; sets of contiguous 5-word shingles. Bodies under 5 tokens use a single whole-body token tuple.",
+    "candidate_search": "Length-filtered, globally frequency-ordered prefix join at Jaccard >= 0.80 over 64-bit BLAKE2b shingle fingerprints. Accepted pairs verified with exact token-tuple sets.",
+    "coverage": "All distinct nonblank normalised bodies from both classes. Complete threshold join over fingerprint sets, not sampling/LSH; no fuzzy paraphrase, containment-only or semantic equivalence guarantee.",
+    "threshold": 0.8,
+    "shingle_words": 5,
+    "grouping": "Connected components of verified pairs; endpoints connected through a chain need not directly meet the threshold."
+  },
+  "near_duplicate_results": {
+    "pairs_at_0_80": 387,
+    "pairs_at_0_90": 318,
+    "pairs_at_0_95": 288,
+    "cross_label_pairs": 1,
+    "components": 371,
+    "unique_bodies_in_components": 753,
+    "largest_component": 4,
+    "after_short_quarantine": {
+      "pairs": 386,
+      "components": 370,
+      "unique_bodies_in_components": 751,
+      "largest_component": 4,
+      "cross_label_components": 1
+    }
+  },
+  "provisional_after_blank_short_and_normalised_dedup": {
+    "retained_by_class": {
+      "fake": 17089,
+      "real": 21189
+    },
+    "total": 38278,
+    "policy": "Projection only. Retain all distinct near-duplicate versions but constrain their groups to one partition; do not automatically delete them or relabel conflicts."
+  }
+}

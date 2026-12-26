@@ -1,0 +1,20 @@
+{
+  "dataset_id": "isot",
+  "dataset_version": "isot-article-v1",
+  "seed": 42,
+  "split_percentages": {"train": 70, "validation": 10, "calibration": 10, "test": 10},
+  "label_mapping": {"real": 0, "fake": 1},
+  "raw_directory": "data/raw/isot",
+  "processed_directory": "data/processed/isot-article-v1",
+  "manifest_directory": "artifacts/datasets/isot-article-v1",
+  "quality_policy": "research/configs/isot_quality_policy.json",
+  "quality_summary": "reports/dataset_audit/isot_quality_summary.json",
+  "required_input_sha256": {
+    "research/configs/isot_quality_policy.json": "59b70d8073646e0444172bcef218799bf1ea3a5a013438a3d53d75c37ad86055",
+    "reports/dataset_audit/isot_short_review.json": "83e09fb2972b3da2a1f0c82be9493274da78faa8b9960487aeb481e07b182f37",
+    "reports/dataset_audit/isot_near_duplicates.json": "c2559089234ebc2e237c9218dbc4cd83c6193db64911595a394ed8619ccf61bf",
+    "reports/dataset_audit/isot_quality_summary.json": "a885ef5ef9fb343851ecdf941443c956ffd2d4d6ccd8c7d9727ccd87a8124109"
+  },
+  "expected_retained_by_class": {"fake": 17086, "real": 21188},
+  "protocol": "Class-stratified random assignment of indivisible lexical-duplicate components; not a source-held-out or chronological evaluation. Exact per-class targets use largest-remainder rounding. No learned text preprocessing is fitted during preparation."
+}

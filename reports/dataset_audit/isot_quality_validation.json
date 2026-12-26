@@ -1,0 +1,14 @@
+{
+  "raw_checksums": "match original snapshot; raw files unchanged",
+  "membership_records_checked": 44267,
+  "short_record_manifest_count": 500,
+  "near_duplicate_pairs_independently_verified": 387,
+  "real_body_subset_size": 110,
+  "real_subset_bruteforce_pair_comparisons": 5995,
+  "real_subset_threshold_pairs": 25,
+  "real_subset_prefix_join_matches_bruteforce": true,
+  "synthetic_join_checks": "85 sets compared at 0.80/0.90/0.95/1.00 against brute force",
+  "unit_tests_passed": 4,
+  "recommended_counts_reconciled": true,
+  "processed_data_or_splits_created": false
+}

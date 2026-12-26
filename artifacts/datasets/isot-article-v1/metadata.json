@@ -1,0 +1,74 @@
+{
+  "dataset_id": "isot",
+  "dataset_version": "isot-article-v1",
+  "applied_quality_policy": "research/configs/isot_quality_policy.json",
+  "policy_status_for_this_run": "applied",
+  "seed": 42,
+  "split_percentages": {
+    "train": 70,
+    "validation": 10,
+    "calibration": 10,
+    "test": 10
+  },
+  "class_targets": {
+    "fake": {
+      "train": 11960,
+      "validation": 1709,
+      "calibration": 1709,
+      "test": 1708
+    },
+    "real": {
+      "train": 14831,
+      "validation": 2119,
+      "calibration": 2119,
+      "test": 2119
+    }
+  },
+  "protocol": "Class-stratified random assignment of indivisible lexical-duplicate components; not a source-held-out or chronological evaluation. Exact per-class targets use largest-remainder rounding. No learned text preprocessing is fitted during preparation.",
+  "label_mapping": {
+    "real": 0,
+    "fake": 1
+  },
+  "model_input": "text_original only; other fields are targets or audit metadata, not features",
+  "unavailable_metadata": "source_id/published_at are null; no unverified publisher inference or date parsing",
+  "raw_sha256": {
+    "Fake.csv": "bebf8bcfe95678bf2c732bf413a2ce5f621af0102c82bf08083b2e5d3c693d0c",
+    "True.csv": "ba0844414a65dc6ae7402b8eee5306da24b6b56488d6767135af466c7dcb2775"
+  },
+  "configuration_sha256": "7ab611d309802203637b9a6507b6b61729bcf631aba105b67a0ca4c071436cb8",
+  "audit_input_sha256": {
+    "research/configs/isot_quality_policy.json": "59b70d8073646e0444172bcef218799bf1ea3a5a013438a3d53d75c37ad86055",
+    "reports/dataset_audit/isot_short_review.json": "83e09fb2972b3da2a1f0c82be9493274da78faa8b9960487aeb481e07b182f37",
+    "reports/dataset_audit/isot_near_duplicates.json": "c2559089234ebc2e237c9218dbc4cd83c6193db64911595a394ed8619ccf61bf",
+    "reports/dataset_audit/isot_quality_summary.json": "a885ef5ef9fb343851ecdf941443c956ffd2d4d6ccd8c7d9727ccd87a8124109"
+  },
+  "code_sha256": {
+    "prepare_data.py": "ed969ac42ea07b783c3a603eded11ecb71417b4cbdd74dae1b6b1cb7decaaf7e",
+    "audit_isot.py": "12ad39bbe3bd54b4b8b4ae0bbc6c974902b9f4cd1e35e23feb44b96d08e113ed",
+    "inspect_isot_quality.py": "40e8122cb1d1f719fc3b5b19bd96bdb39d2024376e8ede896459195735e2ce4d"
+  },
+  "git_revision": "b8bb0539b214c599e1d5ffb315f3cb5501959cc6",
+  "python": "3.14.2",
+  "counts": {
+    "raw": 44898,
+    "excluded": 1137,
+    "duplicate_excess": 5487,
+    "retained": 38274,
+    "split_groups": 37895,
+    "multi_body_groups": 368
+  },
+  "exclusions_by_reason": {
+    "reviewed_short_non_article_body": 500,
+    "near_duplicate_cross_label_conflict": 2,
+    "blank_body": 631,
+    "broadcast_promotion_without_news_article_body": 4
+  },
+  "output_sha256": {
+    "data/processed/isot-article-v1/train.jsonl": "f204856bcee9e71814beeff13548542d261490cb1f32520fd2caa9fb0f47d9fc",
+    "data/processed/isot-article-v1/validation.jsonl": "7ab0dc13d1f435b83a8e3a3ba45be2af54b7989c2fceed55c00234967f42da41",
+    "data/processed/isot-article-v1/calibration.jsonl": "c99129421d652b6f345c67ea7468fd3c68cedb80371a1c11bd4a3c48c6cd60ee",
+    "data/processed/isot-article-v1/test.jsonl": "f00c47fa34f47e48121d146ff655fd3d7dbc80d505ae4fd4d6ccf33b0fe45a2a",
+    "artifacts/datasets/isot-article-v1/split_manifest.csv": "5503459bf1b3ff5ca9ee315a35246c0ddb06d55c5bf94acc765545752c23969d",
+    "artifacts/datasets/isot-article-v1/preparation_manifest.csv": "a5bea0b35722680de774df1945b85cf963e93b04b4e833c4ed47c7eb4c2a50b7"
+  }
+}

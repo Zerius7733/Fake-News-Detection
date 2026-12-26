@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "validation_predictions_checked": 3828,
+  "independently_recomputed": [
+    "confusion matrices",
+    "accuracy",
+    "macro F1",
+    "selected LR Brier score",
+    "probability/label consistency",
+    "grid ranking"
+  ],
+  "grid_candidates": 12,
+  "all_candidates_converged": true,
+  "artifact_checksums_match": true,
+  "save_load_parity": {
+    "majority": true,
+    "tfidf_logistic_regression": true
+  },
+  "dataset_files_opened_by_training": [
+    "train",
+    "validation"
+  ],
+  "holdout_file_access_guard_enabled": true,
+  "test_evaluated": false,
+  "calibration_fitted": false,
+  "unit_tests_passed": 15
+}

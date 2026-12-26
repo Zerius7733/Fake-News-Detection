@@ -1,0 +1,17 @@
+{
+  "explanation_version": "linear-local-v1",
+  "model_version": "isot-tfidf-lr-sigmoid-v1",
+  "base_model": "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib",
+  "calibrated_model": "artifacts/models/isot-tfidf-lr-sigmoid-v1/calibrated_model.joblib",
+  "test_evaluation_manifest": "artifacts/evaluations/isot-test-v1/manifest.json",
+  "required_input_sha256": {
+    "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib": "7174529d6c88f0af75298cd1f52ff12c2820110cf716c11487e8e5450f7c24ba",
+    "artifacts/models/isot-tfidf-lr-sigmoid-v1/calibrated_model.joblib": "26b3bd3cf910f0fe3d5423ec61f70e88deeb6f743c1a0023902a718cb0134631",
+    "artifacts/models/isot-tfidf-lr-v1/manifest.json": "3a7d5b200f2ca356e8dd69a644e912450156fb8dd6f8fee44f45258d8ef5ff0d",
+    "artifacts/models/isot-tfidf-lr-sigmoid-v1/manifest.json": "f2a54306305d06e30b1d5cb62730be5d087823b47ae34462b10f248f28579ba4",
+    "artifacts/evaluations/isot-test-v1/manifest.json": "f51ee67960b9b230a1ebc03fc16baa277335e47a52a05ead8ab39a5cbcd3890b"
+  },
+  "feature_rule": "TF-IDF value times frozen fake-class coefficient; signed raw log-odds contribution. Rank up to five features toward and five against the calibrated class by default. Intercept and omitted contributions reported separately.",
+  "occurrence_rule": "Verified original Unicode code-point offsets only. Greedy highest-absolute document contribution wins overlap, then longer span/start/name. Repeated spans reference a single document-level contribution and must not be summed.",
+  "no_model_changes": true
+}

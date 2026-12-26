@@ -1,0 +1,4874 @@
+[
+  {
+    "body_sha256": "b15c1b0d1f5850031004f7a20f2cc3fe1fa90cf4dba9e78ec91a6273158d9f1a",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:9359",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "462d7d1308c3b67040d7dbddec95a003f329b9e06150de7bf7f62e8e9c3b2d4c",
+    "word_count": 1,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11118",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:11518",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:18806",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19051",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b4271d18bfac13fadb3e0c979c6df777945410b7a719b751c2816f8e97071f02",
+    "word_count": 10,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11234",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7e3f74699e8072b21b4780aa0e6156904536f85a792baec3411e7de7e2db4259",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11252",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1ab2f0c157d3368a69f29d79250aca8da3a8be9392e31af298ed189a6bb8ee6b",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11279",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2003d954c468de081accdd9c5535ff8e6401e89e580bb2ca19cfbb38a11bfb55",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11287",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8750959286e4c2ea0d3b987597a1d508be8352b00b374d60a3ba295ed7b3daff",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11289",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16180",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "0add6cae7ff2c493641015ca2037da03857f4c2e04cf6e29676c4156eac1b61c",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11316",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16187",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2b04e6e3ac673aaad19a1aa9a8f4fc63629caa489d433bb9b1a31309b91335b0",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11317",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:18921",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "bd1a88407cbb4b10675e5e7ced8d61d39cd7af7d3057a0752e302a99225d5dd4",
+    "word_count": 2,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11325",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3d13b4d7df6d6bf2bf96e6ad7882e19c15445a28bf84856573217ec167fc4837",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11329",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16188",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "12bb7f2521108f15056b0c4f3ab47e649f612dfe57260a97122cc6bbb3506cc6",
+    "word_count": 14,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11355",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16196",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2d5971c5c50684546bb8a0b79a9d4c4325ea998a8e7e3319fe9eec82a70e6b29",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11387",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "6f3b9a5084e8b7964be914563de03e8ac544bc0b3bcadecbc3a7f07816cf89b0",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11388",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:18967",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b91610588b4821bef51994cb8f1d28941fba230e91cd94b27a47d5f40a791d5e",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11390",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "631e410535a24eecc9f39e765c503fc97495826a988c300cac9dc9a6b563fc8c",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11394",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2ac9fd1eed1a28aa965675c3e689675445b2cbab9e5bd53af413f5783893a7bf",
+    "word_count": 10,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11407",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:18983",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "28aef50cbc412cb7db75ce6b55f666f471462b93e679929f9b21778e8a986fcb",
+    "word_count": 18,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11415",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "62a445492af24009abcb5f6bd158439fec1610b953f7dfd2402fa2218b176645",
+    "word_count": 5,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11419",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:18990",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "cca2dc9a23eb37e939cdae47f1bba095d7d11ffa0d42ce1bcfe5c455f4de0bb6",
+    "word_count": 4,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11426",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:18994",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "15eef6d7586e239fd70c0492f7b85450d777cc83c3fae9d8994258e0c7c8a730",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11434",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16208",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "0db5df4db34d1b0d37e5619084df96728045cba757fd0fc49caa2f4c57fa1e48",
+    "word_count": 3,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11448",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "11ceb8616bae8dd34dbf48f7ce3d8616a6f61951aa55d3d0a88c054fac66b414",
+    "word_count": 9,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11469",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1b98b056a4497b7f606c8e394b573b647e6ef4ae9c6a21fc716ead43669deeb6",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11493",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f510fd9fb13470c7b97b3b1fe39bbdc72f5f70f3b1e69a16e4639f050150f603",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11514",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16217",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19048",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "77fbed32446997ae3ed6df3384fd94aa4f6eae933f1b0dfea55631811d013f4b",
+    "word_count": 10,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11519",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8f1bb5d1a52123d291ef6298ccb059347a72748e409b9fba4379a12adeabf568",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11549",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19067",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c61c0afd8ccdd16de579f3bfc41d9dc9f1ee7b6916effd2ba460002459a02db3",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11561",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19076",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "0e3a360d8709baa0f0ec06e7b5a9942d3cd5c3b489d64025419a50eb7fa9f312",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11571",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19084",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "28137a12453454106d976da34fa93412cf0ae3304e05b0ba2f36bba2df40b3b2",
+    "word_count": 18,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11587",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e245f3881e921da32b37dfd7960afbc8f9845c1b9dccae692a398cea9bd390e6",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11602",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3b05eb86528b3450866c0be61d292cd02545475d721ca95d9b73706e032aaeeb",
+    "word_count": 18,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11607",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7a8c0b8254dc085d0d83f688c76cd9d4fe7cd824b14b2126e172c8b22d53d143",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11627",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c693cb6c43a9991e735c90088f4b117c3df34d9e4877181b967c9944df04d875",
+    "word_count": 11,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11633",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19122",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "0a12ac2ec89ead8bfc34323a2b3977bb5f5fe7dd526980687f7a364d73fdf68b",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11646",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19130",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f58aa8de855a560f91c46218eebc286e4ee6880b2f808a50242a15c3a5602521",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11649",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19132",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "35257f68b4732872cb3f32151943a7368ae90206b149b92ec2048c1d903e34af",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11661",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19137",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "0d17ec4995ce1bcc721cb48fa245035bc8d9ea1070d3da18dc882c3dcaa52efc",
+    "word_count": 1,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11686",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:11797",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:12175",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19157",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19236",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c927eefd5a11a0998230451a0c5a37f4c20adfceabb192a096978da07afc04d1",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11690",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3f26c3a456e7c37aa38e9c8101895128184988ce642aa3a81cd88351108e9be9",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11696",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19166",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b65bdc75e265b1c8cd51ebb4a526280b1d7941fa6f8c979c4caa69c397e16ca3",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11706",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b6f9ccb53cfe81ee18f463ac0e0ac038868e023c4ad7b76454add49bfbbabae4",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11713",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19179",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "bc9b342112f1e2f47b8f7b23fccbdbd2fffee1841304d068c218e1342f7696b8",
+    "word_count": 4,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11716",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "0a100c9ae106a1909994af2817bf5a2d3da3ee04f4d8f85f8590bb79e9034a54",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11725",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b879c278c233b805186f6d7745b395ba68f7e7611a056f5c7cd9bcd306527c59",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11729",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19191",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "433a2b8791b92607d309975d2083fb30aad65028251d4c1e2d32e71db2de2343",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11731",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19192",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "bcf3ccc802a1b5935811e31663b8ffa1e506229c6ae2cfd910fbde2b0b524871",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11737",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19196",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a81953b5089a2ae57913e8e23d2278af9895acf1d7dc33956d8d9c7928d512ca",
+    "word_count": 7,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11771",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f15f6d57a021064a71ff1106795b726140b2fe543d3ec0a224daeebad2ce570a",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11792",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19234",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "0510d9845266e2eec6d9416d2fd64ff0387d0233692493cd950ed8c422ae052e",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11795",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "88288a9ed898fb8b774caeac75a41a55e689a80e38433c3cb5b60727198cc304",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11805",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "198f780df9084f5caaaf0a07758bec58575ad1204a57b2a93a367afdf6453a5a",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11829",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19263",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2043b1cad2cd72c9d070e0ebd6380f20807f830a68c0335a1a4f1987743fa883",
+    "word_count": 3,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11830",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19264",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "9d9784cd05aaab3548a0ff088e0cc5bc9debd06fd27482a01850bd5c10f36095",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11837",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19271",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "855e09f36c745a57d68a98526bef81a2de9d4a43dd2ce9b991bcf0d75c437eda",
+    "word_count": 7,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11840",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16261",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8fbda81f8aff9ab0ffd297ccf7aba32e6db62beb6070ab682e1ae3506ac1c507",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11841",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19273",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "60c041943cd6f61635b1610a4f83ce76553b3a445e6169b203f6fda1eebd3f06",
+    "word_count": 2,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11848",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16262",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "748734f898ac5787b4e690b6ef82345109ede7acf2fe77e48b54cab6de9f7973",
+    "word_count": 12,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11858",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19284",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "330600987c6317ffd5f676edaf9c20748135291f7f8353a79a18d45e1cdc95c7",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11883",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "926dc2e60cc5629f97bee81f18dacf834888d412313702b1ea421c4eca5f3c02",
+    "word_count": 17,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11921",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3ccd5d89eedf0ac54505eca7e4f1f61234498b515c13889f7761953f8f8a2370",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11938",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "96b398fb47dab381b64dc44e718342cac1c412018eef9cda8fdbe8054fafa00c",
+    "word_count": 14,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11953",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f383272876271892b211db47c59bc4451ab6dad54f016c328d7cb62279a0bfa5",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11956",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5a059b84485539ea5fe186f1443058aa231cd0c038b875a2fcbe8ef8c4f014e1",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11967",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "53507466f23ff5025651e2fbc147fb658bb3206db76868c6fd3f4283bec73479",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11970",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c1bb48b273165081db6cd25d5d079fd7e0b848c8bff45e358275b949c50ff3fd",
+    "word_count": 9,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11971",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19342",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "cdae4bde2e983bf1b21683a8b3a1f2b7154a7fc41705d3af1c1b8e558e5e30f9",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11974",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f37ea6f05a82fe4c22fed58cd0a179d798e0d0f78e8aabcbb8fc2e9a95143060",
+    "word_count": 2,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:11979",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "77778c17e22d409723ce377de2cfcc378d29c092e9eed074d198d2463fe47c70",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12010",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16278",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19365",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "904605a47033d6fcc709c7ca2a822ef555b1343fa16e5b1c77e81de674e23935",
+    "word_count": 2,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12013",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16279",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "28c0cc4a3574a9ce270658d08076309475f83edffdb0f2e5867433c8d14a86a9",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12020",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19371",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "afa57f0efe87bfa22275ee9cf64a43c318b18835ac70226c0c58f2c3dcd2e9a8",
+    "word_count": 18,
+    "category": "embedded_script",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12025",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "43cbd0cd31030098e4dd799f2ac0de4b1efffcb9c7bf049a89ff0d4ae21176df",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12030",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19377",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "545427f9583a3538c27a2d0c201a369cda4cd878aa0bbb4d9fb710fe157794b6",
+    "word_count": 8,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12038",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "945612114110af0c39130cf53095771f318fe28022382b41125f243a7b8e57db",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12050",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16286",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "ff0edfd17252b4c3cf65deca1be361771009dc2d2592b925a9fa7e6e0bf76bce",
+    "word_count": 14,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12057",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "75fba329cb6ee8907a1f009b69353d8c0e9a8228b25a1095c7976efc1eaa259d",
+    "word_count": 1,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12064",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19401",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "433a0589f98a6fa7011a24b493a1e9aa4d44cca63b01023107760a3e13f8c619",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12065",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19402",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "584e6dee8c6e0e7cd23183a09bf5331187852b9739bf394c7a527659381fe899",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12070",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19404",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5062af89ae9cd4563bd44c615da9aac62981264a1ac320e895adab366527546f",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12071",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "06c06389c48b7b3ab881dafd18c5825ab210fe452c5b259fc6ad1cc21a15b7ca",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12080",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d7da39505eaac3a92c0343b4c6e8530ea6f85cf5513a74f9213856b2c5363897",
+    "word_count": 8,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12083",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19411",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "49befe2c99529fae964aaab0aafed34816bb86f7679b367efee990d204afef47",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12099",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "de4787ad2f85ae83945036513dcb191fd5f99133cce3c66fb9d8f2bda2d54a60",
+    "word_count": 2,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12125",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "047511751b6197a14d42c7ebea0d7f4e2d5b9b5890f68cff9e0574ea2cf21ea6",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12140",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c70da6cd6ed58724a1e62cb8a45bf2de84a0372d8ef87fca53ed1c83a1d94096",
+    "word_count": 18,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12158",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5264e4512c1d6a1f7f50a9426d547eab473f20cd221d77b6aeb5d33ddfb1514a",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12161",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "04f0c911c241dc326ed8d7cf9453554ef90c8333508cdfeb511bec50e07ae8bf",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12184",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "fe4c992dbaffb350a57bee7850b9e15edd8439a75584e39e1cf43e49a6181674",
+    "word_count": 18,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12194",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19486",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d50cab8c3f12ea8d77f61a3fa81af7a0bebdb3c0fb2f4c94aa037b23cb146185",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12211",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19496",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b0a5e77b99f719c4773487a5195ba746b0cd66a6946da500fc5fd4db17824933",
+    "word_count": 14,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12231",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19510",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "11c6f36dfdfe4fa2642b53e100a3cd589540a56fdcb4ee932a7f1f364aa4c59a",
+    "word_count": 17,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12239",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c9aa7c832f726031c7158268c96f8004cb7d9d183042b72d123eeb672d7b9899",
+    "word_count": 15,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12244",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "9ddaf7fe80736c1c44f1f207384dd0cb844b4dcb4038cc77c1c7ae36582d6191",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12253",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19525",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "57c4e5463a5ec2890d13281ec5cdcb05da6d600d34ec34ea626b2ff8cab3ffa9",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12256",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "769a74bf547a6e05b6440c514a5e620af3240951bf1615239780735866538930",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12266",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e5b0b621d2d1f481f5ecf93b47fb729abfe65bf11da11aa2979c789fbb7953d8",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12316",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19562",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e19210494adcc761c7423cd581ad27085eb3808edacf30e2544473c846bd6f95",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12329",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19569",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "73d51d6756a57f4070c3876a942e138b086e8005668f7c6a1cbb5f5f679d7a49",
+    "word_count": 1,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12334",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19573",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7046322962103c3a67872c209fdca9ca6148c6513de0d3f66493edaebcdc0c3d",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12339",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19577",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b6975447215c6c53fd4442682d20f579a4dd40874fb7c2c034a76070875b6d86",
+    "word_count": 3,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12379",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "6d61d2b5c55674889fba861f40ba199103b29bb50fc64f4e754be13689534b5a",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12383",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16322",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "68f987a499a88284a41c29c968b90c87cfcd4cd74cb22c70120e32ce86933b3b",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12397",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19616",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "df2dde4a607c63200777e30d33d3984133331e9569c227a2d7db104a1770f572",
+    "word_count": 19,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12401",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19619",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3c7fda6117d406f9d0caf1be6ae2c605b554e24fb2d1dc78b464289b36490ff0",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12403",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19620",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "aaf18448fcd0451eb88332a5f75c3ec07865d1c096e5f76c94b443eab1ccb840",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12439",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16327",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19648",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "cb0095488a28b0f00e8a7a95e1a12531d4e8a1da0398c65395a046d303fa42d0",
+    "word_count": 14,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12489",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19669",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "9490fbb61e28ab854a9e6f58e364947a95bbc1040e84679b3a99e93521af0880",
+    "word_count": 16,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12497",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19675",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c754e6a4389e15520809e2d7364b30ae23a701ecdeb74c5b3ca9770b8639027b",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12516",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "da4f47e2709430349bc3d2dda6a879be601f5e2a6e8304123deea8a327a8bf35",
+    "word_count": 2,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12571",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:12611",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19718",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "42a80edd3cb455f2f1897d7d981486db5400ea2d7d7a56c1ffb1ba7cda28ea4b",
+    "word_count": 12,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12596",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19728",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5a290cae30f0b1072b50308cd78504ab4d9e350ec9d965c188ffc720b32dedbd",
+    "word_count": 3,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12615",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16341",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "cfe3bc64b933102d1b558b71432523a939b18855e875426f43c3a28b7313a669",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12618",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3e618f18b9f29f71355fe67ca1446721aa1c00ffc3f6d714f0ef45964dbd61be",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12640",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "47f530ae11748e902be3114b61610073566ac8bd5fbdbeb4504e7410b6329be2",
+    "word_count": 7,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12652",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5243ba51d1e62a12988fea821c4bac7e4c90ad57a72df36ad55d33068c346388",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12654",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "afa72cdf3420184159bac526c12764bf1c1f0ebb0eb4123a30c7994b94703308",
+    "word_count": 5,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12670",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19763",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b9074b4b851aa726e5d27078b753e55b637ccc702c1b8f5fc036eebf48af31e9",
+    "word_count": 2,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12706",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e93b682a09ee4d5fc68c8b83d87069269a3a7c8f8f1f37c4543ee5e16a465244",
+    "word_count": 2,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12711",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c84f3533d24ad547b4ec4eaf0a383425546bcd4bdb32479554f3fdb3cdf5a6fa",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12715",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "9cb7892a721c2d78338e18b2b1b161d3edf55468d709506e8b610bc10877101f",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12719",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b377e370b3dc6e995022b391eb79e0fdd8b95a4189237e9b6717e4fd0fd9812d",
+    "word_count": 2,
+    "category": "source_or_read_more_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12726",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c162af9b60ac4c48a82b71373114a5222f2613d5a6fc3a19e8901ae9e97d5f15",
+    "word_count": 14,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12738",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19805",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a093df9bd56d0365b9f3cf056d7ba51b4ad7edaa42651d10181a058fefe11a55",
+    "word_count": 19,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12748",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19812",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5845b8ca66784cffdd8daaa10b9dd3073e4cb998b8eca8c5719cb8d01035f678",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12755",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19818",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4149da50d3abcf4c7e61a573f297e48a91b155cc4021725d5db0c2aa34e4e6fa",
+    "word_count": 9,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12818",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8e40712f06d8e0e3a5ffbac1cb0450f0d4dbff43a654df7865d5e7fcb8bd6c9e",
+    "word_count": 15,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12822",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8671a5f9f51e0d2b49ac8d33ec0fc285d86c0f1f5b873b78fdf9fef6d6387b10",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12874",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:19897",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4e947f56a20de059af994e19c0b64fcd0c3b8d6dba1dc27dcf631eb3f6cac6d5",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12917",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "386ec8e1f98863b02ed8ea92ac45128b4037402f8ab1e79a3ca8938d723a8a0f",
+    "word_count": 12,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12944",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "39a21e03b33961f1f8e9bae520035878098c6c0b26f886deb4b87daf49abf1ae",
+    "word_count": 18,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:12982",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "78a5b75fa0f95ba37ea8ad5db6f2cb0aa72e4890f5ec88c764746c4b750bbd7a",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13037",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c8e3e8a3602fd3312fc94c3615959d40486fe779b2a16b70961d6183dc40ca2c",
+    "word_count": 13,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13039",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "ba37236b6155081a861c9e7704a3fab3ae035d942d233529a686589136c7e904",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13057",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d75cba29dadb9dbe8b7602ae9c49a7c569800d0f7678f5ab7e52fdf89e7df02a",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13071",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20012",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f96240c0842c6cd40a225789c05b2670fe93d02f8ee5113cb83514df485d73fb",
+    "word_count": 16,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13145",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16434",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1e6febc2e24674a0b3d571deb55d7f6fbf787948fde09a7fb8a10c99a90f2994",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13147",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f5b231f57a0b77c0188d7948b8849120ce519c8f3c7532cc8bc2400a227b9df3",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13148",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20060",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7e312c529e69e9c01e528b194bb20b616ee2aac13e386d2e3ef827235197dfe9",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13202",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16444",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8fc882b0cd6f2ae2307a21009e7d6c0d357cb3aabb360a66bc55d4e624af1794",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13222",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "12a4e9e8613924c22bc22e81c7315e46ba780d3275d44e5594981dbc5d392e2f",
+    "word_count": 3,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13233",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20111",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "214181935e347c491bb3709a92d9ebb4d159d60a2de7ae7e0a724e05c58c6ec0",
+    "word_count": 19,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13235",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16450",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "19e7e1afea9ba16470496109f094d779e6dcbc1762fffa9d87a9abf2e1494805",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13333",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20163",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1c1880ff8c03f621ec1e11fe7dee3222918c639d39bd428f98e375a7549a3c39",
+    "word_count": 14,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13335",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "04d44428c261f47c868d227560faeb80048c75780bee370080f42cc9c9370af1",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13340",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16477",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3008c814fe46edd0beee9c37a35ae391a8d4e9019f17c0bcb78249a47ab468f4",
+    "word_count": 17,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13347",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16480",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "076c26b553118969ddc81bf90911cbd7a4f72995603a67ca3d44a0fa677e9715",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13375",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20189",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e9d5c6559ad52e781958ca806e655cfb687d49e5fbfc33d5c7b76cf8ea48e1aa",
+    "word_count": 5,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13397",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "ce427da4e2e48900b78f1a791637a4d99098691408732b41bd589ef0089b4292",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13398",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16489",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "6559196f50f71268829c95ffd68dcb9580d7b52e6814e1b94bbe5d1a4dab0292",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13405",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20209",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8380703c212fd1eaf1ddd0c9c295d7c872ec2bd2a72b4eee3f13e20e8e25a9cf",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13407",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20211",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d4121783554df7911337801551dfcefd75c2358b52a71add4bd391e1b32c96b7",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13436",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20230",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c0fc56df11108adb4ffc2fe79c0496753f97cb78734130b9a5d969f7b5c5c932",
+    "word_count": 9,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13438",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c43c0eaed13d96ab22e6236458faccad903ba9ac5c9c7e21cdc740e1f9b0c8bd",
+    "word_count": 11,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13462",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "08797dec0558f5d8224ee8e356197fac16bbd1c6c9b221c9af4d1b0703dd87da",
+    "word_count": 4,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13466",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2fa0bc9d40973451e50fbc17c3b1e2170119469c74cb5a54b098ac70dbb12b46",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13468",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "058f06ded17a5a487d00d567be023279446b588e343eff07b153f24ac973f999",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13470",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b67f82499bde02bd7c8f040cf752dea8c14ca0630a62d96fa49d3f6b27ced2f2",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13490",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20255",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e55ec24da7df012f8a127242c5e712971eb94180216fb17677516d335540884a",
+    "word_count": 7,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13507",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "80d982ceb19b0883d0e688b6808dd2e3ac56cd611d7322e10870cfd808590bd3",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13536",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "afce289a58fcb80a342d3d98ffdd0527476056b01b2a8a357d5a554f9d7c01c3",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13543",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1f08b0152e3a1ab9e3ed7b420594daa8ae704320bfd751055995a6d1c888ad62",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13551",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d3b2402caed5bbe87f9a7de4f53263ebf2feafcb5e3ccbd34621d92462cd8150",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13562",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16511",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4d63413412a631867c5ae5c30661f08f05db737b3844bb160780220eb1208744",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13571",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "65bf831e1478e3483d0aace0237defaf7b1ab4943b6100de10678c2c08781f1d",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13574",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4c1ada7e41c6aadcb129a5058963f670c35599510a61d22be0e6737b756a91bd",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13576",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "bff5be07267f961b1cad187ebb17b96f1b05ac1bd3c1826f72b7efbf426b2a65",
+    "word_count": 3,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13581",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20335",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1e982564437234eb50a808067395e60c3d79e670df6c34f6924ec06ca5c9e9c6",
+    "word_count": 8,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13599",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e77d282cab9fc1d8b95a194c823e1c799a5237ca315fec1936825ffa1b6e6402",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13605",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16522",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "62267cd614ba0853611355af10b570d9d739445cfbcbaeb21656f8e9d1a6bf2e",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13606",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "289a22fa47aed6c3b51a9b2c83f3d95637318d013ba9a07436a99cb862c9ddc0",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13613",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "62bbac10cb83a2c48c089f6a3ea4770f8e98b3acc4035334c8f646b48d828c58",
+    "word_count": 17,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13620",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20362",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1546a31c1a49cffd29f9f2cd06eb34722ee25163837123a761032a215d95fe3e",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13622",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16530",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "af9d21a99db1709f7d62516459fd9608e84ca3897288075242eba8bc8fbc18a5",
+    "word_count": 3,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13630",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20371",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b2baabc348a9014bb6b397b80d3c79a4709381bbf13c8990cfa46424024cd89c",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13714",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20444",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5da7ce666ca1ba4887848734fa34cf5b53ea27eb374bfd5f720aace9beb6953f",
+    "word_count": 12,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13723",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "31a74135fea775d115724d68e1904eac76c53352b7c083c4e564674db1397aa7",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13725",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16566",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "eec29517839db262e77dd504f8880eebd9f5de3854a63a90eb824d9e8ece6abc",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13728",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3669eb7e02f46526f498ec18e82b1abfdbe6eaa7c207261f7eef20568aea6e52",
+    "word_count": 15,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13740",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "048235de76e473649d4585b249375fdc317eb8d770cba82ad528ccc7f9307dab",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13742",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20466",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "202fe5e657bf4d1bce5ce241186b42ce58835eeab67e33680df29bf460b091b2",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13790",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20498",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "256e7b29ca802d624ea06be3af8e15102af8acc09424208657483041c017fc80",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13797",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c5c92010f89df8f56082e5faf7c1cc119d5bbf009137d7f8becfbfe64fc8174b",
+    "word_count": 10,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13811",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3611c5252ca4aa7b1bc2ec7bf7e9f9ca448456aa7e7d8bae86009739bdf2302a",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13841",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20530",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7cfb828e22f0e6575bc704637380c588e02d58c44dadf0eff63e7c966d59e4f6",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13843",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "13f6f98c963b7402666c526204460cc69903755747027b59f1cf6c8bea28b1ff",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13844",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a8f5fca78a072b54562ed1d55e5af87796faac06dfb3824c173d362cc8747f74",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13890",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2e3e92062dba07d20ea8f800c1d4ba066ed113fe9622591ea095d5b5438e0573",
+    "word_count": 18,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13902",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e28f86c2fe99b5cc1bb31315bb15474487680ba9bff50b3965362234a8a9ebda",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13933",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16616",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20597",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4afa16fb85efdb94e044c594f7cafd3c458e655833eaa3b56b2a23881611d333",
+    "word_count": 4,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13956",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20610",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7df22343478f589976765395d799bf62f4b0318d492ddd3524b391cdbd7ba8fb",
+    "word_count": 18,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13958",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4081dff471add6458b61049e0c9c2a9f8e20e3850b4b8bb1e0d27ecd481c3fa9",
+    "word_count": 17,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13976",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "642aca94f1d12abc096d897e27b76d01f0b6a4afb0fa5b84b0cf5cb9f602b9ea",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13982",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3c32e922d533de94caa26ff8c81e45bf23684a64dc2b4785ca73fa47c1f2c7fe",
+    "word_count": 3,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:13996",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "645496abd69a624ced29de2ea04e67b21482d22d1b7269cd4b2b7defafed593c",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14006",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "0b32d19409c32d1fdaa390a7a43491e61d03d47242b73971dbe5dbb56f19d4b4",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14009",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16631",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "253cc00203e2400fd1598107b1add600965237cabce4336828871736a2da586b",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14031",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f06ee0dc4a5de6fda63b9286c97904b7970a392352fdc1b1f1c9d59dfc72a68b",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14047",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20683",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "feb835ff8e083a00e4ac615186fa1b87e0f661461dbebd14d14ef930a7b900aa",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14086",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "9e534189e82a61e32ba0bbb5ff0a5682196cdb5f0b5b2896b21c632633256c49",
+    "word_count": 10,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14098",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16651",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b77ee367178ab09b29ececb1bcfa21f3412ee0033e3bca93c9fb6de63fe47395",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14111",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "86b35fbc86bdb0f87a5bb49dab84e72b5c8eeea62f6d4bccb7c68c3cdbfaac08",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14115",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20738",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "09fa07129438c78f2067c5eb92f1e25b30c155cf8fd705692ddf99422673ef70",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14123",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20745",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c7fd834c8147b653b51468195272796cfd2c5cd59a6fa6b4eeccac4dd01825b1",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14133",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d029a0b14e93420b152197e667a72d779ba7ce3456a5680cc6d3735d7d01e1c0",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14137",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "058bfa1fb07d8d4f05f74e817a4049417d172bbcf32a9cd6112ca2ef953dce8b",
+    "word_count": 9,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14144",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7e31964faf2e1a8c195b02813a88e8a855739924dd5543cd3c31cec319768165",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14146",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b257e8633f774e5a87ab63021779606bc24fcf4fa229bf0238e609b3ed974132",
+    "word_count": 7,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14149",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "da40bbfae75f4fb9251253942cd0f50a0fe0c7400ce7856563aa90a9eadb61cb",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14169",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20778",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8085420613b15a7edd7f78826d6dce5abb4280e9150c3ce6e55e622308860811",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14174",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "70f0d9c8e39b82ceb4e011b23a58cccfa1c3d21aba0b7f9e513c45bc5f06d4f3",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14182",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5d6423f91c13be3590d73afa526e9d12176771dd1d78ada2f5cb9dd3d1a58a40",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14186",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "6c76e4dd4cb4b11021d646f12312ea66e79e7c78945505071d62a1827a337eed",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14199",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "047412fbefc45d212568344b1cd84bab23b8f07adc76d6189997fb4b833e2245",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14207",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "781063e32f017b4fb9b4dc8c2e4b858ad3ce0be8a1f9ec225daa66c764e36ec3",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14210",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16689",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "053d0d740664014110705b4d254ec09c590966a8e1f473afe7cc5821222ddddb",
+    "word_count": 11,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14213",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20815",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "bcc7e4a51ece75404a27e9f9ddbb4636d83c5ab100c6ca0fcff0c29fcc5cf472",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14220",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20822",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d16d99be8b43cb4bd4e6f4f5ce90bebbaaa150e271f6453514cab15d1f9d39a5",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14238",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16698",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "33d3f3234bd49cd0da53570ccedcc61c1e8fd34e12d715d06367433872c55e9e",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14249",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e874ef33ff81a70b358436c167974ede52219ee6bd5eeb7e1fdac48e2d8f13eb",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14255",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8adbff11208ab69593520d91cdadf1eaf025c72ad1b9ff9da2c9e25bf02d8e78",
+    "word_count": 3,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14268",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7cc4556ed915b4e5aaacf36ee9e558ac9cb5407ced333755e4091ab4a91adb08",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14304",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "ecb39f0c22c228f6b446570726d7996ecff4ed2da11f4348590aa97ff37dfd0b",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14322",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e6dfaf9d85fe6da2c5e8b0f3ab6c2a69d637a4d447125f00c1e2bd2207f311a0",
+    "word_count": 2,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14323",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20892",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "70fc978e038545d50729442591e97e86cd11ed8321fea5061441c04e8217e5d9",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14335",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "feaae09225b91a83592c11eae10362396892c5b19fc01668d67d24eecefa1978",
+    "word_count": 3,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14340",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20623",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20904",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "dc04933084183f296dec6b30144913e34655187d97bb5078eccc381465d8264d",
+    "word_count": 9,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14356",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20915",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f69973fde7f184bc5bdf3cb49d594a93acc51d1e13ef588d32873ba783593bd9",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14361",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "600019f376483a0fd1d070da16415efa1359ca27bb827a5cd36867bd4c7c45b6",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14365",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "57e76a0dac54bc42a9e08476d46ea76c3081fdd3f3ae198da689e4abaf4f48c3",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14392",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4a301a1657984ce0a6effee7484928a24f6d628736e829fe218167acbaa380a9",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14395",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20939",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7133e6072b21a907bb0ee9b504654e8cb337fe89c8c3e2690abdbcaa5775a680",
+    "word_count": 9,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14400",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a4e9a14c1fa48d2fadce218adbc25da10ec22800bc6f4df078a72a936ae9e28f",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14414",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c74bfeef0f1fd297dfcc66c2ff5084c9aa53919531ca542ba1b42b410c77cc82",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14415",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "6e508a3883e85db681f78210dbf94988474446f5e42728e80ed68db379280272",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14416",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d68b40e137a16052bf8de52823ab214ef8fd62ae889bb5e59870e837f15aaec2",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14422",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:20956",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "db4670ceb6f1ad62e3a884d43f992f48874188e4885d2f49fe99f184cb832d1f",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14428",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "73089c3c0dd355f1324e5353d4cb5a5d458c6a1ccce4b3c0945869e3eab035e0",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14443",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a58a8d0459349ec40e4651e5b94dd1e1a1f49b9d3dc68d1eeedc50773465d60b",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14446",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "62de2204f06e6feda193d0bf9c4be403b1f2d642e2be023ebd8ae81eda66e29b",
+    "word_count": 2,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14458",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3fdef19fe753e29bf58a9500d17c02282fedf3dfdd0cbaa811a4e8243f2f34e7",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14505",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "9c2451d7fdaa9c5fbfe80b9ce6e0fba9698b6157f312d60c5b18905d89138215",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14523",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16780",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "9678f0f657af20f415f73bd7bce99d6b77322b5a48f86d88d8482518ceceea3a",
+    "word_count": 17,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14543",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "41d9c1f554fd7dcb15bfa833caddf72a4bb7fe13239433cb1a05569ff7727c9c",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14574",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "6255e14abc09aa5c8882cacc761f506793fe5f5b329ae23d38482ae8bd046e45",
+    "word_count": 1,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14634",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "9b747b06ed439ada979e0d18abe9b14bbe06eb3411fbf22dedf7647f1f41f605",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14668",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21135",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "78da4dcc43bfbf4d54385fbbdbacf98cd4fd1a54b1427b17b53365e1b69ea1fa",
+    "word_count": 16,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14684",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2ead4bcc90988c2bf634703fbc1f5d880601d7d48f58b7481d4e529ab66a630c",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14685",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f07ee45d12a7621143449d2e4c67b820371404875e629ed97193e5cab484d81a",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14689",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16856",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21155",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a08642d86902362831ea899314f98ac8a3446dd64906ad4c785b761f28e552ad",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14700",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16861",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "51e0d98b51c5608f5c8eca06797eac4fad24a5b17d094f9a7b1b490b2c773972",
+    "word_count": 5,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14703",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "ae47f5f4ea481a6f5a6ff9d172779677fda155c7eb2c0a5cead580d9f862a0b8",
+    "word_count": 10,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14712",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "100045ae2e26b6869ce20d11e88b934740a376098c74a8d8932fd2bdb183699b",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14735",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3ad9f97d1bcc603abf15ee22096c81e909098e54a69c59e8cb3808aa6e6ca83b",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14763",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5de877e2210b7f2d1eb68e125eec85d5c1bdf9a179f1e07c6714df71525226c4",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14782",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c01fb80fa3a455301898c50ca2d0193535dd561cc900557c90b005e7bf229ca9",
+    "word_count": 9,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14789",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "56c0c4f1b26e826d4b86ee9e9456da4f68893524d2587cd352c4f20b979591b9",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14810",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "56ee9885e567dc20859f9cdec5effb0e8c940e25a4865b3362627ceaef4a2265",
+    "word_count": 10,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14821",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "90b07937ca78d0b800fb2d26da8b60a0dbda6858b1bd5eabdcbbe259a1ba2356",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14841",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21251",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "54c91210eb4ce1ee20eeb7823dd417e32a8f91472772b03b7e69a4f77ba612ae",
+    "word_count": 16,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14856",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a9be3d03943cdbfb2d4f8e2e9c8821b2d90d683d0e3c62f64c17f32cc4e97fdd",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14867",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "6a5e8b020a326cb0c560a4b565b87e267f678d6263e88d8c85c3446eddfbae8d",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14876",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a0701bbaca193afef6800612579cf435d52e2516ffdf4dca0906bcf0e941e02e",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14954",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:16978",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "134559171c7b0b68ae7c45770065b9a240777bd1f1bce913a0f5f56fb6ec54e9",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14968",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "69dba10f5e4b8d277caa1c4ac584ee8ccc2545a8d013a83e89e8b95226a5b1cd",
+    "word_count": 15,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:14998",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "6e99be8607d2c87d6bc91766ace43a3a90e15051f93f62630bf4306dbbe220f1",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15003",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21378",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "ad2aa0b15e35ccc8ec699fb284a4304df547771510aeeb886e95cb5511bb3a03",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15012",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c97ad3e46a0cc625fbb6c88f4aa265cd4dc9a152ea62052198551c9a6a326938",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15032",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "09f02172f6c2dc45af09a644303f736d599dd21012da1c71cc3a2fa02b189270",
+    "word_count": 14,
+    "category": "claim_like_or_headline_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15061",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b134d20d5128475bb15f842f3f10e5553f4d0954f8a0b779fcb4bdb72931fe10",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15063",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:17025",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2fb462b4c023c53c601fa68027f55d6051ab5c2ad1e8b6a0b2506202ccd31097",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15067",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a821e3bf66637a069276f597ded332e733fedfc0803a4f42f35bcaeb9a7261b9",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15068",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8fab49fad786c9d2374df056fc680970c90fa948c9268d45b780ed936e71edb3",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15107",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "053acf2f781294a320f439cc5d2cce21d7345d802a1c5ec290f1ccfc3639249b",
+    "word_count": 9,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15131",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c438622c2a7d568de3f30475d95af43cc4d961abb43b87c8c1b647d8d5d2d6a0",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15198",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b6d1689a5c77686b5ec3124edcfc04951b6eb35ba17cd98616a7b38e4baa89ca",
+    "word_count": 2,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15211",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "912688c4502c6be400e3dfd58446a0f51e05590aa2a7a9728ba33982f84d95ad",
+    "word_count": 9,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15215",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f3ed147dba1fc8906a2d51812ac8497aff069fd0e24df5c430d8a0a74adb9f43",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15232",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "68119360ccc260d2151ccdd2e784c78968cdbd2113182fbd6626ad17695a1ff5",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15236",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "277f309e7a614468900f8f38c19add501eaa6bae7d86d415e246e09855947fd1",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15237",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a43023e94a85ce16694ba3e6e724b0e4b6b398e934fcfd0ad571238b00a5e775",
+    "word_count": 5,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15252",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "805e34d16a99bf5efc325a87dd844494866a680ab5aa52b73c8f518d997d8ac7",
+    "word_count": 16,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15259",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a418fa45e37e97dd6b6dbbbb8edfe29d56deb067a58401d6ed8628accc84baa4",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15268",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "fdf5bdc27c4c8ae71239adfcaa508dba5d55b6a06a8100c8044213ad2268f571",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15288",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a4b2b60d9dcfa3ed0ef6b214bfd9a610c729fd27d65c623ec9dacb0820135074",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15300",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "525450a93ce1f566f575265af7adf906e0aa37d5e8a2f9395322896a8c0d2a4a",
+    "word_count": 2,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15305",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "dae515c58d492e6dd61c30ddf705d08c3257b61d0bd549ce2c25944fef8e4c12",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15307",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "24a335a47f9c1518fbd8b5154add85df3ae460d7240819cf36321fe597f7ed62",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15315",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21498",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4be68e4b9488ed01d17c6f709f3ce2cafebe1763500bd33f04db4102d716a05e",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15320",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5547cb31d2d3d4d393c46423274bd6d22cdb23fe1b8cf8cf16c67c098cfca91b",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15326",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "ffbfa6dcd0f1fee5109e3000ed0aa6ad46d4be1d04bc7f4bde7afaa17c0b0d5b",
+    "word_count": 17,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15332",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1904af45a251b36608ad622bafc3ca24a880deaf313d4126b8e8b19a8378e4e2",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15340",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1fcef3dfcb39ad733308ba14e858d313629b922e9035ac72240918b9d75e4420",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15343",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "af93a935c21d067fd1b35a2a7afe07b5b82ec81017c2f33c5b5b00f61066844a",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15376",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3a76a44fa2f889fa77af03764bf3d709f0d048dcb5b2975a52f72acbfe230110",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15401",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "44ba58143671327cba58870e2ccd91a123b30ef168777fecb572ed8582b6f0fe",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15403",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b54a90c8e022cf5d2fb73f5a13324307b408c28af9f1fe500e81313c29152b3d",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15411",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4ddb561f552c24d6d764a43a420d81eb002936894ea5169277629407b2534686",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15412",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "306b312404186510a71a9cec67109703ee02d34712422a966c6b3df9ecaafe77",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15413",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "27a849852fc01da62d1fe69863b78e19c515fb8456bbba17c3dcad71b6f7143f",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15418",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "75dbc916836e4517ab30bc8f12d9fa9695ebbeb94b84469bb0bb3630e7e9ab66",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15419",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d2c116e632a1ae8404740183c6a2d6a84a3482c97bc61d739c7f413f8f439cbc",
+    "word_count": 5,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15428",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "135bf36c4e164b1b32e851fcaf0059e4bd3077541275a023d690193b1a380eec",
+    "word_count": 3,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15429",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e5a53ad58a4b5df12c03d7be2c5b00b5826974f5bd9905b3e0b51c67585cbace",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15432",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "8c5e0dda23f8cf714b8b9d6106aa89c1c274f4c0e1a222dedf598803ef446fec",
+    "word_count": 5,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15435",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3cfb7465d7e2fe1346e04657973abad3fffa00fd5cbaa6cd1a12c249e0b209f4",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15445",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7eaeabac80bf9c3f9bb3323bbcbec657c6bf9c738da8af27688decd2a3d7cbd0",
+    "word_count": 4,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15450",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "911c3df1a4427af2ca3f2bed73cc6a90014b27070fc8479dfa08b272c7a16d6a",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15475",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c0b25345c4add17cc52ffadb09ce95b92b900ea0173db03dcb8304bc4f5a3eb3",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15508",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c14f5bcb79078ebda60c1c9955b50ace9b50d69189cab13ece22f82648723fc9",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15509",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4084e1c79f1d2b21258949d58b405990f8a156cbffff6a0772b5dd036082d5ac",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15582",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "ebaa8c7b48b7e619592e17f17a04cb4ddb0d819c8302eb8ada9db596f82c009f",
+    "word_count": 19,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15609",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "ce33fd5a203665cc843c05f97bb05eee7c2f4380f28f6dfc55d4665fcd43dad8",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15632",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d923c788d1d115c49fa7ac9c9c14be7c8e6561a37ffa46c0478ddfa2b1f691bd",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15753",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:17378",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21790",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c2dfd0faaf706858b5fd61de2374e5131be454926db6a6fbcb9117093d786052",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15840",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:17433",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21870",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3d31e2621bec48ee31f9a85a8a8a501ba46c0780fc1f8550d624f5963201e922",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15841",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:17434",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21871",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "05efe0db70e7f21ced32416daef016e9d0eb714505d32e870903a91fd98b7663",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15852",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21883",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "9393884946a717684caad6d3fe9499780486e2816885d63fda7bab15e16102d6",
+    "word_count": 9,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:15876",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21910",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "b9776057817b07de09b14bff2ebbb7d2e9be64a43af3d8f96ff5a5aef5997745",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16387",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "f64b18568e756fb191332c846c516fd39a6dfd06c6f21cd1e0148e85a74a1015",
+    "word_count": 8,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16438",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d664664aa7b7dd255d8e1fd6f90ec97f288f26df1a3dce0aea67f9fadc483f4b",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16550",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "80a1ded73a82f354249ba82377885b0b017c4629e7a7216db8a483e51ee98ef7",
+    "word_count": 18,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16580",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "cf3f31056edaaac7381588d0cb15e0e60cd8c81b65702f2c90e7b0a2d0f7529d",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16594",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "c82fc3cb6ec3c0910b23f95d221b060687b768588f4f653ef488a767f66433e5",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16624",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1b420c997834e6a1536426273da384b9a7358202ed261a2ae96b220e991ca465",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16663",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "26eec8ad3dd00231009f95062506421df55eee4f7f55253dea8995ab132a43ca",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16706",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "bfeee4b6e22bf62bc8ed0c249d1a47b6a5ddbe2e02873dfd2cb88e266333868e",
+    "word_count": 6,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16800",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "728bdbc510730dfa1dc63a8272a8184e352283eae2e941bcb17c08cc9daf344b",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16811",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21078",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3577dc4923f2d94355b664ca8074056a74a05ea69fdae1abe7ea8cc88f640d2d",
+    "word_count": 17,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16832",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21114",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "481b158c1e21d4465dd2307c9f403668b41cd72f1a92c1eba50866fe0c285dca",
+    "word_count": 10,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:16974",
+        "label": "fake"
+      },
+      {
+        "id": "isot:Fake.csv:21345",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "37d94dfff5fb2a722989925ec4200382299373917af0d5c5c2a2d1458ebd3ae3",
+    "word_count": 10,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:17050",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d955108d99512c7706dfdf39eb8104b0de42b34e5896ba9c401c08b15e3e3132",
+    "word_count": 5,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:17131",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "5222260758711b9a6c50dad73fbee961cf97640c94792e399b843577bc8c4995",
+    "word_count": 16,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:17164",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "be121b700640f2f900626f5cd654f01693ec5661324e3f609fa569efff5f84d4",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:17174",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "1a19e22dda3c294fe03a255839550debe41b3f308cefd660d3100c0035d2f9b4",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:17213",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3a282c38dcfd403bcfdbde2fc984f21ad59e439c69531d9d65cb10b23e8eab53",
+    "word_count": 9,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:17226",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "02d8bb3cd464e8100e81796154f260a9bcff3c04b4f136fedb0c0f3e0d15ce4e",
+    "word_count": 9,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:17237",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d6eb860b745e4ff6e50b17d7671f43b1710eb5c31ae80bcb1a82c35238c78ba0",
+    "word_count": 5,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:17344",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a7abba2d7182c21b849f468ad0eb4a7f830a2b9dd304c84eaae78085df451c7b",
+    "word_count": 16,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:18747",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "63b14a8a53ab6fbfa308438145162836449bdf8a6fafb8ae14bc938f09846343",
+    "word_count": 10,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:19171",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "6fbb92709d852e52b718e29f26af704fa7b0006d29ee9c3c2a801938c53ee8c9",
+    "word_count": 7,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:19190",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "7b3043976acf57d930d84d9ba0bea857cdf712aa3314a09667cbd82e24b8512f",
+    "word_count": 1,
+    "category": "url_only",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:19253",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "414c98ff932a6f22ab553386bd73c8c99b5059c734d7fecc6244e014df2bcb11",
+    "word_count": 3,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:19256",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4100b614d5ffb2fc6793b805639a591ed7325bdca8fb6076b4a0c8fa6b3fea27",
+    "word_count": 4,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:19904",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "e1629d036560ffbf2e943ba60ab8082674b091ea6c7e66fe1e2668a0ce192d51",
+    "word_count": 15,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:20018",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "66909aa3dc19725738750e0d91b0acf4ac25167923b7f533322bcfd82b9944c7",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:20113",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "3ebc0518ddfcb16cc2baab141a7f1f7e86c73a456d0bb1abd5793fa602178bf8",
+    "word_count": 12,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:20401",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "01663e24b8e53a38bbedfc242ae3bfc69c0ca1836212979db48491c54822e04b",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:20619",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2452af2dd43991805dc738270d2002424f9afb3e092bc1944b99ca305ab0ee76",
+    "word_count": 18,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:20641",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4d38eb3c89a2bc45eb2d18942f44d6f411ed7ff5e6a9bb16ba0641200ad0bf04",
+    "word_count": 19,
+    "category": "media_or_external_content_teaser",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:20755",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "94e0783c76d65f30d47b6a32bc9cf17b93cbdd60995b5e3ce49b3315dd251b2b",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:20765",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "0c19e79d3d9e0484261af255bd156e8465a55469c2f9a1e66c42b9387a2e1a87",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:20962",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "fb7b2e1a9a14eb35dd897acc1b6f76ca41cd6e06c5170162ccbfd9933c025060",
+    "word_count": 7,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:21210",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "fd6c4e657d59f5cc542366057bda8d0742a22183c3d479dc2e5f72af35c49292",
+    "word_count": 16,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:21456",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "a376987b11287681e275752298c379db90d520c885a48448365be86b6140b6e6",
+    "word_count": 6,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:21504",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "4f083521e300be44e94dfc948e04953777ac3da5d43770d72fe7b60959adaf7c",
+    "word_count": 13,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:21644",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "2960e80cd4c13d71d5ca7872b02df9ae2d91e3da9d7119f8bf511d75e2d094ff",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:21646",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "59e73599074813ecb542fbfa59e11a2e5219d7725bd960f5422eccca7bfea4eb",
+    "word_count": 11,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:21660",
+        "label": "fake"
+      }
+    ]
+  },
+  {
+    "body_sha256": "d41cc385d63773ea522fd1182c1a590225c358fef0bd0575f7d4e974e54d0f64",
+    "word_count": 14,
+    "category": "commentary_or_incomplete_fragment",
+    "recommendation": "quarantine_from_article_baseline",
+    "records": [
+      {
+        "id": "isot:Fake.csv:21667",
+        "label": "fake"
+      }
+    ]
+  }
+]

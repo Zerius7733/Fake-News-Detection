@@ -1,0 +1,6 @@
+# Preserve the original bytes of the frozen research artifacts across checkouts.
+/artifacts/** -text whitespace=cr-at-eol
+/reports/dataset_audit/isot_near_duplicates.json -text whitespace=cr-at-eol
+/reports/dataset_audit/isot_quality_summary.json -text whitespace=cr-at-eol
+/reports/dataset_audit/isot_short_review.json -text whitespace=cr-at-eol
+/research/configs/isot_quality_policy.json -text whitespace=cr-at-eol

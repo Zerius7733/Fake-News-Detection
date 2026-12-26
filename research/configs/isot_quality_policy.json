@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "status": "recommended_not_applied",
+  "snapshot": {
+    "Fake.csv": "bebf8bcfe95678bf2c732bf413a2ce5f621af0102c82bf08083b2e5d3c693d0c",
+    "True.csv": "ba0844414a65dc6ae7402b8eee5306da24b6b56488d6767135af466c7dcb2775"
+  },
+  "scope": "Complete-article baseline; exclusions do not define a general minimum input length or label short claims.",
+  "exclude_blank_bodies": true,
+  "quarantine_short_records_manifest": "reports/dataset_audit/isot_short_review.json",
+  "short_policy": "Quarantine the 500 record IDs listed in the reviewed manifest, rather than applying a new length cutoff to arbitrary future datasets or product input.",
+  "reviewed_record_quarantine": [
+    {"id": "isot:Fake.csv:10676", "reason": "near_duplicate_cross_label_conflict"},
+    {"id": "isot:True.csv:3320", "reason": "near_duplicate_cross_label_conflict"},
+    {"id": "isot:Fake.csv:22449", "reason": "broadcast_promotion_without_news_article_body"},
+    {"id": "isot:Fake.csv:22452", "reason": "broadcast_promotion_without_news_article_body"},
+    {"id": "isot:Fake.csv:23232", "reason": "broadcast_promotion_without_news_article_body"},
+    {"id": "isot:Fake.csv:23235", "reason": "broadcast_promotion_without_news_article_body"}
+  ],
+  "normalised_body_deduplication": {
+    "normalisation": ["Unicode NFKC", "casefold", "collapse whitespace", "trim"],
+    "representative": "First eligible parsed record in fixed Fake.csv, then True.csv order, preserving original IDs/group provenance.",
+    "cross_label_conflict": "Quarantine every member; do not choose a majority label."
+  },
+  "near_duplicates": {
+    "manifest": "reports/dataset_audit/isot_near_duplicates.json",
+    "word_shingle_size": 5,
+    "jaccard_threshold": 0.8,
+    "policy": "Keep distinct eligible versions, but assign connected components wholly to one split. Similarity alone is not a deletion or relabelling rule. Rebuild components after exclusions."
+  },
+  "additional_review": "The reviewed broadcast promos are confirmed examples, not a completed audit of every longer article. Source, date, licence, label semantics and broader content-quality review remain separate requirements."
+}

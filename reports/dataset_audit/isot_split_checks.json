@@ -1,0 +1,99 @@
+{
+  "dataset_version": "isot-article-v1",
+  "passed": true,
+  "split_counts": {
+    "train": {
+      "records": 26791,
+      "fake": 11960,
+      "real": 14831,
+      "groups": 26530
+    },
+    "validation": {
+      "records": 3828,
+      "fake": 1709,
+      "real": 2119,
+      "groups": 3785
+    },
+    "calibration": {
+      "records": 3828,
+      "fake": 1709,
+      "real": 2119,
+      "groups": 3793
+    },
+    "test": {
+      "records": 3827,
+      "fake": 1708,
+      "real": 2119,
+      "groups": 3787
+    }
+  },
+  "pairwise_saved_output_overlaps": [
+    {
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "record_ids": 0,
+      "normalised_bodies": 0,
+      "duplicate_groups": 0
+    },
+    {
+      "splits": [
+        "train",
+        "calibration"
+      ],
+      "record_ids": 0,
+      "normalised_bodies": 0,
+      "duplicate_groups": 0
+    },
+    {
+      "splits": [
+        "train",
+        "test"
+      ],
+      "record_ids": 0,
+      "normalised_bodies": 0,
+      "duplicate_groups": 0
+    },
+    {
+      "splits": [
+        "validation",
+        "calibration"
+      ],
+      "record_ids": 0,
+      "normalised_bodies": 0,
+      "duplicate_groups": 0
+    },
+    {
+      "splits": [
+        "validation",
+        "test"
+      ],
+      "record_ids": 0,
+      "normalised_bodies": 0,
+      "duplicate_groups": 0
+    },
+    {
+      "splits": [
+        "calibration",
+        "test"
+      ],
+      "record_ids": 0,
+      "normalised_bodies": 0,
+      "duplicate_groups": 0
+    }
+  ],
+  "fresh_near_duplicate_pairs_verified": 384,
+  "cross_split_fresh_near_pairs": 0,
+  "raw_files_unchanged": true,
+  "checksums": {
+    "data/processed/isot-article-v1/train.jsonl": "f204856bcee9e71814beeff13548542d261490cb1f32520fd2caa9fb0f47d9fc",
+    "data/processed/isot-article-v1/validation.jsonl": "7ab0dc13d1f435b83a8e3a3ba45be2af54b7989c2fceed55c00234967f42da41",
+    "data/processed/isot-article-v1/calibration.jsonl": "c99129421d652b6f345c67ea7468fd3c68cedb80371a1c11bd4a3c48c6cd60ee",
+    "data/processed/isot-article-v1/test.jsonl": "f00c47fa34f47e48121d146ff655fd3d7dbc80d505ae4fd4d6ccf33b0fe45a2a",
+    "artifacts/datasets/isot-article-v1/split_manifest.csv": "5503459bf1b3ff5ca9ee315a35246c0ddb06d55c5bf94acc765545752c23969d",
+    "artifacts/datasets/isot-article-v1/preparation_manifest.csv": "a5bea0b35722680de774df1945b85cf963e93b04b4e833c4ed47c7eb4c2a50b7"
+  },
+  "reproducibility": "Seed 42; byte-identical preparation checked on synthetic fixtures, and real saved assignments independently reconstructed by the verifier.",
+  "limits": "Lexical duplicate protocol only; not source-held-out/chronological, nor an exhaustive paraphrase or containment-duplicate guarantee."
+}

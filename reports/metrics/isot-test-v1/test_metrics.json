@@ -1,0 +1,639 @@
+{
+  "run_id": "isot-test-v1",
+  "dataset_version": "isot-article-v1",
+  "split": "test",
+  "test_records": 3827,
+  "test_groups": 3787,
+  "class_counts": {
+    "1": 1708,
+    "0": 2119
+  },
+  "results": {
+    "majority": {
+      "brier_fake": 0.4463025868826757,
+      "log_loss": 16.086375748265507,
+      "fake_class_ece_10_uniform_bins": 0.4463025868826757,
+      "confidence_ece_10_uniform_bins": 0.44630258688267577,
+      "accuracy": 0.5536974131173242,
+      "macro_f1": 0.3563740329633367,
+      "confusion_matrix_real_fake": [
+        [
+          2119,
+          0
+        ],
+        [
+          1708,
+          0
+        ]
+      ],
+      "mean_predicted_confidence": 1.0,
+      "confidence_minus_accuracy": 0.44630258688267577,
+      "mean_confidence_correct": 1.0,
+      "mean_confidence_incorrect": 1.0,
+      "errors": 1708,
+      "high_confidence_0_90_records": 3827,
+      "high_confidence_0_90_errors": 1708,
+      "fake_probability_reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 3827,
+          "mean_probability": 0.0,
+          "observed_fraction": 0.4463025868826757
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        }
+      ],
+      "confidence_reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "count": 3827,
+          "mean_probability": 1.0,
+          "observed_fraction": 0.5536974131173242
+        }
+      ],
+      "per_class": {
+        "real": {
+          "precision": 0.5536974131173242,
+          "recall": 1.0,
+          "f1-score": 0.7127480659266734,
+          "support": 2119.0
+        },
+        "fake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1708.0
+        },
+        "accuracy": 0.5536974131173242,
+        "macro avg": {
+          "precision": 0.2768487065586621,
+          "recall": 0.5,
+          "f1-score": 0.3563740329633367,
+          "support": 3827.0
+        },
+        "weighted avg": {
+          "precision": 0.3065808252928168,
+          "recall": 0.5536974131173242,
+          "f1-score": 0.39464676030797513,
+          "support": 3827.0
+        }
+      },
+      "model_state_sha1": "fc9326e986a6f4619fbbee4b645073a5c086904b",
+      "model_state_unchanged": true,
+      "state_check_ignored_cache": "TfidfVectorizer._stop_words_id (process-local object identity only)"
+    },
+    "uncalibrated": {
+      "brier_fake": 0.007589045186143395,
+      "log_loss": 0.03699722810164359,
+      "fake_class_ece_10_uniform_bins": 0.01983978412101287,
+      "confidence_ece_10_uniform_bins": 0.01879317085686957,
+      "accuracy": 0.9918996603083355,
+      "macro_f1": 0.9917989945219022,
+      "confusion_matrix_real_fake": [
+        [
+          2110,
+          9
+        ],
+        [
+          22,
+          1686
+        ]
+      ],
+      "mean_predicted_confidence": 0.973106489451466,
+      "confidence_minus_accuracy": -0.01879317085686949,
+      "mean_confidence_correct": 0.9754845363960829,
+      "mean_confidence_incorrect": 0.681910805523532,
+      "errors": 31,
+      "high_confidence_0_90_records": 3586,
+      "high_confidence_0_90_errors": 2,
+      "fake_probability_reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 2009,
+          "mean_probability": 0.014313730015815014,
+          "observed_fraction": 0.0004977600796416127
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 62,
+          "mean_probability": 0.13963881542162956,
+          "observed_fraction": 0.06451612903225806
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 28,
+          "mean_probability": 0.24456348395804614,
+          "observed_fraction": 0.10714285714285714
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 15,
+          "mean_probability": 0.3470003378470375,
+          "observed_fraction": 0.26666666666666666
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 18,
+          "mean_probability": 0.4442947510589845,
+          "observed_fraction": 0.5555555555555556
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 16,
+          "mean_probability": 0.5602979259284098,
+          "observed_fraction": 0.875
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 12,
+          "mean_probability": 0.6496389354779183,
+          "observed_fraction": 0.8333333333333334
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 24,
+          "mean_probability": 0.7586417187687701,
+          "observed_fraction": 0.875
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 66,
+          "mean_probability": 0.8563662849220097,
+          "observed_fraction": 0.9848484848484849
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "count": 1577,
+          "mean_probability": 0.9879863686305476,
+          "observed_fraction": 0.9993658845909955
+        }
+      ],
+      "confidence_reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 34,
+          "mean_probability": 0.5578665086997894,
+          "observed_fraction": 0.6470588235294118
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 27,
+          "mean_probability": 0.6515060058529428,
+          "observed_fraction": 0.7777777777777778
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 52,
+          "mean_probability": 0.7569158403774077,
+          "observed_fraction": 0.8846153846153846
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 128,
+          "mean_probability": 0.8583013144430593,
+          "observed_fraction": 0.9609375
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "count": 3586,
+          "mean_probability": 0.9866977746036255,
+          "observed_fraction": 0.9994422755158952
+        }
+      ],
+      "per_class": {
+        "real": {
+          "precision": 0.9896810506566605,
+          "recall": 0.9957527135441245,
+          "f1-score": 0.9927075982121853,
+          "support": 2119.0
+        },
+        "fake": {
+          "precision": 0.9946902654867257,
+          "recall": 0.9871194379391101,
+          "f1-score": 0.9908903908316191,
+          "support": 1708.0
+        },
+        "accuracy": 0.9918996603083355,
+        "macro avg": {
+          "precision": 0.992185658071693,
+          "recall": 0.9914360757416173,
+          "f1-score": 0.9917989945219022,
+          "support": 3827.0
+        },
+        "weighted avg": {
+          "precision": 0.9919166761935696,
+          "recall": 0.9918996603083355,
+          "f1-score": 0.9918965738573363,
+          "support": 3827.0
+        }
+      },
+      "model_state_sha1": "d3f0c86c396b18d83ea78b7b1d71b0fe4fd5b4cc",
+      "model_state_unchanged": true,
+      "state_check_ignored_cache": "TfidfVectorizer._stop_words_id (process-local object identity only)"
+    },
+    "calibrated": {
+      "brier_fake": 0.006260358912220407,
+      "log_loss": 0.02337774400430104,
+      "fake_class_ece_10_uniform_bins": 0.0035010065077313228,
+      "confidence_ece_10_uniform_bins": 0.0032993751650930024,
+      "accuracy": 0.9916383590279593,
+      "macro_f1": 0.991537889613351,
+      "confusion_matrix_real_fake": [
+        [
+          2106,
+          13
+        ],
+        [
+          19,
+          1689
+        ]
+      ],
+      "mean_predicted_confidence": 0.9894786051291431,
+      "confidence_minus_accuracy": -0.0021597538988161746,
+      "mean_confidence_correct": 0.9916370087511583,
+      "mean_confidence_incorrect": 0.7335054255807834,
+      "errors": 32,
+      "high_confidence_0_90_records": 3723,
+      "high_confidence_0_90_errors": 7,
+      "fake_probability_reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 2067,
+          "mean_probability": 0.003692306717999936,
+          "observed_fraction": 0.0019351717464925011
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 26,
+          "mean_probability": 0.14320149973802487,
+          "observed_fraction": 0.15384615384615385
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 14,
+          "mean_probability": 0.2485589130460493,
+          "observed_fraction": 0.14285714285714285
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 8,
+          "mean_probability": 0.36136742908413455,
+          "observed_fraction": 0.375
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 10,
+          "mean_probability": 0.4314585383458202,
+          "observed_fraction": 0.6
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 10,
+          "mean_probability": 0.549525067647907,
+          "observed_fraction": 0.5
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 9,
+          "mean_probability": 0.6632025134775784,
+          "observed_fraction": 0.8888888888888888
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 10,
+          "mean_probability": 0.7286031352636174,
+          "observed_fraction": 0.8
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 17,
+          "mean_probability": 0.8558738636521983,
+          "observed_fraction": 0.8823529411764706
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "count": 1656,
+          "mean_probability": 0.9966637971466185,
+          "observed_fraction": 0.9981884057971014
+        }
+      ],
+      "confidence_reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "mean_probability": null,
+          "observed_fraction": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 20,
+          "mean_probability": 0.5590332646510433,
+          "observed_fraction": 0.45
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 17,
+          "mean_probability": 0.6516401875661841,
+          "observed_fraction": 0.7647058823529411
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 24,
+          "mean_probability": 0.741925273749645,
+          "observed_fraction": 0.8333333333333334
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 43,
+          "mean_probability": 0.8564329462534587,
+          "observed_fraction": 0.8604651162790697
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "count": 3723,
+          "mean_probability": 0.9964660891992196,
+          "observed_fraction": 0.9981197958635509
+        }
+      ],
+      "per_class": {
+        "real": {
+          "precision": 0.9910588235294118,
+          "recall": 0.9938650306748467,
+          "f1-score": 0.9924599434495759,
+          "support": 2119.0
+        },
+        "fake": {
+          "precision": 0.9923619271445359,
+          "recall": 0.9888758782201406,
+          "f1-score": 0.9906158357771261,
+          "support": 1708.0
+        },
+        "accuracy": 0.9916383590279593,
+        "macro avg": {
+          "precision": 0.9917103753369738,
+          "recall": 0.9913704544474936,
+          "f1-score": 0.991537889613351,
+          "support": 3827.0
+        },
+        "weighted avg": {
+          "precision": 0.9916404020438178,
+          "recall": 0.9916383590279593,
+          "f1-score": 0.9916369134248714,
+          "support": 3827.0
+        }
+      },
+      "model_state_sha1": "278c853d59f3503f8f1ed920b961d528bbb1da3c",
+      "model_state_unchanged": true,
+      "state_check_ignored_cache": "TfidfVectorizer._stop_words_id (process-local object identity only)"
+    }
+  },
+  "calibrated_vs_uncalibrated_label_changes": 7,
+  "dataset_files_opened": [
+    "test"
+  ],
+  "fit_methods_disabled": true,
+  "models_refitted": false,
+  "thresholds_tuned": false,
+  "model_selection_from_test": false,
+  "decision_rule": "Preserved artifact predict; checked against class-order [real,fake] argmax (0.5 binary boundary, ties to real)",
+  "input_sha256": {
+    "artifacts/datasets/isot-article-v1/metadata.json": "41e3ab76104511a9fd292f52c1b84e09124e4b657e1250a8dd296e50290d981c",
+    "artifacts/datasets/isot-article-v1/verification.json": "97d362270b31f7065f9652658848a13784b8b498f7db8b30ffad7db3f0e3b4b0",
+    "artifacts/models/isot-tfidf-lr-v1/manifest.json": "3a7d5b200f2ca356e8dd69a644e912450156fb8dd6f8fee44f45258d8ef5ff0d",
+    "artifacts/models/isot-tfidf-lr-v1/majority.joblib": "f61ba66601503aee644dd2d88021e0fd2022eef4f433841b165f286440c17931",
+    "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib": "7174529d6c88f0af75298cd1f52ff12c2820110cf716c11487e8e5450f7c24ba",
+    "artifacts/models/isot-tfidf-lr-sigmoid-v1/manifest.json": "f2a54306305d06e30b1d5cb62730be5d087823b47ae34462b10f248f28579ba4",
+    "artifacts/models/isot-tfidf-lr-sigmoid-v1/calibrated_model.joblib": "26b3bd3cf910f0fe3d5423ec61f70e88deeb6f743c1a0023902a718cb0134631",
+    "test.jsonl": "f00c47fa34f47e48121d146ff655fd3d7dbc80d505ae4fd4d6ccf33b0fe45a2a"
+  },
+  "script_sha256": "054fa68903d3745fd7d0d356598c5b17480b3d743ffe64dc1e049622e5807c4e",
+  "config_sha256": "87d5edf970fb936d55a5357d937100fddc743e0c1847e6369da869708201c21a",
+  "versions": {
+    "python": "3.14.2",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.0",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.8"
+  },
+  "limits": "Final held-out estimate for this ISOT lexical-grouped split, not factual verification, short-claim evaluation, publisher-held-out evaluation or guaranteed future-domain confidence. Do not retune against these test results."
+}

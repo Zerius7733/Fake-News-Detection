@@ -1,0 +1,179 @@
+{
+  "audit_script_sha256": "12ad39bbe3bd54b4b8b4ae0bbc6c974902b9f4cd1e35e23feb44b96d08e113ed",
+  "files": {
+    "Fake.csv": {
+      "bytes": 62789876,
+      "sha256": "bebf8bcfe95678bf2c732bf413a2ce5f621af0102c82bf08083b2e5d3c693d0c"
+    },
+    "True.csv": {
+      "bytes": 53582940,
+      "sha256": "ba0844414a65dc6ae7402b8eee5306da24b6b56488d6767135af466c7dcb2775"
+    }
+  },
+  "definitions": {
+    "record_id": "isot:<filename>:<1-based parsed data record, excluding header>; not physical CSV line",
+    "missing": "Empty or whitespace-only field; literal NA-like strings counted separately, not auto-null",
+    "exact_full_row": "Identical decoded title/text/subject/date values; across both files",
+    "exact_body": "Identical decoded nonempty body, including case and whitespace; across both files",
+    "normalised_body": "Unicode NFKC, casefold, collapse Unicode whitespace and trim; nonempty bodies only",
+    "duplicate_excess": "Sum(group size - 1); number removable by keeping one per group, not all duplicate-group members",
+    "near_duplicates": "Not assessed: normalised equality is not fuzzy/semantic similarity",
+    "short_text": "Fewer than 20 whitespace-delimited words is an audit flag, not an exclusion rule"
+  },
+  "total_records": 44898,
+  "class_counts": {
+    "fake": 23481,
+    "real": 21417
+  },
+  "class_percentages": {
+    "fake": 52.2985,
+    "real": 47.7015
+  },
+  "missing_fields_by_class": {
+    "fake": {
+      "title": 0,
+      "text": 630,
+      "subject": 0,
+      "date": 0
+    },
+    "real": {
+      "title": 0,
+      "text": 1,
+      "subject": 0,
+      "date": 0
+    }
+  },
+  "blank_body_types_by_class": {
+    "fake": {
+      "empty_string": 0,
+      "whitespace_only": 630
+    },
+    "real": {
+      "empty_string": 0,
+      "whitespace_only": 1
+    }
+  },
+  "literal_placeholder_bodies_by_class": {
+    "fake": {},
+    "real": {}
+  },
+  "malformed_records": 0,
+  "exact_full_row_duplicates": {
+    "unique_groups": 44689,
+    "duplicate_groups": 196,
+    "records_in_duplicate_groups": 405,
+    "excess_records": 209,
+    "cross_label_groups": 0
+  },
+  "exact_nonempty_body_duplicates": {
+    "unique_groups": 38644,
+    "duplicate_groups": 5138,
+    "records_in_duplicate_groups": 10761,
+    "excess_records": 5623,
+    "cross_label_groups": 0
+  },
+  "normalised_nonempty_body_duplicates": {
+    "unique_groups": 38637,
+    "duplicate_groups": 5139,
+    "records_in_duplicate_groups": 10769,
+    "excess_records": 5630,
+    "cross_label_groups": 0
+  },
+  "body_duplicates_by_class": {
+    "fake": {
+      "exact": {
+        "unique_groups": 17453,
+        "duplicate_groups": 4926,
+        "records_in_duplicate_groups": 10324,
+        "excess_records": 5398,
+        "cross_label_groups": 0
+      },
+      "normalised": {
+        "unique_groups": 17448,
+        "duplicate_groups": 4925,
+        "records_in_duplicate_groups": 10328,
+        "excess_records": 5403,
+        "cross_label_groups": 0
+      }
+    },
+    "real": {
+      "exact": {
+        "unique_groups": 21191,
+        "duplicate_groups": 212,
+        "records_in_duplicate_groups": 437,
+        "excess_records": 225,
+        "cross_label_groups": 0
+      },
+      "normalised": {
+        "unique_groups": 21189,
+        "duplicate_groups": 214,
+        "records_in_duplicate_groups": 441,
+        "excess_records": 227,
+        "cross_label_groups": 0
+      }
+    }
+  },
+  "lengths_by_class": {
+    "fake": {
+      "characters_nonempty": {
+        "min": 5,
+        "median": 2200,
+        "p95_nearest_rank": 5695,
+        "max": 51794
+      },
+      "whitespace_words_nonempty": {
+        "min": 1,
+        "median": 369,
+        "p95_nearest_rank": 938,
+        "max": 8135
+      },
+      "nonempty_bodies_under_20_words": 500
+    },
+    "real": {
+      "characters_nonempty": {
+        "min": 152,
+        "median": 2222.0,
+        "p95_nearest_rank": 5519,
+        "max": 29781
+      },
+      "whitespace_words_nonempty": {
+        "min": 22,
+        "median": 359.0,
+        "p95_nearest_rank": 894,
+        "max": 5172
+      },
+      "nonempty_bodies_under_20_words": 0
+    }
+  },
+  "subjects_by_class": {
+    "fake": {
+      "News": 9050,
+      "politics": 6841,
+      "Government News": 1570,
+      "left-news": 4459,
+      "US_News": 783,
+      "Middle-east": 778
+    },
+    "real": {
+      "politicsNews": 11272,
+      "worldnews": 10145
+    }
+  },
+  "provisional_filter_scenario": {
+    "policy": "Exclude malformed/blank bodies and every normalised cross-label-conflict group; keep first record of each remaining normalised body. Counts only; no data removed or split.",
+    "conflicting_records_excluded_by_class": {},
+    "same_label_duplicate_excess_by_class": {
+      "fake": 5403,
+      "real": 227
+    },
+    "retained_by_class": {
+      "fake": 17448,
+      "real": 21189
+    },
+    "retained_total": 38637,
+    "retained_percentages": {
+      "fake": 45.1588,
+      "real": 54.8412
+    }
+  }
+}

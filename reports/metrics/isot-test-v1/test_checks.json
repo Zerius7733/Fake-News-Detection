@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "test_records_checked": 3827,
+  "models_checked": 3,
+  "independently_recomputed": [
+    "confusion matrices",
+    "accuracy",
+    "macro F1",
+    "Brier scores",
+    "log losses",
+    "both ECE definitions",
+    "error/high-confidence-error counts",
+    "probability/prediction agreement"
+  ],
+  "calibrated_label_changes": 7,
+  "uncalibrated_errors_corrected_by_sigmoid": 3,
+  "uncalibrated_correct_predictions_changed_to_errors": 4,
+  "frozen_artifact_and_prior_manifest_checksums_unchanged": true,
+  "learned_model_states_unchanged": true,
+  "excluded_runtime_cache": "TfidfVectorizer._stop_words_id process-local identity; actual stop words and learned values remain in fingerprint",
+  "dataset_files_opened_by_evaluator": [
+    "test"
+  ],
+  "fitting_performed": false,
+  "threshold_tuning_performed": false,
+  "test_based_model_selection": false,
+  "unit_tests_passed": 25
+}

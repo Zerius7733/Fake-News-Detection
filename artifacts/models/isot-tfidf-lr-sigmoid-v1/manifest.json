@@ -1,0 +1,73 @@
+{
+  "model_version": "isot-tfidf-lr-sigmoid-v1",
+  "dataset_version": "isot-article-v1",
+  "source_model_version": "isot-tfidf-lr-v1",
+  "class_order": [
+    0,
+    1
+  ],
+  "label_mapping": {
+    "real": 0,
+    "fake": 1
+  },
+  "method": "sigmoid",
+  "calibration_fitted": true,
+  "calibration_fit_records": 3828,
+  "calibration_supported_input_types": [
+    "article"
+  ],
+  "experimental_input_types": [
+    "claim"
+  ],
+  "probability_type_for_articles": "calibrated_probability",
+  "claim_calibration_validated": false,
+  "evaluation_scope": "Grouped OOF assessment within calibration split; final full-fit calibrator independent test evaluation pending",
+  "test_evaluated": false,
+  "base_model_refitted": false,
+  "base_model": "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib",
+  "base_model_state_sha256": "7c1f0578d20567934b00da4481e098fbd6cdf7e0d78395a86624f23d4c5c0381",
+  "calibration_configuration": {
+    "run_id": "isot-tfidf-lr-sigmoid-v1",
+    "dataset_version": "isot-article-v1",
+    "processed_directory": "data/processed/isot-article-v1",
+    "dataset_metadata": "artifacts/datasets/isot-article-v1/metadata.json",
+    "source_manifest": "artifacts/models/isot-tfidf-lr-v1/manifest.json",
+    "source_model": "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib",
+    "artifact_directory": "artifacts/models/isot-tfidf-lr-sigmoid-v1",
+    "report_directory": "reports/metrics/isot-calibration-v1",
+    "method": "sigmoid",
+    "folds": 5,
+    "seed": 42,
+    "required_input_sha256": {
+      "artifacts/datasets/isot-article-v1/metadata.json": "41e3ab76104511a9fd292f52c1b84e09124e4b657e1250a8dd296e50290d981c",
+      "artifacts/models/isot-tfidf-lr-v1/manifest.json": "3a7d5b200f2ca356e8dd69a644e912450156fb8dd6f8fee44f45258d8ef5ff0d",
+      "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib": "7174529d6c88f0af75298cd1f52ff12c2820110cf716c11487e8e5450f7c24ba",
+      "data/processed/isot-article-v1/calibration.jsonl": "c99129421d652b6f345c67ea7468fd3c68cedb80371a1c11bd4a3c48c6cd60ee"
+    },
+    "assessment_protocol": "Prespecified grouped five-fold cross-fitting within calibration only. Each OOF probability comes from a sigmoid fitted without that article or its duplicate group. Final sigmoid fits all calibration articles; its same-split results are in-sample diagnostics, not independent performance. No method/threshold search or model refit."
+  },
+  "metrics": "reports/metrics/isot-calibration-v1/calibration_metrics.json",
+  "artifact": {
+    "file": "calibrated_model.joblib",
+    "sha256": "26b3bd3cf910f0fe3d5423ec61f70e88deeb6f743c1a0023902a718cb0134631"
+  },
+  "input_sha256": {
+    "artifacts/datasets/isot-article-v1/metadata.json": "41e3ab76104511a9fd292f52c1b84e09124e4b657e1250a8dd296e50290d981c",
+    "artifacts/models/isot-tfidf-lr-v1/manifest.json": "3a7d5b200f2ca356e8dd69a644e912450156fb8dd6f8fee44f45258d8ef5ff0d",
+    "artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib": "7174529d6c88f0af75298cd1f52ff12c2820110cf716c11487e8e5450f7c24ba",
+    "data/processed/isot-article-v1/calibration.jsonl": "c99129421d652b6f345c67ea7468fd3c68cedb80371a1c11bd4a3c48c6cd60ee",
+    "calibration.jsonl": "c99129421d652b6f345c67ea7468fd3c68cedb80371a1c11bd4a3c48c6cd60ee"
+  },
+  "code_sha256": {
+    "calibrate.py": "a73108be6c3a24149e5802872af6fbaafa13fc30c502c3445c45b69c9160d382",
+    "audit_isot.py": "12ad39bbe3bd54b4b8b4ae0bbc6c974902b9f4cd1e35e23feb44b96d08e113ed"
+  },
+  "versions": {
+    "python": "3.14.2",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.0",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.8"
+  },
+  "save_load_prediction_parity": true
+}

@@ -1,0 +1,1317 @@
+[
+  {
+    "example_kind": "authored synthetic input; no ground-truth label or real-news verification",
+    "input_text": "The committee published its report after reviewing the available evidence. Officials said further research is needed.",
+    "result": {
+      "prediction": "real",
+      "display_label": "Likely reliable",
+      "score": {
+        "value": 0.5834670267286151,
+        "type": "calibrated_probability",
+        "class": "real"
+      },
+      "model_version": "isot-tfidf-lr-sigmoid-v1",
+      "input_type": "article",
+      "evaluation_status": "evaluated",
+      "explanation_version": "linear-local-v1",
+      "explanation": {
+        "method": "linear_local_contribution",
+        "status": "available",
+        "reference_class": "fake",
+        "units": "pre_calibration_log_odds",
+        "sign_convention": "Positive raises the raw fake-class score; negative raises the raw real-class score.",
+        "features": [
+          {
+            "feature": "said",
+            "tfidf_value": 0.06083818734017427,
+            "coefficient": -24.95287257056616,
+            "contribution": -1.5180875361236001,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 85,
+                "end": 89,
+                "text": "said"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "its",
+            "tfidf_value": 0.09917404650426903,
+            "coefficient": -4.280501107157736,
+            "contribution": -0.4245146158628364,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 24,
+                "end": 27,
+                "text": "its"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "committee",
+            "tfidf_value": 0.1534260931512152,
+            "coefficient": -1.8723313066379232,
+            "contribution": -0.2872644774621665,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 4,
+                "end": 13,
+                "text": "committee"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "available",
+            "tfidf_value": 0.21716181482486566,
+            "coefficient": -1.1611877156668347,
+            "contribution": -0.2521656316865499,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 55,
+                "end": 64,
+                "text": "available"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "needed",
+            "tfidf_value": 0.18132031646361182,
+            "coefficient": -1.249427586828066,
+            "contribution": -0.22654660544203176,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 110,
+                "end": 116,
+                "text": "needed"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "the",
+            "tfidf_value": 0.09743473013275541,
+            "coefficient": 4.139077503997658,
+            "contribution": 0.4032898996005707,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "The"
+              },
+              {
+                "start": 51,
+                "end": 54,
+                "text": "the"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "is",
+            "tfidf_value": 0.05783190241440445,
+            "coefficient": 6.960780146093339,
+            "contribution": 0.40255515813699394,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 107,
+                "end": 109,
+                "text": "is"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "report",
+            "tfidf_value": 0.16319709217250256,
+            "coefficient": 2.13611901526036,
+            "contribution": 0.34860841182488034,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 28,
+                "end": 34,
+                "text": "report"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "research",
+            "tfidf_value": 0.21358545888716934,
+            "coefficient": 0.5948841831360047,
+            "contribution": 0.12705861123982246,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 98,
+                "end": 106,
+                "text": "research"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "report after",
+            "tfidf_value": 0.4022272630922457,
+            "coefficient": 0.10009315980048271,
+            "contribution": 0.04026019772080295,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 28,
+                "end": 40,
+                "text": "report after"
+              }
+            ],
+            "occurrence_count": 1
+          }
+        ],
+        "highlights": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "The",
+            "feature": "the",
+            "contribution": 0.4032898996005707,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 4,
+            "end": 13,
+            "text": "committee",
+            "feature": "committee",
+            "contribution": -0.2872644774621665,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 24,
+            "end": 27,
+            "text": "its",
+            "feature": "its",
+            "contribution": -0.4245146158628364,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 28,
+            "end": 34,
+            "text": "report",
+            "feature": "report",
+            "contribution": 0.34860841182488034,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 51,
+            "end": 54,
+            "text": "the",
+            "feature": "the",
+            "contribution": 0.4032898996005707,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 55,
+            "end": 64,
+            "text": "available",
+            "feature": "available",
+            "contribution": -0.2521656316865499,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 85,
+            "end": 89,
+            "text": "said",
+            "feature": "said",
+            "contribution": -1.5180875361236001,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 98,
+            "end": 106,
+            "text": "research",
+            "feature": "research",
+            "contribution": 0.12705861123982246,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 107,
+            "end": 109,
+            "text": "is",
+            "feature": "is",
+            "contribution": 0.40255515813699394,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 110,
+            "end": 116,
+            "text": "needed",
+            "feature": "needed",
+            "contribution": -0.22654660544203176,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          }
+        ],
+        "offsets": "zero-based Unicode code points; exclusive end; original submitted text",
+        "offset_mapping": "verified",
+        "highlight_contribution_scope": "Each highlight references the whole-document feature total. Never sum repeated/overlapping highlight references or treat them as independent occurrence effects.",
+        "details": {
+          "intercept": 1.530950618934721,
+          "active_feature_count": 21,
+          "nonzero_contribution_count": 21,
+          "all_feature_contribution_sum": -1.8845916820776951,
+          "displayed_feature_contribution_sum": -1.3868065880541143,
+          "omitted_feature_contribution_sum": -0.49778509402358084,
+          "raw_decision_score": -0.3536410631429743,
+          "reconstructed_raw_score": -0.35364106314297405,
+          "reconstruction_absolute_error": 2.220446049250313e-16,
+          "raw_prediction": "real",
+          "calibration_changed_prediction": false,
+          "sigmoid_a": -1.6744595353611407,
+          "sigmoid_b": -0.25513533559928775,
+          "calibrated_probability_fake": 0.416532973271385,
+          "sigmoid_probability_absolute_error": 0.0,
+          "text_truncated": false,
+          "learned_model_state_unchanged": true
+        }
+      },
+      "recommendation": "Further verification required",
+      "warnings": [
+        "This prediction is not factual verification.",
+        "Textual contributions explain the pre-calibration model score, not factual evidence or percentages of confidence.",
+        "Probability assessment covers the ISOT article setting; unfamiliar sources may differ."
+      ]
+    }
+  },
+  {
+    "example_kind": "authored synthetic input; no ground-truth label or real-news verification",
+    "input_text": "BREAKING: A shocking secret report claims everyone has been deceived. Share this story before it disappears.",
+    "result": {
+      "prediction": "fake",
+      "display_label": "Potentially misleading",
+      "score": {
+        "value": 0.9999250710295728,
+        "type": "calibrated_probability",
+        "class": "fake"
+      },
+      "model_version": "isot-tfidf-lr-sigmoid-v1",
+      "input_type": "article",
+      "evaluation_status": "evaluated",
+      "explanation_version": "linear-local-v1",
+      "explanation": {
+        "method": "linear_local_contribution",
+        "status": "available",
+        "reference_class": "fake",
+        "units": "pre_calibration_log_odds",
+        "sign_convention": "Positive raises the raw fake-class score; negative raises the raw real-class score.",
+        "features": [
+          {
+            "feature": "this",
+            "tfidf_value": 0.07954387484845489,
+            "coefficient": 9.460035233880117,
+            "contribution": 0.7524878587057336,
+            "supports_class": "fake",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 76,
+                "end": 80,
+                "text": "this"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "shocking",
+            "tfidf_value": 0.3029373092492723,
+            "coefficient": 1.912455893416897,
+            "contribution": 0.5793542424096279,
+            "supports_class": "fake",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 12,
+                "end": 20,
+                "text": "shocking"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "story",
+            "tfidf_value": 0.1933687170759198,
+            "coefficient": 2.867897993983459,
+            "contribution": 0.5545617558011854,
+            "supports_class": "fake",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 81,
+                "end": 86,
+                "text": "story"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "claims",
+            "tfidf_value": 0.2187050179089093,
+            "coefficient": 2.0662392921488797,
+            "contribution": 0.45189690139351285,
+            "supports_class": "fake",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 35,
+                "end": 41,
+                "text": "claims"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "report",
+            "tfidf_value": 0.18643664242309346,
+            "coefficient": 2.13611901526036,
+            "contribution": 0.3982508570212663,
+            "supports_class": "fake",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 28,
+                "end": 34,
+                "text": "report"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "has",
+            "tfidf_value": 0.07473339363796665,
+            "coefficient": -1.8399628770993453,
+            "contribution": -0.13750666997351102,
+            "supports_class": "real",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 51,
+                "end": 54,
+                "text": "has"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "before",
+            "tfidf_value": 0.1278096796480487,
+            "coefficient": -0.8515660250600646,
+            "contribution": -0.10883838086208908,
+            "supports_class": "real",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 87,
+                "end": 93,
+                "text": "before"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "before it",
+            "tfidf_value": 0.2961194030917461,
+            "coefficient": -0.011826524770044538,
+            "contribution": -0.003502063455555339,
+            "supports_class": "real",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 87,
+                "end": 96,
+                "text": "before it"
+              }
+            ],
+            "occurrence_count": 1
+          }
+        ],
+        "highlights": [
+          {
+            "start": 12,
+            "end": 20,
+            "text": "shocking",
+            "feature": "shocking",
+            "contribution": 0.5793542424096279,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 28,
+            "end": 34,
+            "text": "report",
+            "feature": "report",
+            "contribution": 0.3982508570212663,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 35,
+            "end": 41,
+            "text": "claims",
+            "feature": "claims",
+            "contribution": 0.45189690139351285,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 51,
+            "end": 54,
+            "text": "has",
+            "feature": "has",
+            "contribution": -0.13750666997351102,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 76,
+            "end": 80,
+            "text": "this",
+            "feature": "this",
+            "contribution": 0.7524878587057336,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 81,
+            "end": 86,
+            "text": "story",
+            "feature": "story",
+            "contribution": 0.5545617558011854,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 87,
+            "end": 93,
+            "text": "before",
+            "feature": "before",
+            "contribution": -0.10883838086208908,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          }
+        ],
+        "offsets": "zero-based Unicode code points; exclusive end; original submitted text",
+        "offset_mapping": "verified",
+        "highlight_contribution_scope": "Each highlight references the whole-document feature total. Never sum repeated/overlapping highlight references or treat them as independent occurrence effects.",
+        "details": {
+          "intercept": 1.530950618934721,
+          "active_feature_count": 18,
+          "nonzero_contribution_count": 18,
+          "all_feature_contribution_sum": 3.9894931371297226,
+          "displayed_feature_contribution_sum": 2.4867045010401707,
+          "omitted_feature_contribution_sum": 1.502788636089552,
+          "raw_decision_score": 5.520443756064443,
+          "reconstructed_raw_score": 5.520443756064443,
+          "reconstruction_absolute_error": 0.0,
+          "raw_prediction": "fake",
+          "calibration_changed_prediction": false,
+          "sigmoid_a": -1.6744595353611407,
+          "sigmoid_b": -0.25513533559928775,
+          "calibrated_probability_fake": 0.9999250710295728,
+          "sigmoid_probability_absolute_error": 0.0,
+          "text_truncated": false,
+          "learned_model_state_unchanged": true
+        }
+      },
+      "recommendation": "Further verification required",
+      "warnings": [
+        "This prediction is not factual verification.",
+        "Textual contributions explain the pre-calibration model score, not factual evidence or percentages of confidence.",
+        "Probability assessment covers the ISOT article setting; unfamiliar sources may differ."
+      ]
+    }
+  },
+  {
+    "example_kind": "authored synthetic input; no ground-truth label or real-news verification",
+    "input_text": "😀 Officials said the report was released. Officials said the report was released.",
+    "result": {
+      "prediction": "real",
+      "display_label": "Likely reliable",
+      "score": {
+        "value": 0.6319952690872164,
+        "type": "calibrated_probability",
+        "class": "real"
+      },
+      "model_version": "isot-tfidf-lr-sigmoid-v1",
+      "input_type": "article",
+      "evaluation_status": "evaluated",
+      "explanation_version": "linear-local-v1",
+      "explanation": {
+        "method": "linear_local_contribution",
+        "status": "available",
+        "reference_class": "fake",
+        "units": "pre_calibration_log_odds",
+        "sign_convention": "Positive raises the raw fake-class score; negative raises the raw real-class score.",
+        "features": [
+          {
+            "feature": "said",
+            "tfidf_value": 0.09686018523862452,
+            "coefficient": -24.95287257056616,
+            "contribution": -2.416939859420831,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "said"
+              },
+              {
+                "start": 52,
+                "end": 56,
+                "text": "said"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "said the",
+            "tfidf_value": 0.18307675691789388,
+            "coefficient": -3.759059144604187,
+            "contribution": -0.6881963572566868,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 12,
+                "end": 20,
+                "text": "said the"
+              },
+              {
+                "start": 52,
+                "end": 60,
+                "text": "said the"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "officials",
+            "tfidf_value": 0.21406143329858135,
+            "coefficient": -0.7965835331794553,
+            "contribution": -0.17051781285444223,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 2,
+                "end": 11,
+                "text": "Officials"
+              },
+              {
+                "start": 42,
+                "end": 51,
+                "text": "Officials"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "the report",
+            "tfidf_value": 0.36588717190145975,
+            "coefficient": -0.11053009892388632,
+            "contribution": -0.04044154530524935,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 17,
+                "end": 27,
+                "text": "the report"
+              },
+              {
+                "start": 57,
+                "end": 67,
+                "text": "the report"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "was released",
+            "tfidf_value": 0.44667593284261464,
+            "coefficient": -0.06953471082375463,
+            "contribution": -0.031059481822142056,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 28,
+                "end": 40,
+                "text": "was released"
+              },
+              {
+                "start": 68,
+                "end": 80,
+                "text": "was released"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "report",
+            "tfidf_value": 0.25982530494946526,
+            "coefficient": 2.13611901526036,
+            "contribution": 0.5550177745483744,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 21,
+                "end": 27,
+                "text": "report"
+              },
+              {
+                "start": 61,
+                "end": 67,
+                "text": "report"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "the",
+            "tfidf_value": 0.07756268243631605,
+            "coefficient": 4.139077503997658,
+            "contribution": 0.32103795402187,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 17,
+                "end": 20,
+                "text": "the"
+              },
+              {
+                "start": 57,
+                "end": 60,
+                "text": "the"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "released",
+            "tfidf_value": 0.2696257926226256,
+            "coefficient": 0.6801470273142174,
+            "contribution": 0.18338518133951845,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 32,
+                "end": 40,
+                "text": "released"
+              },
+              {
+                "start": 72,
+                "end": 80,
+                "text": "released"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "report was",
+            "tfidf_value": 0.5488491765532015,
+            "coefficient": 0.2876850249594106,
+            "contribution": 0.15789568905565976,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 21,
+                "end": 31,
+                "text": "report was"
+              },
+              {
+                "start": 61,
+                "end": 71,
+                "text": "report was"
+              }
+            ],
+            "occurrence_count": 2
+          },
+          {
+            "feature": "was",
+            "tfidf_value": 0.10084719194086701,
+            "coefficient": 1.3523492827493206,
+            "contribution": 0.13638062768851458,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 28,
+                "end": 31,
+                "text": "was"
+              },
+              {
+                "start": 68,
+                "end": 71,
+                "text": "was"
+              }
+            ],
+            "occurrence_count": 2
+          }
+        ],
+        "highlights": [
+          {
+            "start": 2,
+            "end": 11,
+            "text": "Officials",
+            "feature": "officials",
+            "contribution": -0.17051781285444223,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 12,
+            "end": 16,
+            "text": "said",
+            "feature": "said",
+            "contribution": -2.416939859420831,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 17,
+            "end": 20,
+            "text": "the",
+            "feature": "the",
+            "contribution": 0.32103795402187,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 21,
+            "end": 27,
+            "text": "report",
+            "feature": "report",
+            "contribution": 0.5550177745483744,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 28,
+            "end": 31,
+            "text": "was",
+            "feature": "was",
+            "contribution": 0.13638062768851458,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 32,
+            "end": 40,
+            "text": "released",
+            "feature": "released",
+            "contribution": 0.18338518133951845,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 42,
+            "end": 51,
+            "text": "Officials",
+            "feature": "officials",
+            "contribution": -0.17051781285444223,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 52,
+            "end": 56,
+            "text": "said",
+            "feature": "said",
+            "contribution": -2.416939859420831,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 57,
+            "end": 60,
+            "text": "the",
+            "feature": "the",
+            "contribution": 0.32103795402187,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 61,
+            "end": 67,
+            "text": "report",
+            "feature": "report",
+            "contribution": 0.5550177745483744,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 68,
+            "end": 71,
+            "text": "was",
+            "feature": "was",
+            "contribution": 0.13638062768851458,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 72,
+            "end": 80,
+            "text": "released",
+            "feature": "released",
+            "contribution": 0.18338518133951845,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          }
+        ],
+        "offsets": "zero-based Unicode code points; exclusive end; original submitted text",
+        "offset_mapping": "verified",
+        "highlight_contribution_scope": "Each highlight references the whole-document feature total. Never sum repeated/overlapping highlight references or treat them as independent occurrence effects.",
+        "details": {
+          "intercept": 1.530950618934721,
+          "active_feature_count": 11,
+          "nonzero_contribution_count": 11,
+          "all_feature_contribution_sum": -2.006280976856698,
+          "displayed_feature_contribution_sum": -1.9934378300054143,
+          "omitted_feature_contribution_sum": -0.012843146851283738,
+          "raw_decision_score": -0.475330357921977,
+          "reconstructed_raw_score": -0.475330357921977,
+          "reconstruction_absolute_error": 0.0,
+          "raw_prediction": "real",
+          "calibration_changed_prediction": false,
+          "sigmoid_a": -1.6744595353611407,
+          "sigmoid_b": -0.25513533559928775,
+          "calibrated_probability_fake": 0.3680047309127836,
+          "sigmoid_probability_absolute_error": 0.0,
+          "text_truncated": false,
+          "learned_model_state_unchanged": true
+        }
+      },
+      "recommendation": "Further verification required",
+      "warnings": [
+        "This prediction is not factual verification.",
+        "Textual contributions explain the pre-calibration model score, not factual evidence or percentages of confidence.",
+        "Probability assessment covers the ISOT article setting; unfamiliar sources may differ."
+      ]
+    }
+  },
+  {
+    "example_kind": "authored synthetic input; no ground-truth label or real-news verification",
+    "input_text": "İstanbul officials said the report was released.",
+    "result": {
+      "prediction": "real",
+      "display_label": "Likely reliable",
+      "score": {
+        "value": 0.6319952690872164,
+        "type": "calibrated_probability",
+        "class": "real"
+      },
+      "model_version": "isot-tfidf-lr-sigmoid-v1",
+      "input_type": "article",
+      "evaluation_status": "evaluated",
+      "explanation_version": "linear-local-v1",
+      "explanation": {
+        "method": "linear_local_contribution",
+        "status": "available",
+        "reference_class": "fake",
+        "units": "pre_calibration_log_odds",
+        "sign_convention": "Positive raises the raw fake-class score; negative raises the raw real-class score.",
+        "features": [
+          {
+            "feature": "said",
+            "tfidf_value": 0.09686018523862452,
+            "coefficient": -24.95287257056616,
+            "contribution": -2.416939859420831,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [],
+            "occurrence_count": null
+          },
+          {
+            "feature": "said the",
+            "tfidf_value": 0.18307675691789388,
+            "coefficient": -3.759059144604187,
+            "contribution": -0.6881963572566868,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [],
+            "occurrence_count": null
+          },
+          {
+            "feature": "officials",
+            "tfidf_value": 0.21406143329858135,
+            "coefficient": -0.7965835331794553,
+            "contribution": -0.17051781285444223,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [],
+            "occurrence_count": null
+          },
+          {
+            "feature": "the report",
+            "tfidf_value": 0.36588717190145975,
+            "coefficient": -0.11053009892388632,
+            "contribution": -0.04044154530524935,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [],
+            "occurrence_count": null
+          },
+          {
+            "feature": "was released",
+            "tfidf_value": 0.44667593284261464,
+            "coefficient": -0.06953471082375463,
+            "contribution": -0.031059481822142056,
+            "supports_class": "real",
+            "relation_to_prediction": "supports",
+            "occurrences": [],
+            "occurrence_count": null
+          },
+          {
+            "feature": "report",
+            "tfidf_value": 0.25982530494946526,
+            "coefficient": 2.13611901526036,
+            "contribution": 0.5550177745483744,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [],
+            "occurrence_count": null
+          },
+          {
+            "feature": "the",
+            "tfidf_value": 0.07756268243631605,
+            "coefficient": 4.139077503997658,
+            "contribution": 0.32103795402187,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [],
+            "occurrence_count": null
+          },
+          {
+            "feature": "released",
+            "tfidf_value": 0.2696257926226256,
+            "coefficient": 0.6801470273142174,
+            "contribution": 0.18338518133951845,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [],
+            "occurrence_count": null
+          },
+          {
+            "feature": "report was",
+            "tfidf_value": 0.5488491765532015,
+            "coefficient": 0.2876850249594106,
+            "contribution": 0.15789568905565976,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [],
+            "occurrence_count": null
+          },
+          {
+            "feature": "was",
+            "tfidf_value": 0.10084719194086701,
+            "coefficient": 1.3523492827493206,
+            "contribution": 0.13638062768851458,
+            "supports_class": "fake",
+            "relation_to_prediction": "opposes",
+            "occurrences": [],
+            "occurrence_count": null
+          }
+        ],
+        "highlights": [],
+        "offsets": "zero-based Unicode code points; exclusive end; original submitted text",
+        "offset_mapping": "unavailable: Unicode preprocessing changes original token alignment",
+        "highlight_contribution_scope": "Each highlight references the whole-document feature total. Never sum repeated/overlapping highlight references or treat them as independent occurrence effects.",
+        "details": {
+          "intercept": 1.530950618934721,
+          "active_feature_count": 11,
+          "nonzero_contribution_count": 11,
+          "all_feature_contribution_sum": -2.006280976856698,
+          "displayed_feature_contribution_sum": -1.9934378300054143,
+          "omitted_feature_contribution_sum": -0.012843146851283738,
+          "raw_decision_score": -0.475330357921977,
+          "reconstructed_raw_score": -0.475330357921977,
+          "reconstruction_absolute_error": 0.0,
+          "raw_prediction": "real",
+          "calibration_changed_prediction": false,
+          "sigmoid_a": -1.6744595353611407,
+          "sigmoid_b": -0.25513533559928775,
+          "calibrated_probability_fake": 0.3680047309127836,
+          "sigmoid_probability_absolute_error": 0.0,
+          "text_truncated": false,
+          "learned_model_state_unchanged": true
+        }
+      },
+      "recommendation": "Further verification required",
+      "warnings": [
+        "This prediction is not factual verification.",
+        "Textual contributions explain the pre-calibration model score, not factual evidence or percentages of confidence.",
+        "Probability assessment covers the ISOT article setting; unfamiliar sources may differ.",
+        "Feature offsets are unavailable; show the ranked feature list without inline highlights."
+      ]
+    }
+  },
+  {
+    "example_kind": "authored synthetic input; no ground-truth label or real-news verification",
+    "input_text": "zzxyunseenwordqq",
+    "result": {
+      "prediction": "fake",
+      "display_label": "Potentially misleading",
+      "score": {
+        "value": 0.9436753644524294,
+        "type": "calibrated_probability",
+        "class": "fake"
+      },
+      "model_version": "isot-tfidf-lr-sigmoid-v1",
+      "input_type": "article",
+      "evaluation_status": "evaluated",
+      "explanation_version": "linear-local-v1",
+      "explanation": {
+        "method": "linear_local_contribution",
+        "status": "no_matching_features",
+        "reference_class": "fake",
+        "units": "pre_calibration_log_odds",
+        "sign_convention": "Positive raises the raw fake-class score; negative raises the raw real-class score.",
+        "features": [],
+        "highlights": [],
+        "offsets": "zero-based Unicode code points; exclusive end; original submitted text",
+        "offset_mapping": "verified",
+        "highlight_contribution_scope": "Each highlight references the whole-document feature total. Never sum repeated/overlapping highlight references or treat them as independent occurrence effects.",
+        "details": {
+          "intercept": 1.530950618934721,
+          "active_feature_count": 0,
+          "nonzero_contribution_count": 0,
+          "all_feature_contribution_sum": 0.0,
+          "displayed_feature_contribution_sum": 0.0,
+          "omitted_feature_contribution_sum": 0.0,
+          "raw_decision_score": 1.530950618934721,
+          "reconstructed_raw_score": 1.530950618934721,
+          "reconstruction_absolute_error": 0.0,
+          "raw_prediction": "fake",
+          "calibration_changed_prediction": false,
+          "sigmoid_a": -1.6744595353611407,
+          "sigmoid_b": -0.25513533559928775,
+          "calibrated_probability_fake": 0.9436753644524294,
+          "sigmoid_probability_absolute_error": 0.0,
+          "text_truncated": false,
+          "learned_model_state_unchanged": true
+        }
+      },
+      "recommendation": "Further verification required",
+      "warnings": [
+        "This prediction is not factual verification.",
+        "Textual contributions explain the pre-calibration model score, not factual evidence or percentages of confidence.",
+        "Probability assessment covers the ISOT article setting; unfamiliar sources may differ.",
+        "No learned textual features matched. The output comes from the intercept and sigmoid, not textual evidence."
+      ]
+    }
+  },
+  {
+    "example_kind": "authored synthetic input; no ground-truth label or real-news verification",
+    "input_text": "The committee published a report.",
+    "result": {
+      "prediction": "fake",
+      "display_label": "Potentially misleading",
+      "score": {
+        "value": 0.9644197904361276,
+        "type": "uncalibrated_probability",
+        "class": "fake"
+      },
+      "model_version": "isot-tfidf-lr-sigmoid-v1",
+      "input_type": "claim",
+      "evaluation_status": "experimental",
+      "explanation_version": "linear-local-v1",
+      "explanation": {
+        "method": "linear_local_contribution",
+        "status": "available",
+        "reference_class": "fake",
+        "units": "pre_calibration_log_odds",
+        "sign_convention": "Positive raises the raw fake-class score; negative raises the raw real-class score.",
+        "features": [
+          {
+            "feature": "report",
+            "tfidf_value": 0.4237199828979972,
+            "coefficient": 2.13611901526036,
+            "contribution": 0.9051163126142064,
+            "supports_class": "fake",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 26,
+                "end": 32,
+                "text": "report"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "the",
+            "tfidf_value": 0.12648828982161947,
+            "coefficient": 4.139077503997658,
+            "contribution": 0.5235448349198011,
+            "supports_class": "fake",
+            "relation_to_prediction": "supports",
+            "occurrences": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "The"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "committee",
+            "tfidf_value": 0.3983508572409053,
+            "coefficient": -1.8723313066379232,
+            "contribution": -0.7458447810382011,
+            "supports_class": "real",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 4,
+                "end": 13,
+                "text": "committee"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "the committee",
+            "tfidf_value": 0.6076793841599815,
+            "coefficient": -0.5269918616561402,
+            "contribution": -0.32024208994852543,
+            "supports_class": "real",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 0,
+                "end": 13,
+                "text": "The committee"
+              }
+            ],
+            "occurrence_count": 1
+          },
+          {
+            "feature": "published",
+            "tfidf_value": 0.5258369036434251,
+            "coefficient": -0.143134712176692,
+            "contribution": -0.07526551385488457,
+            "supports_class": "real",
+            "relation_to_prediction": "opposes",
+            "occurrences": [
+              {
+                "start": 14,
+                "end": 23,
+                "text": "published"
+              }
+            ],
+            "occurrence_count": 1
+          }
+        ],
+        "highlights": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "The",
+            "feature": "the",
+            "contribution": 0.5235448349198011,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 4,
+            "end": 13,
+            "text": "committee",
+            "feature": "committee",
+            "contribution": -0.7458447810382011,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 14,
+            "end": 23,
+            "text": "published",
+            "feature": "published",
+            "contribution": -0.07526551385488457,
+            "supports_class": "real",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          },
+          {
+            "start": 26,
+            "end": 32,
+            "text": "report",
+            "feature": "report",
+            "contribution": 0.9051163126142064,
+            "supports_class": "fake",
+            "contribution_scope": "document_feature_total_not_per_occurrence"
+          }
+        ],
+        "offsets": "zero-based Unicode code points; exclusive end; original submitted text",
+        "offset_mapping": "verified",
+        "highlight_contribution_scope": "Each highlight references the whole-document feature total. Never sum repeated/overlapping highlight references or treat them as independent occurrence effects.",
+        "details": {
+          "intercept": 1.530950618934721,
+          "active_feature_count": 5,
+          "nonzero_contribution_count": 5,
+          "all_feature_contribution_sum": 0.28730876269239647,
+          "displayed_feature_contribution_sum": 0.28730876269239647,
+          "omitted_feature_contribution_sum": 0.0,
+          "raw_decision_score": 1.8182593816271175,
+          "reconstructed_raw_score": 1.8182593816271175,
+          "reconstruction_absolute_error": 0.0,
+          "raw_prediction": "fake",
+          "calibration_changed_prediction": false,
+          "sigmoid_a": -1.6744595353611407,
+          "sigmoid_b": -0.25513533559928775,
+          "calibrated_probability_fake": 0.9644197904361276,
+          "sigmoid_probability_absolute_error": 0.0,
+          "text_truncated": false,
+          "learned_model_state_unchanged": true
+        }
+      },
+      "recommendation": "Further verification required",
+      "warnings": [
+        "This prediction is not factual verification.",
+        "Textual contributions explain the pre-calibration model score, not factual evidence or percentages of confidence.",
+        "Claims are experimental: article-fitted sigmoid calibration was applied, but claim calibration/performance is not validated."
+      ]
+    }
+  }
+]

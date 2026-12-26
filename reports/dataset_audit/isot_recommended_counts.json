@@ -1,0 +1,27 @@
+{
+  "status": "recommendation_only_no_preparation_or_splits",
+  "policy": "research/configs/isot_quality_policy.json",
+  "raw_exclusions_by_reason": {
+    "blank_body": 631,
+    "reviewed_short_non_article_body": 500,
+    "near_duplicate_cross_label_conflict": 2,
+    "broadcast_promotion_without_news_article_body": 4
+  },
+  "raw_exclusions_total": 1137,
+  "remaining_raw_records": 43761,
+  "remaining_normalised_duplicate_excess": 5487,
+  "retained_unique_bodies_by_class": {
+    "fake": 17086,
+    "real": 21188
+  },
+  "retained_total": 38274,
+  "class_percentages": {
+    "fake": 44.6413,
+    "real": 55.3587
+  },
+  "near_duplicate_pairs_remaining": 384,
+  "near_duplicate_components_remaining": 368,
+  "unique_bodies_in_remaining_components": 747,
+  "largest_component_remaining": 4,
+  "cross_label_components_remaining": 0
+}
