@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "transport": "Actual temporary loopback Uvicorn HTTP server; stopped after verification",
+  "model_loaded_once_per_server_startup": true,
+  "production_parity_checks": [
+    {
+      "input_type": "article",
+      "status": 200,
+      "entire_response_matches_direct_inference": true
+    },
+    {
+      "input_type": "claim",
+      "status": 200,
+      "entire_response_matches_direct_inference": true
+    }
+  ],
+  "explanation_omission_preserves_other_fields": true,
+  "model_alias_and_catalogue": true,
+  "health_readiness": true,
+  "input_validation_and_character_limit": true,
+  "cors_preflight": true,
+  "real_http_rate_limit_and_forwarded_header_spoof_check": true,
+  "smoke_requests_per_minute_limit": 10,
+  "openapi_sha256": "8ba796ff92989a4b01ec13f5478d22c91d6db9410f19367e1bc0132e5b2c1884",
+  "verification_script_sha256": "3d2c18abc65d98b4e5124cd65f6bd0d65ca4bdc52ebe64bcd2be535c9eb536d9",
+  "frozen_model_and_provenance_checksums_unchanged": true,
+  "model_fitting_or_tuning": false,
+  "dataset_files_opened": [],
+  "inputs": "Authored synthetic text only; no classification performance claim"
+}

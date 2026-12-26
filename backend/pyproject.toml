@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=78.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "newslens-backend-runtime"
+version = "0.1.0"
+description = "Dependencies for the repository-local NewsLens frozen inference service"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy==2.5.4",
+    "scipy==1.17.0",
+    "scikit-learn==1.9.0",
+    "joblib==1.5.3",
+    "threadpoolctl==3.6.0",
+    "fastapi==0.136.1",
+    "pydantic==2.12.5",
+    "uvicorn==0.46.0",
+    "starlette==1.0.0",
+    "anyio==4.12.1",
+]
+
+[project.optional-dependencies]
+dev = ["httpx==0.28.1"]
+
+[tool.setuptools]
+# Dependency-only distribution: launch source from the repository root. Frozen
+# artifacts, configs and research code are repository resources, not wheel data.
+packages = []

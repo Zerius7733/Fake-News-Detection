@@ -1,0 +1,940 @@
+{
+  "components": {
+    "schemas": {
+      "AnalyzeRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "include_explanation": {
+            "default": true,
+            "title": "Include Explanation",
+            "type": "boolean"
+          },
+          "input_type": {
+            "enum": [
+              "article",
+              "claim"
+            ],
+            "title": "Input Type",
+            "type": "string"
+          },
+          "model": {
+            "default": "default",
+            "maxLength": 128,
+            "minLength": 1,
+            "title": "Model",
+            "type": "string"
+          },
+          "text": {
+            "description": "Original text; configured character and HTTP-body limits also apply. Never trimmed before inference.",
+            "maxLength": 100000,
+            "minLength": 1,
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "text",
+          "input_type"
+        ],
+        "title": "AnalyzeRequest",
+        "type": "object"
+      },
+      "AnalyzeResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "display_label": {
+            "enum": [
+              "Likely reliable",
+              "Potentially misleading"
+            ],
+            "title": "Display Label",
+            "type": "string"
+          },
+          "evaluation_status": {
+            "enum": [
+              "evaluated",
+              "experimental"
+            ],
+            "title": "Evaluation Status",
+            "type": "string"
+          },
+          "explanation": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Explanation"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "explanation_version": {
+            "const": "linear-local-v1",
+            "title": "Explanation Version",
+            "type": "string"
+          },
+          "input_type": {
+            "enum": [
+              "article",
+              "claim"
+            ],
+            "title": "Input Type",
+            "type": "string"
+          },
+          "model_version": {
+            "title": "Model Version",
+            "type": "string"
+          },
+          "prediction": {
+            "enum": [
+              "real",
+              "fake"
+            ],
+            "title": "Prediction",
+            "type": "string"
+          },
+          "recommendation": {
+            "const": "Further verification required",
+            "title": "Recommendation",
+            "type": "string"
+          },
+          "score": {
+            "$ref": "#/components/schemas/Score"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Warnings",
+            "type": "array"
+          }
+        },
+        "required": [
+          "prediction",
+          "display_label",
+          "score",
+          "model_version",
+          "input_type",
+          "evaluation_status",
+          "explanation_version",
+          "explanation",
+          "recommendation",
+          "warnings"
+        ],
+        "title": "AnalyzeResponse",
+        "type": "object"
+      },
+      "ErrorDetail": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "title": "Code",
+            "type": "string"
+          },
+          "field": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Field"
+          },
+          "message": {
+            "title": "Message",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "message"
+        ],
+        "title": "ErrorDetail",
+        "type": "object"
+      },
+      "ErrorResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "error": {
+            "$ref": "#/components/schemas/ErrorDetail"
+          }
+        },
+        "required": [
+          "error"
+        ],
+        "title": "ErrorResponse",
+        "type": "object"
+      },
+      "Explanation": {
+        "additionalProperties": false,
+        "properties": {
+          "details": {
+            "$ref": "#/components/schemas/ExplanationDetails"
+          },
+          "features": {
+            "items": {
+              "$ref": "#/components/schemas/Feature"
+            },
+            "title": "Features",
+            "type": "array"
+          },
+          "highlight_contribution_scope": {
+            "title": "Highlight Contribution Scope",
+            "type": "string"
+          },
+          "highlights": {
+            "items": {
+              "$ref": "#/components/schemas/Highlight"
+            },
+            "title": "Highlights",
+            "type": "array"
+          },
+          "method": {
+            "const": "linear_local_contribution",
+            "title": "Method",
+            "type": "string"
+          },
+          "offset_mapping": {
+            "title": "Offset Mapping",
+            "type": "string"
+          },
+          "offsets": {
+            "title": "Offsets",
+            "type": "string"
+          },
+          "reference_class": {
+            "const": "fake",
+            "title": "Reference Class",
+            "type": "string"
+          },
+          "sign_convention": {
+            "title": "Sign Convention",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "available",
+              "no_matching_features",
+              "no_nonzero_contributions"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "units": {
+            "const": "pre_calibration_log_odds",
+            "title": "Units",
+            "type": "string"
+          }
+        },
+        "required": [
+          "method",
+          "status",
+          "reference_class",
+          "units",
+          "sign_convention",
+          "features",
+          "highlights",
+          "offsets",
+          "offset_mapping",
+          "highlight_contribution_scope",
+          "details"
+        ],
+        "title": "Explanation",
+        "type": "object"
+      },
+      "ExplanationDetails": {
+        "additionalProperties": false,
+        "properties": {
+          "active_feature_count": {
+            "minimum": 0.0,
+            "title": "Active Feature Count",
+            "type": "integer"
+          },
+          "all_feature_contribution_sum": {
+            "title": "All Feature Contribution Sum",
+            "type": "number"
+          },
+          "calibrated_probability_fake": {
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Calibrated Probability Fake",
+            "type": "number"
+          },
+          "calibration_changed_prediction": {
+            "title": "Calibration Changed Prediction",
+            "type": "boolean"
+          },
+          "displayed_feature_contribution_sum": {
+            "title": "Displayed Feature Contribution Sum",
+            "type": "number"
+          },
+          "intercept": {
+            "title": "Intercept",
+            "type": "number"
+          },
+          "learned_model_state_unchanged": {
+            "const": true,
+            "title": "Learned Model State Unchanged",
+            "type": "boolean"
+          },
+          "nonzero_contribution_count": {
+            "minimum": 0.0,
+            "title": "Nonzero Contribution Count",
+            "type": "integer"
+          },
+          "omitted_feature_contribution_sum": {
+            "title": "Omitted Feature Contribution Sum",
+            "type": "number"
+          },
+          "raw_decision_score": {
+            "title": "Raw Decision Score",
+            "type": "number"
+          },
+          "raw_prediction": {
+            "enum": [
+              "real",
+              "fake"
+            ],
+            "title": "Raw Prediction",
+            "type": "string"
+          },
+          "reconstructed_raw_score": {
+            "title": "Reconstructed Raw Score",
+            "type": "number"
+          },
+          "reconstruction_absolute_error": {
+            "minimum": 0.0,
+            "title": "Reconstruction Absolute Error",
+            "type": "number"
+          },
+          "sigmoid_a": {
+            "title": "Sigmoid A",
+            "type": "number"
+          },
+          "sigmoid_b": {
+            "title": "Sigmoid B",
+            "type": "number"
+          },
+          "sigmoid_probability_absolute_error": {
+            "minimum": 0.0,
+            "title": "Sigmoid Probability Absolute Error",
+            "type": "number"
+          },
+          "text_truncated": {
+            "const": false,
+            "title": "Text Truncated",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "intercept",
+          "active_feature_count",
+          "nonzero_contribution_count",
+          "all_feature_contribution_sum",
+          "displayed_feature_contribution_sum",
+          "omitted_feature_contribution_sum",
+          "raw_decision_score",
+          "reconstructed_raw_score",
+          "reconstruction_absolute_error",
+          "raw_prediction",
+          "calibration_changed_prediction",
+          "sigmoid_a",
+          "sigmoid_b",
+          "calibrated_probability_fake",
+          "sigmoid_probability_absolute_error",
+          "text_truncated",
+          "learned_model_state_unchanged"
+        ],
+        "title": "ExplanationDetails",
+        "type": "object"
+      },
+      "Feature": {
+        "additionalProperties": false,
+        "properties": {
+          "coefficient": {
+            "title": "Coefficient",
+            "type": "number"
+          },
+          "contribution": {
+            "title": "Contribution",
+            "type": "number"
+          },
+          "feature": {
+            "title": "Feature",
+            "type": "string"
+          },
+          "occurrence_count": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Occurrence Count"
+          },
+          "occurrences": {
+            "items": {
+              "$ref": "#/components/schemas/Occurrence"
+            },
+            "title": "Occurrences",
+            "type": "array"
+          },
+          "relation_to_prediction": {
+            "enum": [
+              "supports",
+              "opposes"
+            ],
+            "title": "Relation To Prediction",
+            "type": "string"
+          },
+          "supports_class": {
+            "enum": [
+              "real",
+              "fake"
+            ],
+            "title": "Supports Class",
+            "type": "string"
+          },
+          "tfidf_value": {
+            "minimum": 0.0,
+            "title": "Tfidf Value",
+            "type": "number"
+          }
+        },
+        "required": [
+          "feature",
+          "tfidf_value",
+          "coefficient",
+          "contribution",
+          "supports_class",
+          "relation_to_prediction",
+          "occurrences",
+          "occurrence_count"
+        ],
+        "title": "Feature",
+        "type": "object"
+      },
+      "HealthResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "model_version": {
+            "title": "Model Version",
+            "type": "string"
+          },
+          "status": {
+            "const": "ready",
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "model_version"
+        ],
+        "title": "HealthResponse",
+        "type": "object"
+      },
+      "Highlight": {
+        "additionalProperties": false,
+        "properties": {
+          "contribution": {
+            "title": "Contribution",
+            "type": "number"
+          },
+          "contribution_scope": {
+            "const": "document_feature_total_not_per_occurrence",
+            "title": "Contribution Scope",
+            "type": "string"
+          },
+          "end": {
+            "minimum": 0.0,
+            "title": "End",
+            "type": "integer"
+          },
+          "feature": {
+            "title": "Feature",
+            "type": "string"
+          },
+          "start": {
+            "minimum": 0.0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "supports_class": {
+            "enum": [
+              "real",
+              "fake"
+            ],
+            "title": "Supports Class",
+            "type": "string"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "start",
+          "end",
+          "text",
+          "feature",
+          "contribution",
+          "supports_class",
+          "contribution_scope"
+        ],
+        "title": "Highlight",
+        "type": "object"
+      },
+      "InputCoverage": {
+        "additionalProperties": false,
+        "properties": {
+          "calibration_validated": {
+            "title": "Calibration Validated",
+            "type": "boolean"
+          },
+          "domain": {
+            "title": "Domain",
+            "type": "string"
+          },
+          "evaluation_status": {
+            "enum": [
+              "evaluated",
+              "experimental"
+            ],
+            "title": "Evaluation Status",
+            "type": "string"
+          },
+          "score_type": {
+            "enum": [
+              "calibrated_probability",
+              "uncalibrated_probability"
+            ],
+            "title": "Score Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "evaluation_status",
+          "score_type",
+          "calibration_validated",
+          "domain"
+        ],
+        "title": "InputCoverage",
+        "type": "object"
+      },
+      "InputLimits": {
+        "additionalProperties": false,
+        "properties": {
+          "max_request_bytes": {
+            "title": "Max Request Bytes",
+            "type": "integer"
+          },
+          "max_text_characters": {
+            "title": "Max Text Characters",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "max_text_characters",
+          "max_request_bytes"
+        ],
+        "title": "InputLimits",
+        "type": "object"
+      },
+      "ModelInfo": {
+        "additionalProperties": false,
+        "properties": {
+          "accepted_input_types": {
+            "items": {
+              "enum": [
+                "article",
+                "claim"
+              ],
+              "type": "string"
+            },
+            "title": "Accepted Input Types",
+            "type": "array"
+          },
+          "aliases": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Aliases",
+            "type": "array"
+          },
+          "dataset_version": {
+            "title": "Dataset Version",
+            "type": "string"
+          },
+          "display_labels": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "propertyNames": {
+              "enum": [
+                "real",
+                "fake"
+              ]
+            },
+            "title": "Display Labels",
+            "type": "object"
+          },
+          "evaluated_input_types": {
+            "items": {
+              "enum": [
+                "article",
+                "claim"
+              ],
+              "type": "string"
+            },
+            "title": "Evaluated Input Types",
+            "type": "array"
+          },
+          "explanation_method": {
+            "const": "linear_local_contribution",
+            "title": "Explanation Method",
+            "type": "string"
+          },
+          "explanation_version": {
+            "const": "linear-local-v1",
+            "title": "Explanation Version",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "input_coverage": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/InputCoverage"
+            },
+            "propertyNames": {
+              "enum": [
+                "article",
+                "claim"
+              ]
+            },
+            "title": "Input Coverage",
+            "type": "object"
+          },
+          "input_limits": {
+            "$ref": "#/components/schemas/InputLimits"
+          },
+          "label_mapping": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "propertyNames": {
+              "enum": [
+                "real",
+                "fake"
+              ]
+            },
+            "title": "Label Mapping",
+            "type": "object"
+          },
+          "recommendation": {
+            "const": "Further verification required",
+            "title": "Recommendation",
+            "type": "string"
+          },
+          "test_evaluation_version": {
+            "title": "Test Evaluation Version",
+            "type": "string"
+          },
+          "version": {
+            "title": "Version",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "version",
+          "aliases",
+          "accepted_input_types",
+          "evaluated_input_types",
+          "label_mapping",
+          "display_labels",
+          "input_coverage",
+          "input_limits",
+          "explanation_method",
+          "explanation_version",
+          "dataset_version",
+          "test_evaluation_version",
+          "recommendation"
+        ],
+        "title": "ModelInfo",
+        "type": "object"
+      },
+      "ModelsResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "default_model": {
+            "title": "Default Model",
+            "type": "string"
+          },
+          "models": {
+            "items": {
+              "$ref": "#/components/schemas/ModelInfo"
+            },
+            "title": "Models",
+            "type": "array"
+          }
+        },
+        "required": [
+          "default_model",
+          "models"
+        ],
+        "title": "ModelsResponse",
+        "type": "object"
+      },
+      "Occurrence": {
+        "additionalProperties": false,
+        "properties": {
+          "end": {
+            "minimum": 0.0,
+            "title": "End",
+            "type": "integer"
+          },
+          "start": {
+            "minimum": 0.0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "start",
+          "end",
+          "text"
+        ],
+        "title": "Occurrence",
+        "type": "object"
+      },
+      "Score": {
+        "additionalProperties": false,
+        "properties": {
+          "class": {
+            "enum": [
+              "real",
+              "fake"
+            ],
+            "title": "Class",
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "calibrated_probability",
+              "uncalibrated_probability"
+            ],
+            "title": "Type",
+            "type": "string"
+          },
+          "value": {
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Value",
+            "type": "number"
+          }
+        },
+        "required": [
+          "value",
+          "type",
+          "class"
+        ],
+        "title": "Score",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "description": "English article/claim classification. Predictions and feature influences do not independently verify facts.",
+    "title": "NewsLens frozen text-classification API",
+    "version": "0.1.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/health": {
+      "get": {
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HealthResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        },
+        "summary": "Health",
+        "tags": [
+          "Service"
+        ]
+      }
+    },
+    "/v1/analyze": {
+      "post": {
+        "description": "Analyze the exact supplied text with the single frozen model. Optional explanation omission affects the response only; integrity checks still run.",
+        "operationId": "analyze_v1_analyze_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnalyzeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnalyzeResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Content Too Large"
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unsupported Media Type"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal Server Error"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "504": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Gateway Timeout"
+          }
+        },
+        "summary": "Analyze",
+        "tags": [
+          "Analysis"
+        ]
+      }
+    },
+    "/v1/models": {
+      "get": {
+        "operationId": "models_v1_models_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ModelsResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        },
+        "summary": "Models",
+        "tags": [
+          "Models"
+        ]
+      }
+    }
+  }
+}
