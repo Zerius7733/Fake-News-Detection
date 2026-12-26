@@ -32,6 +32,7 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+*.egg-info/
 .ipynb_checkpoints/
 
 # JavaScript dependencies and build output
@@ -57,6 +58,9 @@ node_modules/
 *.ckpt
 *.safetensors
 *.onnx
+!/artifacts/models/isot-tfidf-lr-v1/majority.joblib
+!/artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib
+!/artifacts/models/isot-tfidf-lr-sigmoid-v1/calibrated_model.joblib
 /artifacts/**/*.bin
 /artifacts/**/*.h5
 /artifacts/**/*.hdf5
