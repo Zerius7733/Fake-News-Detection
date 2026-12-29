@@ -10,6 +10,55 @@ function schema(name: string) {
 }
 const requestValid = schema("AnalyzeRequest"),
   resultValid = schema("AnalyzeResponse");
+test("editor modes and keyboard inspection of evaluation counts", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const editor = page.getByRole("textbox", { name: "Claim or article text" });
+  await expect(editor).toHaveAttribute(
+    "placeholder",
+    "Paste the full text of a news article here…",
+  );
+  await editor.fill("Example draft");
+  await page.getByRole("button", { name: "Claim", exact: true }).click();
+  await expect(editor).toHaveValue("Example draft");
+  await expect(editor).toHaveAttribute(
+    "placeholder",
+    "Enter a statement or short claim…",
+  );
+  await expect(
+    page.getByText("Experimental. Short claims have not been evaluated."),
+  ).toBeVisible();
+  await page.goto("/performance");
+  const count = page.getByRole("button", {
+    name: "13 labelled real, predicted Potentially misleading",
+  });
+  await count.press("Enter");
+  await expect(count).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("#matrix-help")).toHaveText(
+    "13 of 2,119 articles labelled “real” were classified as “Potentially misleading”.",
+  );
+  await count.press("Space");
+  await expect(count).toHaveAttribute("aria-pressed", "false");
+  await page.getByRole("button", { name: "Row %" }).click();
+  await expect(
+    page.locator(".matrix tbody tr").first().locator("td"),
+  ).toHaveText(["99.4%", "0.6%", "100.0%"]);
+  await page.getByRole("button", { name: "Counts" }).click();
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.locator(".matrix button").last().click();
+  await expect(page.locator("#matrix-help")).toBeInViewport({ ratio: 1 });
+  await page
+    .getByRole("combobox", { name: "Metric" })
+    .selectOption("Brier score");
+  await expect(page.locator(".comparison thead th")).toHaveText([
+    "Model",
+    "Brier score",
+  ]);
+  await expect(
+    page.locator(".comparison tbody tr").last().locator("td"),
+  ).toHaveText("0.006260");
+});
 test("real article and claim, edit, navigation and refresh", async ({
   page,
 }, info) => {
@@ -188,6 +237,7 @@ test("layout, static pages, recovery and offline service", async ({
         if (width === 320 && info.project.name === "chromium")
           await page.screenshot({
             path: "test-results/performance.png",
+            animations: "disabled",
             fullPage: true,
           });
       }
