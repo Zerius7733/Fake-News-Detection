@@ -26,22 +26,21 @@ A clean, editorial, professional interface with white surfaces, restrained navy 
 
 | Token | Value | Usage |
 |---|---|---|
-| Primary | `#1E3A8A` | Primary actions, active navigation |
-| Background | `#F8FAFC` | Page canvas |
-| Surface | `#FFFFFF` | Cards and panels |
-| Text | `#0F172A` | Primary text |
-| Secondary text | `#475569` | Supporting copy |
-| Border | `#E2E8F0` | Decorative separators |
-| Control border | `#64748B` | Inputs where boundary contrast is needed |
-| Warning accent | `#D97706` | Bars and highlights |
-| Warning text | `#92400E` | Readable warning text |
-| Positive | `#15803D` | Reliable-news-like contributions |
+| Primary | `#102547` | Primary actions |
+| Accent | `#204CA3` | Editorial emphasis, active navigation, comparison bars |
+| Background | `#FAFAF9` | Page canvas |
+| Surface | `#FFFFFF` | Editor and panels |
+| Text | `#101E36` | Primary text |
+| Secondary text | `#505969` | Supporting copy |
+| Border | `#DFE2E7` | Decorative separators |
+| Warning accent | `#B45309` | Contribution bars |
+| Warning text | `#994309` | Readable warning text |
+| Positive | `#047857` / `#04674E` | Reliable-news-like bars and text |
 | Focus | `#2563EB` | Visible keyboard focus |
 
-- Font: Inter, with system sans-serif fallback. Article body: 16px, line height 1.65–1.8.
-- Headings: 28–36px desktop, 24–28px mobile. Supporting text: 14–16px.
-- Spacing: 4, 8, 12, 16, 24, 32, 48, 64px. Card radius: 12px; inputs/buttons: 8px.
-- Maximum content width: 1280px; homepage form: approximately 760px.
+- Bundle Newsreader and Inter locally. Use Newsreader for the wordmark, main headings and submitted text (18px at 1.75 line height). Use Inter for controls, navigation and supporting copy.
+- The home headline scales from 32px to 66px. Other page headings use up to 42px on desktop and 36px on mobile.
+- Use 16px panel corners and 10px control corners. Maximum content width is 1280px with an 820px homepage editor.
 - Default light theme. Dark mode is optional later.
 - Icons: Lucide, normally 16–20px; decorative icons hidden from assistive technology.
 - Use minimal shadows and transitions (approximately 150ms); honour reduced-motion preferences.
@@ -58,11 +57,11 @@ A clean, editorial, professional interface with white surfaces, restrained navy 
 | `/extension` | Extension description and installation | Secondary |
 | `*` | Page not found with a link to Analyse | Essential |
 
-Header: brand/logo on left; Analyse, Methodology, Performance and Extension links on right. Use one RootLayout for all website routes: header, main content, footer. The header uses a centred max-width 1280px container, 24px desktop / 16px mobile gutters, and aligned navigation. The Extension link belongs with the other secondary navigation links, not as a floating button or standalone card on the analysis page. Collapse navigation into an accessible mobile menu; mark the current route with aria-current. The website /extension route is an informational page only, not an embedded browser side panel. Footer: project information, limitations and privacy notice. Do not invent contact details or affiliations.
+Header: brand/logo on left; Analyse, Methodology, Model performance and Extension links on right. Use one RootLayout for all website routes: header, main content, footer. The header uses a centred max-width 1280px container, 4vw desktop / 16px mobile gutters, and aligned navigation. The Extension link belongs with the other secondary navigation links, not as a floating button or standalone card on the analysis page. Collapse navigation into an accessible mobile menu; mark the current route with aria-current. The website /extension route is an informational page only, not an embedded browser side panel. Footer: project information, limitations and privacy notice. Do not invent contact details or affiliations.
 
 ### 4.1 Navigation, identity and state
 
-Use a text wordmark “NewsLens” linking home, a locally bundled Lucide newspaper favicon and page titles such as “Analyse | NewsLens”. Use React Router browser routes. Keep Analyse active on `/analysis`. Close the mobile menu on selection or Escape and return focus to its trigger on dismissal. Unknown paths show “Page not found” inside RootLayout. Never echo the path.
+Use a text wordmark “NewsLens” linking home, a shared local document-and-lens SVG for the logo and favicon and page titles such as “Analyse | NewsLens”. Use React Router browser routes. Keep Analyse active on `/analysis`. Close the mobile menu on selection or Escape and return focus to its trigger on dismissal. Unknown paths show “Page not found” inside RootLayout. Never echo the path.
 
 Mount a React Context provider with `useReducer` above the route outlet. Hold one editable draft, its input type, example flag, request state and at most one successful pair of submitted text and validated response in memory. The form hook owns cancellation and request IDs. Keep article content out of URLs, browser history state, persistent storage and logs.
 
@@ -70,51 +69,32 @@ Mount a React Context provider with `useReducer` above the route outlet. Hold on
 |---|---|
 | Successful submission | Save the exact submitted snapshot with its result, navigate to `/analysis` and focus the result heading. |
 | Edit text or browser Back to form | Restore the draft and type. Focus the textarea on explicit Edit. Invalidate the old report on any edit, type change or new submission. |
-| New analysis | Cancel pending work, clear draft, report and errors, reset to Article and focus the empty input on home. |
+| New analysis | Confirm before clearing the submitted text and report. On confirmation, reset to Article and focus the empty input on home. Cancelling preserves the current report. |
 | Visit another page | Cancel pending analysis on leaving the form. Keep the current draft and valid report in memory for return navigation. |
 | Refresh, direct link or Forward to `/analysis` without a valid pair | Replace the route with `/`, announce “Submit text to see an analysis” once and never resubmit automatically. |
 
 ## 5. Homepage
 
-```text
-+------------------------------------------------------------------+
-| NewsLens          Analyse  Methodology  Performance  Extension    |
-+------------------------------------------------------------------+
-|                                                                  |
-|                  Read critically. Stay informed.                 |
-|      Understand news through explainable natural language         |
-|                            processing.                           |
-|                                                                  |
-|       +--------------------------------------------------+       |
-|       | Paste text                                       |       |
-|       | Claim or article text                            |       |
-|       | Input type: Claim / Article (default)             |       |
-|       | +----------------------------------------------+ |       |
-|       | | Paste a short claim or complete article...    | |       |
-|       | |                                              | |       |
-|       | +----------------------------------------------+ |       |
-|       | 0 characters                       Try an example|       |
-|       |                 Analyse text                     |       |
-|       +--------------------------------------------------+       |
-|           NLP-powered       Explainable results                  |
-|             Classification is not factual verification.          |
-+------------------------------------------------------------------+
-```
+Use the headline “Read between the lines.” with an italic blue phrase and a fine curved underline. Follow with “Analyse news articles and discover the language patterns behind each prediction.”
 
-Keep one primary action. Place the hero and form in the same centred content column. The form owns its validation and request feedback; do not render an idle status card, global API health badge, extension promotion, or floating notification beside the form. Any extension promotion belongs on /extension or a restrained footer link. Use a visible input label, multiline textarea, character count, example control, and prominent full-width Analyse text button. Label the textarea "Claim or article text" and provide an accessible Claim / Article choice (Article selected initially); preserve the draft when changing input type. Send the explicit `input_type` and do not guess it from text length. Examples must be clearly marked and editable. Preserve text during validation, failure and retry. Use section 10 for validation. Hide URL mode in v1. If extraction is added later, keep separate drafts and require review in Article mode before sending.
+Place the editor in the same centred column. Use a single writing surface with a segmented Article / Claim control and a sample action in the top toolbar. Start claims with a shorter field and let the editor grow within the viewport where supported. Keep a visually hidden label “Claim or article text” for the multiline textarea and a visible prompt specific to the mode. The bottom toolbar pairs a character count with a right-aligned “Analyse text” action that spans the available width on small phones.
 
-Show “Your text is sent to the NewsLens backend for analysis. The model cannot verify facts.” before submission. Explain that the model was evaluated on English article bodies. When Claim is selected, show “Experimental. Short claims have not been evaluated.” beside the choice.
+Keep validation and request feedback within the editor. Do not render an idle status card, global API health badge, extension promotion or floating notification beside the form. Default to Article and preserve the draft when switching modes, validating, failing or retrying. Send the explicit `input_type` without guessing from text length. Use section 10 for validation. Hide URL mode in v1. If extraction is added later, keep separate drafts and require review in Article mode before sending.
+
+Show the transmission and history disclosure, a privacy link and “Evaluated on English articles only. Predictions cannot verify facts.” before submission. When Claim is selected, show “Experimental. Short claims have not been evaluated.” beside the choice. Ctrl+Enter or Cmd+Enter in the editor uses the same submission and validation path as the primary button.
 
 ### 5.1 Editable examples
 
-“Try an example” inserts the example for the current mode without submitting. Confirm before replacing a nonempty draft. Label it “Synthetic example” and remove the label on manual edits. Never attach a preset prediction or ground-truth label.
+“Load sample” inserts the example for the current mode without submitting. Confirm before replacing a nonempty draft. Label it “Synthetic example” and remove the label on manual edits. Never attach a preset prediction or ground-truth label.
 
 - **Article** — “The town library announced longer opening hours on Saturday. Staff said the pilot will run for six weeks. The library will review visitor numbers before deciding whether to keep the new schedule.”
 - **Claim** — “The town library will open earlier on Saturdays.”
 
 ## 6. Results page — primary FYP demonstration
 
-Desktop: two-column workspace, approximately 55% article / 45% analysis, with generous gutters. Mobile: classification summary first, then article and detailed feature explanations in a single column. Keep a New analysis action; allow editing and resubmission without losing content.
+On desktop, keep articles in a sticky, independently scrollable panel beside the summary and explanations. For claims, show the submitted text across the workspace above the summary and explanation. Keep Edit text and New analysis available in both modes.
+
+On mobile, lead with the summary in a single column. Use sticky shortcuts for Summary, Article or Claim, Explanation and Details, and indicate the current section. Offer a full-screen reader when the preview is clipped. Remember the reading position while the report is mounted. Selecting a phrase opens its verified matches in the reader. Back to explanation or Escape restores focus to that phrase.
 
 ```text
 +------------------------------------------------------------------+
@@ -126,7 +106,7 @@ Desktop: two-column workspace, approximately 55% article / 45% analysis, with ge
 | Original text with highlighted    | [probability bar]            |
 | contributing words and phrases.   | Further verification required|
 |                                   |------------------------------|
-| Select a feature to locate it.    | Why this prediction?         |
+| Select a feature to locate it.    | What influenced the model?   |
 |                                   | phrase A     + contribution  |
 |                                   | phrase B     - contribution  |
 |                                   | Model details [expand]       |
@@ -152,7 +132,9 @@ Every result includes the prediction, typed probability, feature explanation or 
 
 Format `score.value` directly as a percentage of the displayed class using `Intl.NumberFormat` with up to one decimal place. Never invert it for `real`. Avoid rounding a value below one to apparent certainty by displaying “>99.9%” where necessary. Label any probability bar with the same accessible text. The percentage describes model classification, never factual accuracy. There is no abstention threshold.
 
-Show the returned input type and coverage beside the summary. Render all distinct API `warnings` as escaped text near the relevant section, keeping experimental warnings visible outside collapsed details. The API requires a valid score. Reject a missing or inconsistent score as a malformed response.
+Label the result “Article · Model prediction” or “Claim · Experimental”. Keep the calibration or experimental coverage text visible beside the score. Use “How to interpret this score” for the longer explanation. Render all distinct API `warnings` as escaped text near the relevant section, keeping experimental warnings visible outside collapsed details. The API requires a valid score. Reject a missing or inconsistent score as a malformed response.
+
+When the API explicitly reports `no_matching_features` or `no_nonzero_contributions`, lead with “Insufficient textual evidence”. Explain the specific reason, suggest a complete English article and show the returned label and percentage as secondary information without a prominent probability bar. Explain the baseline score under “How to interpret this score”. A missing explanation alone does not establish either condition.
 
 ### 6.2 Explainability
 
@@ -161,6 +143,8 @@ Show actual local contributions, not just generic suspicious-word lists. For a c
 For the core TF-IDF/logistic-regression model, initially show up to five nonzero contributions toward the displayed class and up to five opposing contributions. Explain that they relate to the underlying decision score, not percentages of calibrated confidence. Preserve actual signs and class orientation even if calibration changes the final class. The completed core result must include faithful contributions for ordinary inputs; show an explicit empty/unavailable explanation when no learned features match or an explanation fails. Inline highlights remain optional.
 
 Display ranked positive and negative contributions with a clear legend identifying which class each supports. Use a signed horizontal bar chart centred at zero when comparable signed values exist. Label numeric units and method. Feature selection should locate matching text where possible; preserve the original article. Use validated character offsets or a tested mapping from preprocessing to original text. If mapping is unreliable, show feature chips without inline highlights. Handle overlapping n-grams deterministically, and never inject article text as raw HTML.
+
+Use “Score toward” before each class label in the highlight legend. Explain next to the submitted text that highlights show the model’s score influences and that verifying a claim requires evidence from sources. The feature panel explains that common words can influence the score and that repeated occurrences share one document-level contribution.
 
 The implemented Python contract is documented in [docs/explanations.md](docs/explanations.md). Bars use `explanation.features` once per feature: positive raises the raw fake-class score, negative raises the raw real-class score, while `relation_to_prediction` identifies support/opposition for the final calibrated class. Contributions are raw log-odds terms, not calibrated confidence percentages. Repeated highlight rows reference the same document feature total and must not be summed. Code-point offsets require conversion for JavaScript UTF-16 indexing; unavailable mappings must fall back to the feature list. Keep the intercept and omitted-feature totals in technical details.
 
@@ -174,9 +158,11 @@ The implemented Python contract is documented in [docs/explanations.md](docs/exp
 | `available` | Preserve the returned ranking within supporting and opposing groups. Render only populated groups with signed numeric labels and a common symmetric scale. |
 | Mapping unavailable or span verification fails | Keep the ranked list and plain original text. Explain that exact locations are unavailable and disable location actions. |
 
-Only use `offset_mapping === "verified"` for navigation. Build a code-point-to-UTF-16 boundary table once per submitted snapshot. Check integer bounds, exclusive ends and exact substring equality for occurrences and highlights. Render the API’s ordered, nonoverlapping `highlights` as escaped text segments with preserved whitespace. Adjacent spans are valid. Never guess matches or resolve overlaps again. For a selected feature, use its verified `occurrences` to locate matches even if omitted from the default highlights. Offer keyboard-accessible previous/next controls and announce the current match count. Clear selection to restore default highlights.
+Only use `offset_mapping === "verified"` for navigation. Build a code-point-to-UTF-16 boundary table once per submitted snapshot. Check integer bounds, exclusive ends and exact substring equality for occurrences and highlights. Render the API’s ordered, nonoverlapping `highlights` as escaped text segments with preserved whitespace. Adjacent spans are valid. Never guess matches or resolve overlaps again. For a selected feature, use its verified `occurrences` to locate matches even if omitted from the default highlights. Offer keyboard-accessible previous/next controls and announce the current match count. Allow readers to filter the verified highlights by class direction or hide them. Hovering or focusing a phrase previews its visible marks. Selecting a phrase temporarily shows a single occurrence. Clearing the selection restores the previous filter and focus.
 
-Technical details include model and explanation versions, score type, explanation method, units, intercept, omitted contribution sum, raw decision score and whether calibration changed the decision. Source preprocessing and n-gram descriptions from the matching model card. Never substitute a diagnostic probability from `details` for the displayed score.
+Use segmented highlight controls on desktop and a compact selector on mobile. Match the legend to the filter and hide it when highlights are off. Explain log-odds beside each group of phrases. Put the contribution calculation in an expandable section.
+
+Group model settings and calibration information in Model details. Keep exact values and identifiers in Advanced diagnostics, including model and explanation versions, score type, method, units, intercept, omitted contribution sum and raw decision score. Never substitute a diagnostic probability from `details` for the displayed score.
 
 ## 7. Methodology and model performance
 
@@ -189,16 +175,17 @@ Use a single readable column with a short introduction, a numbered pipeline, a d
 3. Logistic regression selected on validation data, followed by sigmoid calibration on a separate split.
 4. Predicted class, probability and local linear contributions. Explain the distinction between raw feature effects and calibrated output using the [explanation guide](docs/explanations.md).
 
-Describe the frozen held-out test, source/style bias, limited transfer to unfamiliar sources and experimental claims. Use the [model card](docs/model-card.md) for configuration and split counts. Keep this page available when inference is offline.
+Describe the frozen held-out test, source/style bias, limited transfer to unfamiliar sources and experimental claims. Use the [model card](docs/model-card.md) for configuration and split counts. Keep this page available when inference is offline. The pipeline example opens the editable article sample and waits for explicit submission. Show a worked contribution only when the current report contains a feature returned by the API for the exact article sample.
 
 ### 7.2 Performance page
 
 Use a versioned static summary prepared at build time from [test metrics](reports/metrics/isot-test-v1/test_metrics.json) and checked against the [frozen comparison](reports/metrics/isot-test-v1/comparison.md). Allowlist aggregate fields only. Do not ship individual predictions, datasets, model weights or the whole reports tree. There is no metrics API.
 
-- Lead with the model version `isot-tfidf-lr-sigmoid-v1`, dataset `isot-article-v1`, run `isot-test-v1`, held-out split, `test_records` and evaluation date if documented. Label historical coverage prominently.
-- Show accuracy, macro F1 and Brier score from `results.calibrated` in three cards that stack on mobile. Format accuracy as a percentage and explain that lower Brier scores indicate better probability estimates.
-- Follow with an accessible 2×2 table from `confusion_matrix_real_fake`. Rows are actual dataset labels, columns are predicted labels, both in `real`, `fake` order. Document the positive class `fake` (1) and use the display mapping for predictions. Include counts and totals.
-- Compare `majority`, `uncalibrated` and `calibrated` in a compact table. Identify the served model. Explain that improved aggregate calibration can coexist with high-confidence mistakes. Keep [validation](reports/metrics/isot-baselines-v1/comparison.md) and [calibration](reports/metrics/isot-calibration-v1/comparison.md) evidence separately labelled if included. Provide a table for every chart.
+- Lead with the held-out split and `test_records`. Group the model version `isot-tfidf-lr-sigmoid-v1`, dataset `isot-article-v1` and run `isot-test-v1` under Evaluation details. Label historical coverage prominently.
+- Show accuracy, macro F1 and Brier score from `results.calibrated` in three columns that stack on mobile. Format accuracy as a percentage and explain that lower Brier scores indicate better probability estimates.
+- Provide metric definitions on demand. Allow switching the confusion matrix between counts and percentages within each actual label row. Show the change after calibration for the selected comparison metric.
+- Follow with an accessible 2×2 table from `confusion_matrix_real_fake`. Rows are actual dataset labels, columns are predicted labels, both in `real`, `fake` order. Document the positive class `fake` (1) and use the display mapping for predictions. Include counts and totals. Shade cells by row share, distinguishing agreement from disagreement. Selecting a prediction count by pointer or keyboard explains its share of the actual label row.
+- Compare `majority`, `uncalibrated` and `calibrated` in a compact table with zero-to-one comparison bars on desktop. Offer all metrics or a single metric with its before and after calibration values. Identify the served model. Explain that improved aggregate calibration can coexist with high-confidence mistakes. Keep [validation](reports/metrics/isot-baselines-v1/comparison.md) and [calibration](reports/metrics/isot-calibration-v1/comparison.md) evidence separately labelled if included. Provide a table for every chart.
 - End with “Short claims — Not evaluated / experimental”. Never combine article and claim metrics. If the static summary is missing or invalid, show “Evaluation data unavailable”. If the catalogue version differs, identify the report as historical and do not attribute it to the active service.
 
 ## 8. Chrome extension
@@ -383,7 +370,7 @@ Only `isot-tfidf-lr-sigmoid-v1` is served. Use its `default` alias without a mod
 ```
 
 - Reject empty, whitespace-only and unpaired-surrogate input. Check whitespace without modifying the submitted string. Preserve case, punctuation, newlines and leading/trailing spaces exactly as held in the textarea.
-- Count Unicode code points using `Array.from(text).length` against `input_limits.max_text_characters` (default 100,000). Avoid native `maxlength` truncation because UTF-16 units differ. Show current count and limit.
+- Count Unicode code points using `Array.from(text).length` against `input_limits.max_text_characters` (default 100,000). Avoid native `maxlength` truncation because UTF-16 units differ. Show the current count and article word count. Expose the limit to assistive technology and in the count tooltip, then display it inline from 90% of capacity.
 - Serialize once with `JSON.stringify`. Check `new TextEncoder().encode(body).byteLength` against `input_limits.max_request_bytes` (default 1,048,576), including escaping and JSON overhead. Send those same contents with `Content-Type: application/json`. Never truncate automatically. The server enforces both limits independently.
 
 ### 10.2 Response validation
