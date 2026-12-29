@@ -1,13 +1,17 @@
 import { useEffect, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { Search, Newspaper, Quote, FileText, LoaderCircle } from "lucide-react";
+import {
+  ArrowRight,
+  Newspaper,
+  Quote,
+  FileText,
+  LoaderCircle,
+  Shield,
+  AlertCircle,
+} from "lucide-react";
 import { analyse, getModel, ApiError, type Mode } from "@newslens/api-client";
 import { useAnalysis } from "./state";
-const examples = {
-  article:
-    "The town library announced longer opening hours on Saturday. Staff said the pilot will run for six weeks. The library will review visitor numbers before deciding whether to keep the new schedule.",
-  claim: "The town library will open earlier on Saturdays.",
-};
+import { examples } from "./examples";
 
 export default function Home() {
   const [{ text, input, example, model, error, loading, until }, update] =
@@ -97,27 +101,36 @@ export default function Home() {
       ...(model ? { error: undefined } : {}),
     });
   }
+  const characters = Array.from(text).length;
+  const words = text.match(/\S+/gu)?.length ?? 0;
+  const limit = model?.input_limits.max_text_characters;
   return (
     <section className="home">
       <h1 tabIndex={-1}>
-        Read critically. <span>Stay informed.</span>
+        Read <em>between the lines.</em>
       </h1>
       <p className="lead">
-        Understand news through explainable natural language processing.
+        Analyse news articles and discover the language patterns behind each
+        prediction.
       </p>
       <form
         className="panel"
+        data-mode={input}
+        aria-busy={loading}
         onSubmit={(e) => {
           e.preventDefault();
           void run(!model);
         }}
       >
-        <div className="row">
-          <label htmlFor="text">Claim or article text</label>
+        <div className="row toolbar">
+          <label className="sr-only" htmlFor="text">
+            Claim or article text
+          </label>
           <div
             role="group"
             aria-label="Input type"
             className="modes"
+            data-mode={input}
             aria-invalid={error?.field === "input_type"}
             aria-describedby={
               error?.field === "input_type" ? "feedback" : undefined
@@ -146,6 +159,22 @@ export default function Home() {
               </button>
             ))}
           </div>
+          <button
+            className="example"
+            type="button"
+            onClick={() => {
+              if (
+                !text ||
+                confirm("Replace the current draft with a synthetic example?")
+              ) {
+                change(examples[input], input, true);
+                field.current?.focus();
+              }
+            }}
+          >
+            <FileText />
+            Load sample
+          </button>
         </div>
         {input === "claim" && (
           <p id="claim-warning" className="warning">
@@ -164,37 +193,31 @@ export default function Home() {
           }
           value={text}
           onChange={(e) => change(e.target.value)}
-          placeholder="Paste a short claim or complete article..."
+          onKeyDown={(event) => {
+            if (
+              event.key === "Enter" &&
+              (event.ctrlKey || event.metaKey) &&
+              !event.nativeEvent.isComposing
+            ) {
+              event.preventDefault();
+              if (!event.repeat && model && !loading && wait <= 0)
+                event.currentTarget.form?.requestSubmit();
+            }
+          }}
+          placeholder={
+            input === "article"
+              ? "Paste the full text of a news article here…"
+              : "Enter a statement or short claim…"
+          }
         />
-        <div className="row counter">
-          <span id="count">
-            {Array.from(text).length.toLocaleString("en")}
-            {model
-              ? " / " +
-                model.input_limits.max_text_characters.toLocaleString("en")
-              : ""}{" "}
-            characters
-          </span>
-          <button
-            type="button"
-            onClick={() => {
-              if (
-                !text ||
-                confirm("Replace the current draft with a synthetic example?")
-              ) {
-                change(examples[input], input, true);
-                field.current?.focus();
-              }
-            }}
-          >
-            <FileText />
-            Try an example
-          </button>
-        </div>
-        {example && <p>Synthetic example</p>}
         <div id="feedback" role="status">
           {notice}
-          {error && <p className="error">{error.message}</p>}
+          {error && (
+            <p className="error">
+              <AlertCircle size={17} aria-hidden="true" />
+              {error.message}
+            </p>
+          )}
           <span className="sr-only">
             {loading
               ? "Analysing text…"
@@ -203,37 +226,80 @@ export default function Home() {
                 : ""}
           </span>
         </div>
-        <button
-          className="primary w-full"
-          disabled={loading || (!model && !error) || wait > 0}
-        >
-          {!model && !error ? (
-            <>
-              <LoaderCircle className="animate-spin" />
-              Connecting…
-            </>
-          ) : loading ? (
-            <>
-              <LoaderCircle className="animate-spin" />
-              Analysing text…
-            </>
-          ) : wait > 0 ? (
-            "Retry in " + wait + "s"
-          ) : !model && error ? (
-            "Retry model connection"
-          ) : (
-            <>
-              <Search />
-              Analyse text
-            </>
-          )}
-        </button>
+        <div className="row counter">
+          <div
+            id="count"
+            className={limit && characters > limit ? "warning" : ""}
+          >
+            {example && <span className="sample">Synthetic example</span>}
+            <span
+              title={
+                limit
+                  ? `Limit of ${limit.toLocaleString("en")} characters`
+                  : undefined
+              }
+            >
+              {words > 0 &&
+                input === "article" &&
+                `${words.toLocaleString("en")} ${words === 1 ? "word" : "words"} · `}
+              {characters.toLocaleString("en")}
+              {limit && (
+                <span
+                  className={characters < limit * 0.9 ? "sr-only" : undefined}
+                >
+                  {" "}
+                  / {limit.toLocaleString("en")}
+                </span>
+              )}
+              {characters === 1 ? " character" : " characters"}
+            </span>
+          </div>
+          <button
+            className="primary"
+            aria-keyshortcuts="Control+Enter Meta+Enter"
+            disabled={loading || (!model && !error) || wait > 0}
+          >
+            {!model && !error ? (
+              <>
+                <LoaderCircle className="animate-spin" />
+                Connecting…
+              </>
+            ) : loading ? (
+              <>
+                <LoaderCircle className="animate-spin" />
+                Analysing text…
+              </>
+            ) : wait > 0 ? (
+              "Retry in " + wait + "s"
+            ) : !model && error ? (
+              "Retry model connection"
+            ) : (
+              <>
+                Analyse text
+                <kbd aria-hidden="true" className="shortcut">
+                  {navigator.platform.includes("Mac") ? "⌘" : "Ctrl"} ↵
+                </kbd>
+                <ArrowRight aria-hidden="true" />
+              </>
+            )}
+          </button>
+        </div>
       </form>
       <p id="disclosure">
-        Your text is sent to the NewsLens backend for analysis. The model cannot
-        verify facts.
+        <Shield size={16} aria-hidden="true" />
+        Text is sent for analysis. No history is saved.{" "}
+        <button
+          type="button"
+          onClick={() =>
+            document
+              .querySelector<HTMLDialogElement>("#privacy-dialog")
+              ?.showModal()
+          }
+        >
+          Privacy details
+        </button>
         <br />
-        Evaluated on English article bodies only.
+        Evaluated on English articles only. Predictions cannot verify facts.
       </p>
     </section>
   );

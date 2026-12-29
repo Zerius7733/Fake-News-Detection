@@ -8,17 +8,18 @@
     "build": "vite build"
   },
   "dependencies": {
-    "@newslens/api-client": "workspace:*",
     "@fontsource-variable/inter": "^5",
+    "@fontsource-variable/newsreader": "^6.0.1",
+    "@newslens/api-client": "workspace:*",
+    "lucide-react": "^0.545.0",
     "react": "^19",
     "react-dom": "^19",
-    "react-router-dom": "^7",
-    "lucide-react": "^0.545.0"
+    "react-router-dom": "^7"
   },
   "devDependencies": {
-    "vite": "^7",
-    "@vitejs/plugin-react": "^5",
     "@tailwindcss/vite": "^4",
-    "tailwindcss": "^4"
+    "@vitejs/plugin-react": "^5",
+    "tailwindcss": "^4",
+    "vite": "^7"
   }
 }

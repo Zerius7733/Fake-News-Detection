@@ -23,7 +23,7 @@ test("real article and claim, edit, navigation and refresh", async ({
     "aria-invalid",
     "true",
   );
-  await page.getByText("Try an example").click();
+  await page.getByText("Load sample").click();
   for (const mode of ["article", "claim"]) {
     if (mode === "claim")
       await page.getByRole("button", { name: "Claim", exact: true }).click();
@@ -161,7 +161,9 @@ test("layout, static pages, recovery and offline service", async ({
   await expect(page.getByText("Retry model connection")).toBeVisible();
   await page.unroute("**/v1/models");
   await page.getByText("Retry model connection").click();
-  await expect(page.getByText("Analyse text", { exact: true })).toBeEnabled();
+  await expect(
+    page.getByRole("button", { name: "Analyse text", exact: true }),
+  ).toBeEnabled();
   for (const width of [320, 375, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 850 });
     for (const path of [
@@ -206,7 +208,7 @@ test("stale history entries never show a later submission", async ({
   await page.goto("/");
   const submit = page.getByRole("button", { name: "Analyse text" });
   await expect(submit).toBeEnabled();
-  await page.getByText("Try an example").click();
+  await page.getByText("Load sample").click();
   await submit.click();
   await page.getByRole("link", { name: "Edit text" }).click();
   await page.getByRole("textbox").fill("📰");
@@ -236,15 +238,18 @@ test("mobile keyboard navigation, dialog, and malformed result recovery", async 
   await page.keyboard.press("Escape");
   await expect(menu).toHaveAttribute("aria-expanded", "false");
   await expect(menu).toBeFocused();
-  await page.getByRole("button", { name: "Privacy" }).click();
+  await page.getByRole("button", { name: "Privacy", exact: true }).click();
   await expect(page.getByRole("dialog")).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(page.getByRole("dialog")).toHaveCount(0);
   await page.route("**/v1/analyze", (route) =>
     route.fulfill({ json: { score: null } }),
   );
-  await page.getByText("Try an example").click();
-  await page.getByRole("button", { name: "Analyse text" }).click();
+  await page.getByText("Load sample").click();
+  await expect(
+    page.getByRole("button", { name: "Analyse text" }),
+  ).toBeEnabled();
+  await page.getByRole("textbox").press("Control+Enter");
   await expect(page.getByRole("status")).toContainText(
     "Unexpected service response",
   );

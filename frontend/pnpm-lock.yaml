@@ -62,6 +62,9 @@ importers:
       '@fontsource-variable/inter':
         specifier: ^5
         version: 5.3.2
+      '@fontsource-variable/newsreader':
+        specifier: ^6.0.1
+        version: 6.0.1
       '@newslens/api-client':
         specifier: workspace:*
         version: link:../../packages/api-client
@@ -413,6 +416,9 @@ packages:
 
   '@fontsource-variable/inter@5.3.2':
     resolution: {integrity: sha512-uCZvVMkXSHx/ZIfx4ahVFFH1iyI+Lm2utPI5X12NXXfoAjWBm50tC6N9clm5vBrAl0Fm0sa5Vrnr1qYGcEs67A==}
+
+  '@fontsource-variable/newsreader@6.0.1':
+    resolution: {integrity: sha512-CZwXjo1JrctZ0qmO3KMOqolIWubY6ri8Y4YSp/HFoPPLiZYFObYEe8QOVNtTlTndvYY0dRpPmXP+aaw/nvTs4Q==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -2040,6 +2046,8 @@ snapshots:
       levn: 0.4.1
 
   '@fontsource-variable/inter@5.3.2': {}
+
+  '@fontsource-variable/newsreader@6.0.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:

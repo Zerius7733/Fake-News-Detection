@@ -7,18 +7,20 @@ import {
   Route,
   useLocation,
 } from "react-router-dom";
-import { Menu, Newspaper, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Provider } from "./state";
 import Home from "./Home";
 import Results from "./Results";
 import { Methodology, Performance, Extension } from "./Pages";
 import "@fontsource-variable/inter";
+import "@fontsource-variable/newsreader";
+import "@fontsource-variable/newsreader/wght-italic.css";
 import "./styles.css";
 
 const links = {
   "/": "Analyse",
   "/methodology": "Methodology",
-  "/performance": "Performance",
+  "/performance": "Model performance",
   "/extension": "Extension",
 };
 function App() {
@@ -55,7 +57,7 @@ function App() {
       <header>
         <div className="wrap flex items-center justify-between">
           <Link className="brand" to="/">
-            <Newspaper size={32} />
+            <img src="/news.svg" width="32" height="32" alt="" />
             NewsLens
           </Link>
           <button
@@ -107,14 +109,21 @@ function App() {
       </main>
       <footer>
         <div className="wrap flex flex-wrap items-center justify-between gap-3">
-          <strong>NewsLens · NTU FYP</strong>
+          <span>
+            <strong>NewsLens</strong> · NTU FYP
+          </span>
           <div className="flex gap-5">
             <Link to="/methodology#limitations">Limitations</Link>
             <button onClick={() => dialog.current?.showModal()}>Privacy</button>
           </div>
         </div>
       </footer>
-      <dialog ref={dialog} aria-labelledby="privacy" className="panel">
+      <dialog
+        id="privacy-dialog"
+        ref={dialog}
+        aria-labelledby="privacy"
+        className="panel"
+      >
         <h2 id="privacy">Privacy</h2>
         <p>
           When you analyse text, the site sends it to the NewsLens backend. The

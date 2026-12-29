@@ -114,7 +114,7 @@ it("retains editable examples during a network outage and retries explicitly", a
   );
   fireEvent.click(await screen.findByText("Retry model connection"));
   await screen.findByText("Retry model connection");
-  fireEvent.click(screen.getByText("Try an example"));
+  fireEvent.click(screen.getByText("Load sample"));
   const field = screen.getByRole("textbox") as HTMLTextAreaElement;
   const value = field.value;
   fireEvent.click(screen.getByText("Claim"));
