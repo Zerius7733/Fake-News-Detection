@@ -59,6 +59,74 @@ test("editor modes and keyboard inspection of evaluation counts", async ({
     page.locator(".comparison tbody tr").last().locator("td"),
   ).toHaveText("0.006260");
 });
+test("mobile section shortcuts and filters preserve the article and match navigation", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 667 });
+  await page.goto("/methodology");
+  await page.getByText("Try a sample article").click();
+  const field = page.getByRole("textbox");
+  await expect(field).toHaveValue(/town library/);
+  const article = "📰 " + ((await field.inputValue()) + " ").repeat(16);
+  await field.fill(article);
+  await page.getByRole("button", { name: "Analyse text" }).click();
+  const sections = page.getByRole("group", { name: "Report sections" });
+  await expect(sections).toBeInViewport();
+  await sections.getByText("Article").click();
+  const filter = page.getByRole("combobox", { name: "Highlights" });
+  for (const direction of ["real", "fake", "off"]) {
+    await filter.selectOption(direction);
+    await expect(page.locator(".original")).toHaveJSProperty(
+      "textContent",
+      article,
+    );
+    await expect(
+      page.locator(
+        direction === "off"
+          ? ".original mark"
+          : ".original mark:not(." + direction + ")",
+      ),
+    ).toHaveCount(0);
+  }
+  await expect(page.locator(".legend")).toHaveCount(0);
+  const expand = page.getByRole("button", { name: "Read full article" });
+  await expand.click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog).toBeVisible();
+  const pane = dialog.locator(".original");
+  await pane.evaluate((el) => {
+    el.scrollTop = 300;
+  });
+  await page.keyboard.press("Escape");
+  await expect(expand).toBeFocused();
+  await expand.click();
+  await expect(pane).toHaveJSProperty("scrollTop", 300);
+  await dialog.getByRole("button", { name: "Back", exact: true }).click();
+  await sections.getByText("Explanation").click();
+  await expect(sections.getByText("Explanation")).toHaveAttribute(
+    "aria-current",
+    "location",
+  );
+  const first = page.locator(".feature").first();
+  await expect(first).toBeInViewport();
+  await first.press("Enter");
+  await expect(dialog).toBeVisible();
+  await expect(page.locator(".controls")).toBeInViewport();
+  await expect(page.locator(".original mark")).toBeInViewport();
+  await page.getByRole("button", { name: "Back to explanation" }).click();
+  await expect(first).toBeFocused();
+  await expect(filter).toHaveValue("off");
+  await sections.getByText("Details").click();
+  await expect(sections.getByText("Details")).toHaveAttribute(
+    "aria-current",
+    "location",
+  );
+  await expect(page.locator("#report-details")).toHaveJSProperty("open", true);
+  await page.setViewportSize({ width: 1024, height: 640 });
+  await first.click();
+  await expect(page.locator(".submitted")).toBeInViewport({ ratio: 1 });
+  await expect(page.locator(".original mark")).toBeInViewport();
+});
 test("real article and claim, edit, navigation and refresh", async ({
   page,
 }, info) => {
@@ -116,6 +184,15 @@ test("real article and claim, edit, navigation and refresh", async ({
       "textContent",
       text,
     );
+    if (body.explanation.highlights.length) {
+      await expect(page.locator(".original")).toHaveAccessibleDescription(
+        /Highlights show what influenced the model’s score/,
+      );
+      await expect(page.locator(".legend mark")).toHaveText([
+        "Score toward “Likely reliable”",
+        "Score toward “Potentially misleading”",
+      ]);
+    }
     await expect(page.locator(".feature")).toHaveCount(
       body.explanation.features.length,
     );
@@ -133,6 +210,7 @@ test("real article and claim, edit, navigation and refresh", async ({
     if (info.project.name === "chromium")
       await page.screenshot({
         path: "test-results/" + mode + ".png",
+        animations: "disabled",
         fullPage: true,
       });
     const repeated = body.explanation.features.find(
@@ -146,7 +224,14 @@ test("real article and claim, edit, navigation and refresh", async ({
     await expect(page.locator(".controls")).toBeFocused();
     await page.getByRole("button", { name: "Next match" }).click();
     await expect(page.locator("#match-count")).toContainText("2 of");
-    await page.getByRole("button", { name: "Clear" }).click();
+    const next = page.getByRole("button", { name: "Next match" });
+    for (let i = 2; i < repeated.occurrence_count; i++)
+      await next.press("Enter");
+    await next.focus();
+    await next.press("Enter");
+    await expect(next).toBeFocused();
+    await expect(next).toHaveAttribute("aria-disabled", "true");
+    await page.getByRole("button", { name: "Back to explanation" }).click();
     await expect(feature).toBeFocused();
     await expect(page.locator(".original mark")).toHaveCount(
       body.explanation.highlights.length,
@@ -199,7 +284,12 @@ test("cancel a pending submission, retain edits and handle retry", async ({
   await page.unroute("**/v1/analyze");
   await submit.click();
   await expect(page.locator(".original")).toHaveText("Revised synthetic text");
-  await page.getByRole("link", { name: "New analysis" }).click();
+  const reset = page.getByRole("link", { name: "New analysis" });
+  page.once("dialog", (d) => d.dismiss());
+  await reset.click();
+  await expect(page.locator(".original")).toHaveText("Revised synthetic text");
+  page.once("dialog", (d) => d.accept());
+  await reset.click();
   await expect(field).toHaveValue("");
 });
 test("layout, static pages, recovery and offline service", async ({
@@ -261,11 +351,36 @@ test("stale history entries never show a later submission", async ({
   await page.getByText("Load sample").click();
   await submit.click();
   await page.getByRole("link", { name: "Edit text" }).click();
+  await page.setViewportSize({ width: 375, height: 812 });
   await page.getByRole("textbox").fill("📰");
   await submit.click();
   await expect(
     page.getByText("No learned words or phrases matched this text."),
   ).toBeVisible();
+  const summary = page.locator(".summary");
+  await expect(
+    summary.getByText("Insufficient textual evidence"),
+  ).toBeInViewport();
+  await expect(summary.getByRole("meter")).toHaveCount(1);
+  await expect(summary.locator(".score-context")).toContainText(
+    "baseline alone",
+  );
+  await expect(page.locator(".feature, .legend, .track")).toHaveCount(0);
+  const sections = page.getByRole("group", { name: "Report sections" });
+  for (const name of ["Article", "Explanation", "Summary"]) {
+    const button = sections.getByText(name, { exact: true });
+    await button.click();
+    await expect(
+      page.locator(
+        "#report-" + (name === "Article" ? "submitted" : name.toLowerCase()),
+      ),
+    ).toBeInViewport();
+    await expect(button).toHaveAttribute("aria-current", "location");
+  }
+  await summary.locator("summary").click();
+  await expect(summary).not.toContainText("resembles");
+  await expect(summary).toContainText("baseline score");
+  await expect(summary).toContainText("Further verification required");
   await page.goBack();
   await expect(page.getByRole("textbox")).toHaveValue("📰");
   await page.goBack();
