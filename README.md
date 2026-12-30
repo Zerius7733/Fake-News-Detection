@@ -13,6 +13,22 @@ The [NewsLens web app](frontend/README.md) connects to the local FastAPI service
 
 The core result shows “Likely reliable” / “Potentially misleading”, correctly labelled model confidence, actual textual features influencing the prediction, and the fixed recommendation “Further verification required”.
 
+## Glossary
+
+| Term | What it means in NewsLens |
+|---|---|
+| **NLP** | Natural language processing, the use of software to analyse human language. |
+| **ISOT** | The labelled article dataset used to train and evaluate the main model. Its real-labelled articles come from Reuters. [Dataset card](docs/dataset-card.md) |
+| **TF-IDF** | Term frequency–inverse document frequency. It weighs how often a term occurs in an article against how common it is across the training articles. A term can be a single word (a *unigram*) or a pair of adjacent words (a *bigram*). |
+| **Logistic regression** | The classifier that learns a weight for each feature and combines those weights with an article’s TF-IDF values to score the two labels. The majority-class baseline predicts the most frequent training label for every article. [Model card](docs/model-card.md) |
+| **Feature contribution** | In the main model, a term’s TF-IDF value multiplied by its learned weight. The result shows how the term moved the model’s raw score. Each feature has one combined contribution across the article, even when several occurrences are highlighted. [Explanation details](docs/explanations.md) |
+| **Model confidence and calibration** | Confidence is the model’s estimated probability for its predicted label. Sigmoid calibration fits a curve on a separate set of articles so scores better reflect how often predictions are correct on similar data. Verifying a claim’s factual accuracy requires evidence from sources. |
+| **Training, validation, calibration and test splits** | Training fits the classifier, validation compares choices, calibration adjusts the probabilities, and the held-out test measures the finished model. A *frozen* model or split has been fixed for a recorded experiment. |
+| **Accuracy, macro F1 and Brier score** | Accuracy is the fraction of correct labels. Macro F1 averages the two classes’ F1 scores equally, with each F1 balancing precision and recall. The Brier score measures squared probability error, with smaller values indicating better probabilities. [Final test results](reports/metrics/isot-test-v1/comparison.md) |
+| **BERT Mini** | An experimental model that uses nearby words within each chunk to represent text in context. NewsLens uses it in an offline comparison alongside the main classifier. [BERT comparison](docs/bert-comparison.md) |
+| **Model artifact and manifest** | A model artifact is a saved model file, such as a `.joblib`. Its manifest records the model version, provenance and checksums so the project can identify and verify the files used. |
+| **API, pnpm and pip** | The API is how the web app sends text to the Python backend and receives a result. `pnpm` manages the frontend’s JavaScript packages, and `pip` installs Python packages. [API reference](docs/api.md) |
+
 Start with dataset feasibility and a documented binary label mapping, then reproducible preparation and majority/TF-IDF + logistic regression baselines. Include calibration assessment and linear feature contributions in the core. Agree the API contract before concurrent backend/frontend work and integrate the real four-part result. Transformers are optional comparisons unless academically required; the browser extension is secondary.
 
 Dataset setup: follow [data/README.md](data/README.md) to obtain the exact raw snapshot. Preparation uses Python 3.11+ and the standard library:
