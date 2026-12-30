@@ -61,6 +61,7 @@ node_modules/
 !/artifacts/models/isot-tfidf-lr-v1/majority.joblib
 !/artifacts/models/isot-tfidf-lr-v1/tfidf_logistic_regression.joblib
 !/artifacts/models/isot-tfidf-lr-sigmoid-v1/calibrated_model.joblib
+/artifacts/models/isot-bert-mini-v1/local/
 /artifacts/**/*.bin
 /artifacts/**/*.h5
 /artifacts/**/*.hdf5

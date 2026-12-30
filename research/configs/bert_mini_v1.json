@@ -1,0 +1,19 @@
+{
+  "run_id": "isot-bert-mini-v1",
+  "dataset_version": "isot-article-v1",
+  "processed_directory": "data/processed/isot-article-v1",
+  "dataset_metadata": "artifacts/datasets/isot-article-v1/metadata.json",
+  "dataset_metadata_sha256": "41e3ab76104511a9fd292f52c1b84e09124e4b657e1250a8dd296e50290d981c",
+  "split_manifest": "artifacts/datasets/isot-article-v1/split_manifest.csv",
+  "checkpoint": "google/bert_uncased_L-4_H-256_A-4",
+  "checkpoint_revision": "387825ce42dbb39b87911cdf8e383ee3b25184f8",
+  "checkpoint_license": "Apache-2.0",
+  "checkpoint_sha256": {
+    "config.json": "61716a972c73e9cc1d6f1165e27e577c1f4012a3cc480e431f427a78d5071ece",
+    "pytorch_model.bin": "01671831dfec6818302153919efbfd6ee4ad91dd9fba7f3649bdd6cb7b0f16e4",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "max_chunk_tokens": 256,
+  "batch_size": 32,
+  "seed": 42
+}

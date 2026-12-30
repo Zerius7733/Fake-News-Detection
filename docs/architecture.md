@@ -25,6 +25,8 @@ flowchart LR
 - `research/` owns reproducible preparation, fitting, calibration, evaluation
   and signed TF-IDF feature calculations. `research/configs/` pins policies
   and artifact checksums. `notebooks/` is reserved for exploratory work.
+  The [BERT Mini comparison](bert-comparison.md) uses a separate offline CLI
+  and model artifact.
 - `artifacts/` holds versioned dataset/model/evaluation metadata. The three frozen ISOT v1 model files are tracked alongside their manifests
   and split assignments. Other generated model files are ignored.
 - `reports/metrics/`, `reports/figures/` and the specialised audit/explanation/

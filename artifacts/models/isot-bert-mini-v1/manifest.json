@@ -1,0 +1,51 @@
+{
+  "configuration": {
+    "run_id": "isot-bert-mini-v1",
+    "dataset_version": "isot-article-v1",
+    "processed_directory": "data/processed/isot-article-v1",
+    "dataset_metadata": "artifacts/datasets/isot-article-v1/metadata.json",
+    "dataset_metadata_sha256": "41e3ab76104511a9fd292f52c1b84e09124e4b657e1250a8dd296e50290d981c",
+    "split_manifest": "artifacts/datasets/isot-article-v1/split_manifest.csv",
+    "checkpoint": "google/bert_uncased_L-4_H-256_A-4",
+    "checkpoint_revision": "387825ce42dbb39b87911cdf8e383ee3b25184f8",
+    "checkpoint_license": "Apache-2.0",
+    "checkpoint_sha256": {
+      "config.json": "61716a972c73e9cc1d6f1165e27e577c1f4012a3cc480e431f427a78d5071ece",
+      "pytorch_model.bin": "01671831dfec6818302153919efbfd6ee4ad91dd9fba7f3649bdd6cb7b0f16e4",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "max_chunk_tokens": 256,
+    "batch_size": 32,
+    "seed": 42
+  },
+  "script_sha256": "6f240d5c5ece4a9f514f3e4105640ac7f26b3c1d95e8645fd293876c3a83252e",
+  "code_revision": "7da826940ba929bbfeeba7d17f1ed14e9284c790",
+  "split_manifest_sha256": "5503459bf1b3ff5ca9ee315a35246c0ddb06d55c5bf94acc765545752c23969d",
+  "split_sha256": {
+    "train": "f204856bcee9e71814beeff13548542d261490cb1f32520fd2caa9fb0f47d9fc",
+    "validation": "7ab0dc13d1f435b83a8e3a3ba45be2af54b7989c2fceed55c00234967f42da41",
+    "calibration": "c99129421d652b6f345c67ea7468fd3c68cedb80371a1c11bd4a3c48c6cd60ee"
+  },
+  "python": "3.14.2",
+  "dependencies": {
+    "torch": "2.15.0+cu132",
+    "transformers": "5.19.0",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.0",
+    "joblib": "1.5.3"
+  },
+  "hardware": "NVIDIA GeForce RTX 2050",
+  "peak_cuda_memory_bytes": 139396096,
+  "label_mapping": {
+    "real": 0,
+    "fake": 1
+  },
+  "calibration_method": "sigmoid on dedicated ISOT article calibration split",
+  "artifacts": {
+    "classifier.joblib": "61e2b1c4b54844ad7e760b5e3319bcae7de9a535e0c78241a145eac800d096a2",
+    "config.json": "7d48be808aa96658ea2bbbda19fa6061ca36c8c3cb888f7a96f27e0287c5d440",
+    "model.safetensors": "7493ee1c92f21c77d0540a6aee66e5deb4bd132868942ad651e149e119b4bd78",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "tokenizer_config.json": "e726c6ab28d8cf6367437cc244cf5aa904ddf303f34f9215cc2ef21e6546525a"
+  }
+}

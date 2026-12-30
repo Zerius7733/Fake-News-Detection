@@ -54,6 +54,8 @@ python research/explain.py --text "The committee published its report after revi
 
 The adapter returns the prediction/score, supporting and opposing words/phrases, verified original-text spans where available, and the verification recommendation. Contributions exactly reconstruct the underlying linear score with the intercept and omitted terms; they are not percentages of calibrated confidence or factual evidence. No model or dataset is changed. See [explanation semantics and API integration](docs/explanations.md).
 
+The optional [BERT Mini article comparison](docs/bert-comparison.md) runs locally from the command line alongside the frozen TF-IDF model.
+
 A clone includes the three frozen ISOT v1 models and their manifests. The API uses the bundled TF-IDF pipeline and calibrated model, so local serving requires only the backend dependencies.
 
 Run the shared API from the repository root:

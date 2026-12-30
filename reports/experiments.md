@@ -8,13 +8,11 @@
 
 Rows describe distinct historical stages: baseline selection uses validation; calibration assessment uses OOF predictions within calibration; the final frozen test row independently measures the saved artifacts. None is factual-verification accuracy. Keep each future experiment's configuration, dataset/split version, code/runtime and artifact checksums with its results. Use a new run ID for changed experiments; do not select models against the now-observed final test set.
 
-## Deferred: transformer comparison
+## Transformer development comparison
 
-Planned after the baseline web demo; no training or evaluation has started.
-Assess a smaller candidate such as DistilBERT against the frozen baseline,
-including classification quality, calibration, complete-article handling,
-latency/memory and faithful explanations. Use training/validation for model
-selection and a fresh untouched final evaluation set for both models, since
-the existing ISOT test outcomes are already known. Keep claims separately
-evaluated and experimental until validated. See the
-[deferred experiment protocol](../PROJECT_PLAN.md#deferred-experiment-transformer-comparison).
+`isot-bert-mini-v1` uses a frozen BERT Mini encoder, a logistic head fitted
+on ISOT train, and a sigmoid fitted on its dedicated calibration split.
+ISOT validation on 3,828 articles yielded 98.56% accuracy, 0.9855 macro F1
+and a Brier score of 0.01179 after calibration. The historical ISOT test was
+blocked during training. A fresh external comparison remains pending.
+[Protocol](../docs/bert-comparison.md) · [Validation metrics](metrics/isot-bert-mini-v1/validation.json)

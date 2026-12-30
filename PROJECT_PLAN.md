@@ -82,7 +82,7 @@ Model metadata must distinguish accepted input types from evaluated input types.
   ----------------------- -------------------------------------------- ----------------------------------------
   Research                Python, Jupyter, pandas, scikit-learn        Reproducible exploration and baselines
 
-  Transformers (optional) PyTorch, Hugging Face Transformers           Later DistilBERT or RoBERTa comparison
+  Transformers (optional) PyTorch, Hugging Face Transformers           Offline BERT Mini comparison
 
   Backend                 FastAPI, Pydantic, Uvicorn                   Typed shared HTTP API
 
@@ -191,14 +191,14 @@ Preparation is complete when `data/README.md` documents provenance/access, `docs
   Majority-class predictor       Sanity baseline
   TF-IDF + logistic regression   Interpretable initial baseline
   TF-IDF + linear SVM            Strong optional classical baseline
-  DistilBERT                     Optional contextual comparison after the core classifier
+  BERT Mini                      Offline contextual article comparison
   RoBERTa                        Optional further comparison if resources permit
 
 TF-IDF converts words or word sequences into weighted numeric features; classifiers learn patterns associated with labels. Transformers use contextual representations. Neither independently verifies factual truth.
 
-### Deferred experiment: transformer comparison
+### Transformer comparison
 
-Recorded direction: investigate a transformer after the baseline web demo is working. This is planned research, not an implemented model or a prerequisite for frontend development. Begin by assessing a smaller candidate such as DistilBERT; record hardware, memory, model licence and training cost before committing to a run.
+The [offline BERT Mini comparison](docs/bert-comparison.md) uses a frozen contextual encoder with a separately fitted classifier and calibrator. A fresh external evaluation, validated transformer attribution and any decision about serving a transformer remain separate milestones.
 
 - Keep the current TF-IDF/logistic-regression model, calibration and completed test evaluation frozen. Give the transformer its own run ID, configuration, artifacts and provenance; do not replace the served model automatically.
 - Use training/validation data for fitting and selection, with leakage-safe model-specific calibration. Define the complete-article token limit and any chunking/aggregation policy explicitly; record truncation or partial coverage rather than silently dropping text.
